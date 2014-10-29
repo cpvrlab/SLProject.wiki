@@ -1,0 +1,29 @@
+#summary Explains the contents of the top-lever folder structure
+After checking out the SVN repository you will have the following folders in the trunc folder:
+
+  * *`_`data*: Folder with assets loaded at run time
+    * *fonts*: Folder with font images
+    * *images*: Folder with texture images
+    * *models*: Folder with 3DS model files
+  * *`_`lib*: static library files linked by the applications. Pre-built only for Mac OSX. 
+  * *app-Demo-Android*: !VisualStudio project that builds the demo app for android (APK).
+  * *app-Demo-GLFW*: !VisualStudio or !QtCreator project that builds the demo app with the GLFW GUI library.
+  * *app-Demo-iOS*: XCode Project for Mac OSX for iOS5 demo app.
+  * *app-Demo-Qt*: !VisualStudio or !QtCreator project that builds the demo app with the Qt GUI library.
+  * *app-!NodeManipulationDemo*: !VisualStudio or !QtCreator project that builds an app for demonstration of transforms.
+  * *app-Viewer-Qt*: !VisualStudio or !QtCreator project that builds the extended viewer app with the Qt GUI library.
+  * *ch09`_`!TextureMapping*: Folder of the minimal OpenGL ES C++ application with texture mapping (IDE: !VisualStudio or Qt Creator).
+  * *ch09`_`!TextureMapping`_`Java*: Folder of the minimal OpenGL ES Java application with texture mapping (IDE: Eclipse).
+  * *ch09`_`!TextureMapping`_`Net*: Folder of the minimal OpenGL ES C# application with texture mapping (IDE: Visual Studio).
+  * *ch09`_`!TextureMapping`_`WebGL*: Folder of the minimal OpenGL WebGL/!JavaScript application with texture mapping (IDE: any text editor).
+  * *includes*: Folder with all SLProject header files. All classes containing OpenGL code begin with SLGL.
+  * *lib-SLExternal*: External libraries such as ASSIMP, JPEG, PNG, ZLIB & GLFW
+  * *lib-SLProject*: The SLProject library used by all apps.
+    * *source*: Folder with all SLProject source files. All classes containing OpenGL code begin with SLGL.
+      * *Math*: All math classes for vectors and matrices
+      * *oglsl*: OpenGL GLSL shader files
+      * *SL*: Core classes of the SLProject
+  * *SLProject.sln*: !VisualStudio 2013 solution file for all projects.
+  * *SLProject_no_Qt.sln*: !VisualStudio 2013 solution file without Qt GUI apps.
+  * *SLProject.pro*: !QtCreator solution file
+  * *SLProjectCommon.pro*: SLProject common definitions project file
