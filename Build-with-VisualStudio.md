@@ -1,4 +1,3 @@
-###Build instructions for MS Visual Studio 2013.
 * Clone the GIT repository into a directory of your choice
 * In the root directory open the file SLProject.sln with Visual Studio 2013
 * You can download a [free Version of VisualStudio](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx)
