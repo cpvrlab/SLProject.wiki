@@ -1,5 +1,3 @@
-###Build instructions for all C++ projects with the Qt Creator Integrated Development Environment (IDE)
-
 * All C++ projects can also be built with the free and platform independent IDE from Qt.
 * You need a C++ 11 ready compiler. The latest versions of GNU gcc or LLVM clang are ok.
 * You can download the [Qt Creator IDE](http://qt-project.org/). For Windows download the MinGW version with the GNU toolchain.
