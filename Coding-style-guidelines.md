@@ -1,10 +1,8 @@
-#summary Coding Style Guidelines
+###Coding Style Guidelines
 
-=Coding Style Guidelines=
+If you are a contributor to the SLProject please follow the following coding style:
 
-Please follow the following coding style within the SLProject library:
-
-==Naming Convention==
+**Naming Convention**
 
  * Everything is in English (names, comments just everything!)
  * All data type names (classes, structs, typedefs & enums) begin with a big SL
@@ -16,15 +14,15 @@ Please follow the following coding style within the SLProject library:
  * All getters have the same name as the member variable without the underscore
  * All names use camel case (e.g.: camelCase(), SLSceneView)
  * All classes should use initialization lists for non basic types to increase efficency                                         
- * Pointer and referenc symbols are always on the left (Type`*` ptr, Type& ref)
- * When declaring multiple pointers or references always use a new line per variable. Don't do this: Type`*` ptr, `*`ptr2, `*`ptr2;
+ * Pointer and referenc symbols are always on the left (Type* ptr, Type& ref)
+ * When declaring multiple pointers or references always use a new line per variable. Don't do this: Type* ptr, *ptr2, *ptr2;
  * If a variable has a unit append it to the variable name (angleRAD, angleDEG, speedKMH)
  * Try to use short names for variable that are used very often.
  * The std name space is included.
  * Basic types are redefined with typedefs in SL.h (SLint for int etc.)
  * Standard vectors are typedefed and begin with SLV (SLVint in SL.h, SLVMesh in SLMesh.h)
 
-==Formatting==
+**Formatting**
 
  * IDENTIFICATION: 4 SPACES, NO TAB SIGNS
  * BRACES: IN FRONT OF THE BLOCK
@@ -53,9 +51,9 @@ void SLExampleClass::exampleMethod(SLint index, SLfloat speedKMH, SLCamera* came
 }
 }}}
 
-==Commenting==
+**Commenting**
  * Comment as much as necessary.
- * We use the [http://www.stack.nl/~dimitri/doxygen/ Doxygen] tool for the source code documentation.
+ * We use the [Doxygen](http://www.stack.nl/~dimitri/doxygen) tool for the source code documentation.
  * Comment code objects (classes, structs, members & methods) with Doxygen tags:
    * The short comment tag before a code object is //!
    * The short comment tag behind a code object is //!<
@@ -63,7 +61,8 @@ void SLExampleClass::exampleMethod(SLint index, SLfloat speedKMH, SLCamera* came
    * Comment a class with a short AND a long comment in the header file
    * Comment all member variables with a short comment behind the member in the header file
    * Comment all methods with a short and/or long comment in the implementation file 
- {{{
+
+{{{
 
 //! The SLExampleClass is just an example for commenting.
 /*! This example class serves as an example how we use the Doxygen tags
