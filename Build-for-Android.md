@@ -3,9 +3,9 @@
  * You need at least a device with Android 2.3.3 (API-10) with a graphic accelerator that supports OpenGL ES 2.0.
  * The build process is done in MS VisualStudio 2012 (yes, you read correctly!)
  * The project uses therefore the [VS-Android project](http://code.google.com/p/vs-android) definition that calls the Apache-ANT tool for building the JAVA layer and the apk (Android Package).
- * You need to install the following before being able to build SLProject for android. You can find a detailed description on how to set up vs-android [https://code.google.com/p/vs-android/wiki/Installation here]. A short guide for the different frameworks is listed below.
+ * You need to install the following before being able to build SLProject for android. You can find a detailed description on how to set up vs-android [here](https://code.google.com/p/vs-android/wiki/Installation). A short guide for the different frameworks is listed below.
   * Java Development Kit (JDK) make sure to install the 32 bit variant.
-  * Android NDK http://developer.android.com/sdk/ndk/index.html
+  * [Android](http://developer.android.com/sdk/ndk/index.html)
    * Get the NDK listed under '32-bit target'
    * Unzip it somewhere
    * Set an environment variable named ANDROID_NDK_ROOT to point to where you unzipped the NDK. For example: setx ANDROID_NDK_ROOT c:\android-ndk-r10
