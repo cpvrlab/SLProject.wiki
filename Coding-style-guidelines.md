@@ -32,7 +32,8 @@ If you are a contributor to the SLProject please follow the following coding sty
  * One space before and after all types of operators
  * Line break if line is longer than 80 characters.
  * Short code after if, for or while can be on the same line without braces:
- {{{
+
+```c++
 void SLExampleClass::exampleMethod(SLint index, SLfloat speedKMH, SLCamera* camera)
 {	
     if (index == 1) return;
@@ -49,7 +50,7 @@ void SLExampleClass::exampleMethod(SLint index, SLfloat speedKMH, SLCamera* came
         return;
     }
 }
-}}}
+```
 
 **Commenting**
  * Comment as much as necessary.
@@ -57,13 +58,12 @@ void SLExampleClass::exampleMethod(SLint index, SLfloat speedKMH, SLCamera* came
  * Comment code objects (classes, structs, members & methods) with Doxygen tags:
    * The short comment tag before a code object is //!
    * The short comment tag behind a code object is //!<
-   * The long comment tag is /`*`!
+   * The long comment tag is /*< ... */
    * Comment a class with a short AND a long comment in the header file
    * Comment all member variables with a short comment behind the member in the header file
    * Comment all methods with a short and/or long comment in the implementation file 
 
-{{{
-
+```c++
 //! The SLExampleClass is just an example for commenting.
 /*! This example class serves as an example how we use the Doxygen tags
 to comment the different code objects. Classes must use always have a short
@@ -84,4 +84,4 @@ void SLExampleClass::exampleMethod(SLint index)
 {	
     _index = index;
 }
-}}}
+```
