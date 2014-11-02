@@ -1,5 +1,3 @@
-###Coding Style Guidelines
-
 If you are a contributor to the SLProject please follow the following coding style:
 
 **Naming Convention**
