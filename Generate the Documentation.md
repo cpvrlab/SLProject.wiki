@@ -1,3 +1,5 @@
+After cloning the GIT Repository you have to generate the HTML documentation.
+
 **Download Doxygen and the Graphviz tool**
 * Doxygen is a tool that can generate an HTML documentation from the source code.
 * You can download it for free at: http://www.stack.nl/~dimitri/doxygen/
