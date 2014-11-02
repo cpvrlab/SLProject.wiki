@@ -1,4 +1,3 @@
-###Explains the contents of the top-lever folder structure
 After cloning the GIT repository you will have the following folders in the trunc folder:
 
 * **_data**: Folder with assets loaded at run time
