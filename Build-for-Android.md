@@ -1,21 +1,20 @@
 
-
 ### Build instruction for the Android build using the VS-Android project
 * The demo project can also be compiled and build for the Android OS.
- * You need at least a device with Android 2.3.3 (API-10) with a graphic accelerator that supports OpenGL ES 2.0.
- * The build process is done in MS VisualStudio 2012 (yes, you read correctly!)
- * The project uses therefore the [VS-Android project](http://code.google.com/p/vs-android) definition that calls the Apache-ANT tool for building the JAVA layer and the apk (Android Package).
- * You need to install the following before being able to build SLProject for android. You can find a detailed description on how to set up vs-android [here](https://code.google.com/p/vs-android/wiki/Installation). A short guide for the different frameworks is listed below.
-  * Java Development Kit (JDK) make sure to install the 32 bit variant.
-  * [Android NDK](http://developer.android.com/sdk/ndk/index.html)
-   * Download and Install the 32-bit version of the NDK
-   * Unzip it somewhere
-   * Set an environment variable named ANDROID_NDK_ROOT to point to where you unzipped the NDK. For example: setx ANDROID_NDK_ROOT c:\android-ndk-r10
-  * [ANT](http://ant.apache.org/)
-   * Unzip it somewhere you like.
-   * Set an environment variable named ANT_HOME to point to where you unzipped ANT. For example: setx ANT_HOME c:\apache-ant-1.8.2 
-  * [Android SDK](http://developer.android.com/sdk/index.html)
-   * Use the installer version since it's the easiest way. Run the 'SDK Manager' after installing and update the android packages.
+* You need at least a device with Android 2.3.3 (API-10) with a graphic accelerator that supports OpenGL ES 2.0.
+* The build process is done in MS VisualStudio 2012 (yes, you read correctly!)
+* The project uses therefore the [VS-Android project](http://code.google.com/p/vs-android) definition that calls the Apache-ANT tool for building the JAVA layer and the apk (Android Package).
+* You need to install the following before being able to build SLProject for android. You can find a detailed description on how to set up vs-android [here](https://code.google.com/p/vs-android/wiki/Installation). A short guide for the different frameworks is listed below.
+ * Java Development Kit (JDK) make sure to install the 32 bit variant.
+ * [Android NDK](http://developer.android.com/sdk/ndk/index.html)
+  * Download and Install the 32-bit version of the NDK
+  * Unzip it somewhere
+  * Set an environment variable named ANDROID_NDK_ROOT to point to where you unzipped the NDK. For example: setx ANDROID_NDK_ROOT c:\android-ndk-r10
+ * [ANT](http://ant.apache.org/)
+  * Unzip it somewhere you like.
+  * Set an environment variable named ANT_HOME to point to where you unzipped ANT. For example: setx ANT_HOME c:\apache-ant-1.8.2 
+ * [Android SDK](http://developer.android.com/sdk/index.html)
+  * Use the installer version since it's the easiest way. Run the 'SDK Manager' after installing and update the android packages.
  * Connect an Android device with the USB cable.
   * Make sure your device has USB debugging enabled.
  * You can check the connection to your device by calling "adb devices" in the console. It starts the USB deamon and returns the device ID. The Android Debug Bridge (adb.exe) is located in {AndroidSDKPath}/plattform-tools. If there is no device ID listed you have a USB connection problem. For my Samsung Galaxy S2 it was not enough to install the Google USB driver from the SDK. I had also to install the Samsung Kies desktop application that installs its own USB driver.
