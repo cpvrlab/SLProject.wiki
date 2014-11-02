@@ -4,7 +4,7 @@
 
 **Build SLProject for Qt**
 * **Under Windows:**
- * Check out the SVN repository into a directory of your choice.
+ * Clone the GIT repository into a directory of your choice
  * Start the Qt Creator and open the SLProject.pro file with the menu File > Open File or Project.
  * We recommend the Microsoft Platform tools with the !VisualStudio compiler. MinGW compiles very slow and is not recommended.
 * **Under Mac OSX:**
@@ -14,7 +14,7 @@
  * Choose **Desktop Qt 5.x for clang 64bit** build environment and press Configure
  * Build with the menu command **Build > Build all**
 * **Under Linux:**
- * Check out the SVN repository into a directory of your choice.
+ * Clone the GIT repository into a directory of your choice
  * !ToDo
 
 
