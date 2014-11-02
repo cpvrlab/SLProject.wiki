@@ -1,4 +1,3 @@
-
 ### Build instruction for the Android build using the VS-Android project
 * The demo project can also be compiled and build for the Android OS.
 * You need at least a device with Android 2.3.3 (API-10) with a graphic accelerator that supports OpenGL ES 2.0.
