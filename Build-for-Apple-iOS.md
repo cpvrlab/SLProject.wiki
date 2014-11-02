@@ -1,4 +1,3 @@
-###Build instructions for the native iOS (version >= 5) project using Apple XCode.
 * You need an Apple computer with at least Mac OS 10.7 installed.
 * You need at least XCode version 4 that you can download at developer.apple.com.
 * Without registering for the iOS Developer Program (99$ per year) you can only run the application on the iOS emulator.
