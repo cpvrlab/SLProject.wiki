@@ -1,0 +1,11 @@
+* **Version 1.00**, 1-OCT-2014: This major release is not anymore backwards compatible:
+ * The SLProject library is now separated as a library from the applications.
+ * Simplified SLNode class: There is no more SLGroup and SLShape class needed.
+ * Improved and simplified update traversal.
+ * The use of the ASSIMP library allows now to load many different 3D file formats.
+ * New viewer application with extended Qt user interface and multiple sceneview display.
+ * New Oculus Rift library included.
+ * New distorted stereo projection for Oculus Rift rendering.
+* **Version 0.92**, 4-APR-2014: New BFH Logo, Bug fixes, some improvements by student works (thanks).
+* **Version 0.91**, 19-FEB-2013: Google Code Repository, Minimal OpenGL ES projects in C++, C`#`, Java & WebGL added.
+* **Version 0.90**, 23-JAN-2012: Initial release.
