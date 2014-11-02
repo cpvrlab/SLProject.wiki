@@ -1,5 +1,3 @@
-###Build instructions for minimal OpenGL Apps in C++, C#, Java and WebGL
-
 **Minimal Core Profile OpenGL Apps in different Languages**
 
 The purpose of these minimal OpenGL apps is:
