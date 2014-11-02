@@ -4,9 +4,9 @@
 
 
 * You will see the following projects in the solution:
-  * **app-Demo-Android**: Demo application running the default scenes and SLProject gui for android devices. See the BuildAndroid wiki for instructions.
-  * **app-Demo-GLFW**: Demo application running the default scenes and SLProject gui and using GLFW3 as a windowing system.
-  * **app-Demo-Qt**: Demo application running the default scenes and SLProject gui and using Qt as a windowing system.
+  * **app-Demo-Android**: Demo application running the default scenes for Android devices. See the [Build for Android](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android) wiki for instructions.
+  * **app-Demo-GLFW**: Demo application running the default scenes using GLFW3 as a windowing system.
+  * **app-Demo-Qt**: Demo application running the default scenes using Qt as a windowing system.
   * **app-Viewer-Qt**: Demo application running the default scenes. Window handling and custom GUI are done using Qt.
   * **app-NewNodeTesting**: A small demo application that visualizes how nodes in a scene graph can be manipulated.
   * **ch09_TextureMapping**: A minimal OpenGL ES app in C++. It uses the GLFW library for the GUI interface
@@ -18,7 +18,7 @@
 
 
 * Set either the **Debug or Release** configuration and either the Win32 or x64 platform.
-* **app-Demo-GLFW** will compile without any further installation. To be able to compile and run app-Demo-Android please follow the steps listed under Build-Android in the wiki. To compile and build the two Qt demos follow the steps below.
+* **app-Demo-GLFW** will compile without any further installation.
 
 **Compile and run app-Demo-Qt and app-Viewer-Qt with Visual Studio**
 * The Qt demos in SLProject are using a custom build step to be able to utilise the Qt metacompiler.
