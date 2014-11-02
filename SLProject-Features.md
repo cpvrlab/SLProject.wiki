@@ -13,3 +13,4 @@
 * **Ray Tracing** as an alternative renderer  
 * **Path Tracing** as an alternative renderer   
 * **Ready to compile**: The repository contains all dependencies and is ready to compile
+* **Minimal OpenGL Apps** to demonstrate minimal core profile application in C++, C#, Java and WebGL 
