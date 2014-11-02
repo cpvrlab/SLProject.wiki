@@ -1,7 +1,7 @@
 ### Build instruction for the Android build using the VS-Android project
  * The demo project can also be compiled and build for the Android OS.
  * You need at least a device with Android 2.3.3 (API-10) with a graphic accelerator that supports OpenGL ES 2.0.
- * The build process is done in MS !VisualStudio 2012 (yes, you read correctly!)
+ * The build process is done in MS VisualStudio 2012 (yes, you read correctly!)
  * The project uses therefore the [http://code.google.com/p/vs-android VS-Android project] definition that calls the Apache-ANT tool for building the JAVA layer and the apk (Android Package).
  * You need to install the following before being able to build SLProject for android. You can find a detailed description on how to set up vs-android [https://code.google.com/p/vs-android/wiki/Installation here]. A short guide for the different frameworks is listed below.
   * Java Development Kit (JDK) make sure to install the 32 bit variant.
@@ -20,7 +20,7 @@
  * The VS project is in general a static library project that is compiled with the GCC arm compiler provided in the Android NDK.
  * Start the build process by building the app-Demo-Android project. It compiles the C/C++ code, the JAVA classes and builds, signs and installs the apk on the device.
  * Until now I was not able to use the debugger via the adb (Android Debug Bridge).
- * The project has a prebuild step that copies all the assets (textures, models and shaders) into the apk folder (`_`globals/GUI/Android/apk/assets).
+ * The project has a prebuild step that copies all the assets (textures, models and shaders) into the apk folder (_globals/GUI/Android/apk/assets).
  * When the app runs the first time it extracts the compressed asset files into the apps folder on the device.
  * The debug configuration has a postbuild step that starts the logging with adb (adb logcat SLProject:I  `*`:S).
  * In the debug configuration the apk is automatically signed with a development certificate.
