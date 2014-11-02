@@ -9,13 +9,13 @@ If you are a contributor to the SLProject please follow the following coding sty
  * All class headers are within a file of the same name with the extension .h
  * All class implementations are within a file of the same name with the extension .cpp
  * All method names begin with a small letter
- * All private member variables begin with an underscore (e.g.: `_`sceneViewCamera)
+ * All private member variables begin with an underscore (e.g.: _sceneViewCamera)
  * All setters have the same name as the member variable without the underscore
  * All getters have the same name as the member variable without the underscore
  * All names use camel case (e.g.: camelCase(), SLSceneView)
  * All classes should use initialization lists for non basic types to increase efficency                                         
- * Pointer and referenc symbols are always on the left (Type* ptr, Type& ref)
- * When declaring multiple pointers or references always use a new line per variable. Don't do this: Type* ptr, *ptr2, *ptr2;
+ * Pointer and referenc symbols are always on the left (Type\* ptr, Type& ref)
+ * When declaring multiple pointers or references always use a new line per variable. Don't do this: Type\* ptr, \*ptr2, \*ptr2;
  * If a variable has a unit append it to the variable name (angleRAD, angleDEG, speedKMH)
  * Try to use short names for variable that are used very often.
  * The std name space is included.
@@ -58,7 +58,7 @@ void SLExampleClass::exampleMethod(SLint index, SLfloat speedKMH, SLCamera* came
  * Comment code objects (classes, structs, members & methods) with Doxygen tags:
    * The short comment tag before a code object is //!
    * The short comment tag behind a code object is //!<
-   * The long comment tag is /*< ... */
+   * The long comment tag is /\*< ... \*/
    * Comment a class with a short AND a long comment in the header file
    * Comment all member variables with a short comment behind the member in the header file
    * Comment all methods with a short and/or long comment in the implementation file 
