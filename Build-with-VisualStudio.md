@@ -4,6 +4,11 @@
 
 
 * You will see the following projects in the solution:
+  * **External**: Virtual folder for external libraries
+    * **lib-assimp**: The Assimp library for the import of various 3D file formats.
+    * **lib-ovr**: The Oclulus Rift library 
+    * **lib-SLExternal**: A collection of most of the external third party libraries
+    * **lib-SLExternal-Android**: The same as above but with different settings for Android.
   * **app-Demo-Android**: Demo application running the default scenes for Android devices. See the [Build for Android](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android) wiki for instructions.
   * **app-Demo-GLFW**: Demo application running the default scenes using GLFW3 as a windowing system.
   * **app-Demo-Qt**: Demo application running the default scenes using Qt as a windowing system.
@@ -12,13 +17,10 @@
   * **ch09_TextureMapping**: A minimal OpenGL ES app in C++. It uses the GLFW library for the GUI interface
   * **ch09_TextureMapping_Net**: A minimal OpenGL ES app in C#. It uses the OpenTK library for the OpenGL wrapping.
   * **ch04_HelloCube_Net**: Renders a wire frame cube with perspective projection without OpenGL. Demo for the simple use of a modelview and projection matrix.
-  * **lib-SLExternal**: A collection of most of the external third party libraries used for SLProject.
   * **lib-SLProject**: The main SLProject library code.
-  * **lib-SLExternal-Android**: A collection of most of the external third party libraries used for SLProject on android.
-
 
 * Set either the **Debug or Release** configuration and either the Win32 or x64 platform.
-* **app-Demo-GLFW** will compile without any further installation.
+* Set the **app-Demo-GLFW** project as the active one. It will compile without any further installation.
 
 **Compile and run app-Demo-Qt and app-Viewer-Qt with Visual Studio**
 * The Qt demos in SLProject are using a custom build step to be able to utilise the Qt metacompiler.
