@@ -18,7 +18,10 @@ If you are a contributor to the SLProject please follow the following coding sty
  * Try to use short names for variable that are used very often.
  * The std name space is included.
  * Basic types are redefined with typedefs in SL.h (SLint for int etc.)
- * Standard vectors are typedefed and begin with SLV (SLVint in SL.h, SLVMesh in SLMesh.h)
+ * Standard containers typedefed and begin with: 
+   * typedef std::vector<SLMesh*>  SLVMesh;
+   * typedef std::map<SLMesh*>  SLMMesh;
+   * typedef std::queue<SLMesh*>  SLQMesh;
 
 **Formatting**
 
