@@ -11,4 +11,3 @@
 * [Coding Style Guidelines for Contributors](https://github.com/cpvrlab/SLProject/wiki/Coding-Style-Guidelines)
 * [Online Documentation](http://cpvrlab.github.io/SLProject_doc/html/index.html)
 * [Back to the SLProject Homepage](http://cpvrlab.github.io/SLProject_doc/)
-=======
