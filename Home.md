@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 **Welcome to the SLProject wiki!**
 
 * [SLProject Features](https://github.com/cpvrlab/SLProject/wiki/SLProject-Features)
@@ -11,3 +12,6 @@
 * [Coding Style Guidelines for Contributors](https://github.com/cpvrlab/SLProject/wiki/Coding-Style-Guidelines)
 * [Online Documentation](http://cpvrlab.github.io/SLProject/html/index.html)
 * [Back to the SLProject Homepage](http://cpvrlab.github.io/SLProject/)
+=======
+Welcome to the SLProject wiki!
+>>>>>>> 6a0b6702313e0ea07d1c406aeb39f24bb2845ff9
