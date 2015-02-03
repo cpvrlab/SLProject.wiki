@@ -9,6 +9,6 @@
 * [How to build the minimal OpenGL Apps](https://github.com/cpvrlab/SLProject/wiki/Build-minimal-OpenGL-apps)
 * [How to generate the documentation](https://github.com/cpvrlab/SLProject/wiki/Generate-the-Documentation)
 * [Coding Style Guidelines for Contributors](https://github.com/cpvrlab/SLProject/wiki/Coding-Style-Guidelines)
-* [Online Documentation](http://cpvrlab.github.io/SLProject/html/index.html)
+* [Online Documentation](http://cpvrlab.github.io/SLProject_doc/html/index.html)
 * [Back to the SLProject Homepage](http://cpvrlab.github.io/SLProject_doc/)
 =======
