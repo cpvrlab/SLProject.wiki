@@ -21,7 +21,7 @@ If you are a contributor to the SLProject please follow the following coding sty
  * Standard containers typedefed and begin with: 
    * SLV: typedef std::vector<SLMesh*>  SLVMesh;
    * SLL: typedef std::list<SLMesh*>  SLLMesh;
-   * SLM: typedef std::map<SLMesh*>  SLMMesh;
+   * SLM: typedef std::map<int, SLMesh*> SLMMesh;
    * SLQ: typedef std::queue<SLMesh*>  SLQMesh;
 
 **Formatting**
