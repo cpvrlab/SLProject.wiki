@@ -19,9 +19,10 @@ If you are a contributor to the SLProject please follow the following coding sty
  * The std name space is included.
  * Basic types are redefined with typedefs in SL.h (SLint for int etc.)
  * Standard containers typedefed and begin with: 
-   * typedef std::vector<SLMesh*>  SLVMesh;
-   * typedef std::map<SLMesh*>  SLMMesh;
-   * typedef std::queue<SLMesh*>  SLQMesh;
+   * SLV: typedef std::vector<SLMesh*>  SLVMesh;
+   * SLL: typedef std::list<SLMesh*>  SLLMesh;
+   * SLM: typedef std::map<SLMesh*>  SLMMesh;
+   * SLM: typedef std::queue<SLMesh*>  SLQMesh;
 
 **Formatting**
 
