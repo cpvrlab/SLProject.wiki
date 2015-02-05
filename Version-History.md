@@ -1,3 +1,7 @@
+* **Version 1.10**, 7-FEB-2015:
+ * New: Skeleton animation (see the new set of example applications)
+ * New: Re-designed node animations
+ * New: LeapMotion device interface
 * **Version 1.00**, 1-OCT-2014: This major release is not anymore backwards compatible:
  * The SLProject library is now separated as a library from the applications.
  * Simplified SLNode class: There is no more SLGroup and SLShape class needed.
