@@ -6,7 +6,7 @@
 * **Under Windows:**
  * Clone the GIT repository into a directory of your choice
  * Start the Qt Creator and open the SLProject.pro file with the menu File > Open File or Project.
- * We recommend the Microsoft Platform tools with the !VisualStudio compiler. MinGW compiles very slow and is not recommended.
+ * We recommend the Microsoft Platform tools with the VisualStudio compiler. MinGW compiles very slow and is not recommended.
 * **Under Mac OSX:**
  * Download and install also [X11 for Quartz](http://xquartz.macosforge.org/)
  * Clone the GIT repository into a directory of your choice
@@ -18,7 +18,7 @@
  * !ToDo
 
 
-* Click in the right bar on Project and deselect the Shadow Build option.
+* Click in the right bar on Project and deselect the **Shadow Build option**.
 * In the Build Step Details of the project dialogue deselect the QML Debugging option.
 * Click on SLProject in the project tree and choose Rebuild.
 * Click the green run arrow to start the selected application.
