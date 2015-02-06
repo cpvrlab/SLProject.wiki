@@ -16,6 +16,8 @@ You need to install the following:
 * [Android SDK](http://developer.android.com/sdk/index.html)
  * Use the installer version since it's the easiest way. 
  * Run the 'SDK Manager' after installing and update the android packages.
+* VS-Android:
+ * Install it running the install script: ../SLProject/lib-SLExternal/vs-android/MSBuild/install_vs2013.cmd
 
 Now when everything is installed do the following:
 * Connect an Android device with the USB cable.
