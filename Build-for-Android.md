@@ -16,7 +16,7 @@ You need to install the following:
 * [Android SDK](http://developer.android.com/sdk/index.html)
  * Use the installer version since it's the easiest way. 
  * Run the 'SDK Manager' after installing and update the android packages.
-* VS-Android:
+* [VS-Android](http://code.google.com/p/vs-android):
  * Install it running the install script: ../SLProject/lib-SLExternal/vs-android/MSBuild/install_vs2013
 * Copy also all the assets (textures, models and shaders) with the batch file copyDataIntoAssets.bat into the apk folder (app-Demo-Android\apk\assets\). You have to type 3 times D to create the directories.
 
