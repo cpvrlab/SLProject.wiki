@@ -17,7 +17,8 @@ You need to install the following:
  * Use the installer version since it's the easiest way. 
  * Run the 'SDK Manager' after installing and update the android packages.
 * VS-Android:
- * Install it running the install script: ../SLProject/lib-SLExternal/vs-android/MSBuild/install_vs2013.cmd
+ * Install it running the install script: ../SLProject/lib-SLExternal/vs-android/MSBuild/install_vs2013
+* Copy also all the assets (textures, models and shaders) with the batch file copyDataIntoAssets.bat into the apk folder (app-Demo-Android\apk\assets\). You have to type 3 times D to create the directories.
 
 Now when everything is installed do the following:
 * Connect an Android device with the USB cable.
@@ -26,7 +27,6 @@ Now when everything is installed do the following:
 * The VS project is in general a static library project that is compiled with the GCC arm compiler provided in the Android NDK.
 * Start the build process by building the app-Demo-Android project. It compiles the C/C++ code, the JAVA classes and builds, signs and installs the apk on the device.
 * Until now I was not able to use the debugger via the adb (Android Debug Bridge).
-* The project has a prebuild step that copies all the assets (textures, models and shaders) into the apk folder (_globals/GUI/Android/apk/assets).
 * When the app runs the first time it extracts the compressed asset files into the apps folder on the device.
 * The debug configuration has a postbuild step that starts the logging with adb (adb logcat SLProject:I  *:S).
 * In the debug configuration the apk is automatically signed with a development certificate.
