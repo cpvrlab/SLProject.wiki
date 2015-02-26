@@ -5,6 +5,7 @@ This page serves as an introdoction on how to work with a forked SLProject and h
 #### Setup
 
 To get your Github fork up and running follow these steps
+
 1. Click the 'Fork' button in the top right on the project page.
 
 2. Github will create a new forked repository on your Github account and take you there. In case the page didn't load automatically, go to your profile and find the forked repository of SLProject.
