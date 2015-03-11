@@ -1,8 +1,9 @@
 After cloning the GIT repository you will have the following folders in the trunc folder:
 
 * **_data**: Folder with assets loaded at run time
- * **fonts**: Folder with font images
  * **images**: Folder with texture images
+   * **fonts**: Folder with font images
+   * **textures**: Folder with texture images
  * **models**: Folder with 3DS model files
 * **_lib**: static library files linked by the applications. Pre-built only for Mac OSX. For all other OS the libraries are generated during the build process. 
 * **app-Demo-Android**: VisualStudio project that builds the demo app for android (APK).
