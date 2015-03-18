@@ -19,7 +19,7 @@
   * **ch04_HelloCube_Net**: Renders a wire frame cube with perspective projection without OpenGL. Demo for the simple use of a modelview and projection matrix.
   * **lib-SLProject**: The main SLProject library code.
 
-* Set either the **Debug or Release** configuration and either the Win32 or x64 platform. <font color="red">Do not use the Mixed Platform</font>
+* Set either the **Debug or Release** configuration and either the Win32 or x64 platform. **Do not use the Mixed Platform**.
 * Set the **app-Demo-GLFW** project as the active one. It will compile without any further installation.
 
 **Compile and run app-Demo-Qt and app-Viewer-Qt with Visual Studio**
