@@ -12,6 +12,7 @@ After cloning the GIT repository you will have the following folders in the trun
 * **app-Demo-Qt**: VisualStudio or QtCreator project that builds the demo app with the Qt GUI library.
 * **app-NodeManipulationDemo**: VisualStudio or QtCreator project that builds an app for demonstration of transforms.
 * **app-Viewer-Qt**: VisualStudio or QtCreator project that builds the extended viewer app with the Qt GUI library.
+* **app-VolumeRendering**: A minimal OpenGL application for testing different volume rendering approaches.
 * **ch09_TextureMapping**: Folder of the minimal OpenGL ES C++ application with texture mapping (IDE: VisualStudio or Qt Creator).
 * **ch09_TextureMapping_Java**: Folder of the minimal OpenGL ES Java application with texture mapping (IDE: Eclipse).
 * **ch09_TextureMapping_Net**: Folder of the minimal OpenGL ES C# application with texture mapping (IDE: Visual Studio).
