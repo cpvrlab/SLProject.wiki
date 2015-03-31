@@ -1,3 +1,6 @@
+* **Version 1.11**, 31-MAR-2015:
+ * New: Volume rendering test application
+ * New: 3D-texture mapping
 * **Version 1.10**, 7-FEB-2015:
  * New: Skeleton animation (see the new set of example applications)
  * New: Re-designed node animations
