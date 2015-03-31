@@ -15,8 +15,14 @@
  * Choose **Desktop Qt 5.x for clang 64bit** build environment and press Configure
  * Build with the menu command **Build > Build all**
 * **Under Linux:**
- * Clone the GIT repository into a directory of your choice
- * !ToDo
+ * **Ubuntu:**
+   * Install the necessary packages: `sudo apt-get install git qtcreator libxcursor-dev libxrandr-dev libxi-dev libxinerama-dev libpng-dev libudev-dev`
+    * Clone the GIT repository into a directory of your choice: `git clone --recursive https://github.com/cpvrlab/SLProject.git`
+    * Start the Qt Creator and open the SLProject.pro file with the menu **File > Open File or Project**
+    * If you want to speed up the compilation, you can either:
+      * Add `MAKEFLAGS=-j<NumberOfProcessors-1>` to the project's build environment
+      * Add `export MAKEFLAGS=$(($(nproc)-1))` to `~/.profile` or the like and restart Qt creator with this setting (you'll have to restart your window manager in order for the change to take effect).
+      * *Note:* It is recommended to use one core less than available for compilation as maxing out your CPU can cause freezes on some systems.
 
 
 * Click in the right bar on Project and deselect the **Shadow Build option**.
