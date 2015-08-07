@@ -1,3 +1,6 @@
+* **Version 1.20**, 05-AUG-2015:
+ * New: SLBackground class for gradient or textured OpenGL background
+ * New: Massive reduction to 20% of the previous memory consumption for the uniform grids that accelerate ray tracing.
 * **Version 1.11**, 31-MAR-2015:
  * New: Volume rendering test application
  * New: 3D-texture mapping
