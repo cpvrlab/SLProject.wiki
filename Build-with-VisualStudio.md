@@ -10,6 +10,7 @@
     * **lib-SLExternal-Android**: The same as above but with different settings for Android.
   * **app-Demo-Android**: Demo application running the default scenes for Android devices. See the [Build for Android](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android) wiki for instructions.
   * **app-Demo-GLFW**: Demo application running the default scenes using GLFW3 as a windowing system.
+  * **app-Demo-GLFW-OPENCV**: Demo application with GLFW and OpenCV for live camera stream.
   * **app-Demo-Qt**: Demo application running the default scenes using Qt as a windowing system.
   * **app-Viewer-Qt**: Demo application running the default scenes. Window handling and custom GUI are done using Qt.
   * **app-NewNodeTesting**: A small demo application that visualizes how nodes in a scene graph can be manipulated.
