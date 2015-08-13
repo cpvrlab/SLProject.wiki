@@ -3,7 +3,7 @@
  * New: Massive reduction to 20% of the previous memory consumption for the uniform grids that accelerate ray tracing.
  * New: SLDisk and SLLens 3D object based on the revolution object SLRevolver.
  * New: Animation Skeleton visualization
- * New: Inclusion of the OpenCV library for live camera stream into a texture or the background image.
+ * New: Inclusion of the OpenCV library for live camera stream into a texture or the background image. See app-Demo-GLFW in the source file glfwMain.cpp.
 * **Version 1.11**, 31-MAR-2015:
  * New: Volume rendering test application
  * New: 3D-texture mapping
