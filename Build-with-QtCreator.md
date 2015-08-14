@@ -24,8 +24,9 @@
       * *Note:* It is recommended to use one core less than available for compilation as maxing out your CPU can cause freezes on some systems.
 
 
-* Click in the right bar on Project and deselect the **Shadow Build option**.
+* **Click in the right bar on Project and deselect the Shadow Build option**.
 * In the Build Step Details of the project dialogue deselect the QML Debugging option.
 * Click on SLProject in the project tree and choose Rebuild.
 * Click the green run arrow to start the selected application.
 * Above the green run arrow you can choose another startup application.
+<font color="red">This is some text!</font>
