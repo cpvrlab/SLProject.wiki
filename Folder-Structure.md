@@ -13,6 +13,8 @@ After cloning the GIT repository you will have the following folders in the trun
 * **app-NodeManipulationDemo**: VisualStudio or QtCreator project that builds an app for demonstration of transforms.
 * **app-Viewer-Qt**: VisualStudio or QtCreator project that builds the extended viewer app with the Qt GUI library.
 * **app-VolumeRendering**: A minimal OpenGL application for testing different volume rendering approaches.
+* **ch04_HelloCube_Java**: A minimal Java application that draws a spinnig cube in 3D without OpenGL. It demonstrates the core transforms of the cubes vertices with a viewport, modelview and projection matrix. 
+* **ch04_HelloCube_Net**: The same as the previous but in .NET-C# that runs also in Mono-C#.  
 * **ch09_TextureMapping**: Folder of the minimal OpenGL ES C++ application with texture mapping (IDE: VisualStudio or Qt Creator).
 * **ch09_TextureMapping_Java**: Folder of the minimal OpenGL ES Java application with texture mapping (IDE: Eclipse).
 * **ch09_TextureMapping_Net**: Folder of the minimal OpenGL ES C# application with texture mapping (IDE: Visual Studio).
