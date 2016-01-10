@@ -1,5 +1,7 @@
-After cloning the GIT Repository you have to generate the HTML documentation.
-
+**Clone the GIT Repo SLProject_doc**
+* Clone GIT Repo SLProject_doc into the SLProject folder
+* Rename the folder into _doc
+ 
 **Download Doxygen and the Graphviz tool**
 * Doxygen is a tool that can generate an HTML documentation from the source code.
 * You can download it for free at: http://www.stack.nl/~dimitri/doxygen/
