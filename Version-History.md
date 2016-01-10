@@ -1,3 +1,6 @@
+* **Version 1.30**, 10-JAN-2016:
+ * New: OpenGL forward compatibility:
+   * Shader remain unchanged and are still backwards compatible to GLSL 110. For forward compatible contexts 3.0 and higher shaders are parsed and upgraded. See SLGLShader::generate
 * **Version 1.20**, 05-AUG-2015:
  * New: SLBackground class for gradient or textured OpenGL background
  * New: Massive reduction to 20% of the previous memory consumption for the uniform grids that accelerate ray tracing.
