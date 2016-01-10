@@ -5,7 +5,7 @@
 * **Version 1.20**, 05-AUG-2015:
  * New: SLBackground class for gradient or textured OpenGL background
  * New: Massive reduction to 20% of the previous memory consumption for the uniform grids that accelerate ray tracing.
- * New: SLDisk and SLLens 3D object based on the revolution object SLRevolver.
+ * New: [SLDisk](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_disk.html#details) and [SLLens](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_lens.html#details) 3D object based on the revolution object SLRevolver.
  * New: Animation Skeleton visualization
  * New: Inclusion of the OpenCV library for live camera stream into a texture or the background image. See app-Demo-GLFW in the source file glfwMain.cpp.
 * **Version 1.11**, 31-MAR-2015:
