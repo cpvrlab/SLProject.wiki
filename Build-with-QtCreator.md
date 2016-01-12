@@ -15,7 +15,7 @@
  * Build with the menu command **Build > Build all**
 * **Under Linux:**
  * **Ubuntu:**
-   * Install the necessary packages: `sudo apt-get install git qtcreator libxcursor-dev libxrandr-dev libxi-dev libxinerama-dev libpng-dev libudev-dev`
+   * Install the necessary packages: `sudo apt-get install git qtcreator libXxf86vm-dev libxcursor-dev libxrandr-dev libxi-dev libxinerama-dev libpng-dev libudev-dev`
     * Clone the GIT repository into a directory of your choice: `git clone --recursive https://github.com/cpvrlab/SLProject.git`
     * Start the Qt Creator and open the SLProject.pro file with the menu **File > Open File or Project**
     * If you want to speed up the compilation, you can either:
