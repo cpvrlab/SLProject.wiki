@@ -24,6 +24,15 @@ If you are a contributor to the SLProject please follow the following coding sty
    * SLM: typedef std::map<int, SLMesh*> SLMMesh;
    * SLQ: typedef std::queue<SLMesh*>  SLQMesh;
  * All enumerations are defined in SLEnum.h
+```c++
+//! Mouse button codes
+enum SLMouseButton
+{   MB_none,
+    MB_left,
+    MB_middle,
+    MB_right
+};
+```
 
 **Formatting**
 
