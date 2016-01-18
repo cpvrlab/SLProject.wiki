@@ -1,7 +1,7 @@
 * **Version 1.30**, 10-JAN-2016:
  * New: OpenGL forward compatibility: Shader remain unchanged and are still backwards compatible to GLSL 110. For forward compatible contexts 3.0 and higher shaders are parsed and upgraded. See [SLGLShader] (http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_shader.html#details) in the documentation.
  * New: The class [SLGLVertexArray] (http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_vertex_array.html#details) replaces the class SLGLBuffer and simplifies the OpenGL rendering massively.
- * New: Implemented Travis and [AppVeyor] (https://ci.appveyor.com/project/MarcusHudritsch/slproject) Build Tests
+ * New: Implemented [Travis] (https://travis-ci.org/cpvrlab/SLProject) and [AppVeyor] (https://ci.appveyor.com/project/MarcusHudritsch/slproject) Build Tests
  * New: Overall test of all scenes with startup parameter testScene=0 with the app-demo-GLFW and app-demo-Qt.
 * **Version 1.20**, 05-AUG-2015:
  * New: SLBackground class for gradient or textured OpenGL background
