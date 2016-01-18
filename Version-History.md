@@ -4,7 +4,7 @@
  * New: Implemented [Travis] (https://travis-ci.org/cpvrlab/SLProject) and [AppVeyor] (https://ci.appveyor.com/project/MarcusHudritsch/slproject) Build Tests
  * New: Overall test of all scenes with startup parameter testScene=0 with the app-demo-GLFW and app-demo-Qt.
 * **Version 1.20**, 05-AUG-2015:
- * New: SLBackground class for gradient or textured OpenGL background
+ * New: [SLBackground] (http://cpvrlab.github.io/SLProject_doc/html/class_s_l_background.html#details) class for gradient or textured OpenGL background
  * New: Massive reduction to 20% of the previous memory consumption for the uniform grids that accelerate ray tracing.
  * New: [SLDisk](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_disk.html#details) and [SLLens](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_lens.html#details) 3D object based on the revolution object SLRevolver.
  * New: Animation Skeleton visualization
