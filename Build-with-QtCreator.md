@@ -17,7 +17,8 @@
  * **Ubuntu:**
    * Install the necessary packages: 
      * `sudo apt-get install git qt5-default qtcreator`
-     * `sudo apt-get install libXxf86vm-dev libxcursor-dev libxrandr-dev libxi-dev libxinerama-dev` 
+     * `sudo apt-get install libXxf86vm-dev libxcursor-dev` 
+     * `sudo apt-get install libxrandr-dev libxi-dev libxinerama-dev` 
      * `sudo apt-get install libpng-dev libudev-dev`
     * Clone the GIT repository into a directory of your choice: `git clone --recursive https://github.com/cpvrlab/SLProject.git`
     * Start the Qt Creator and open the SLProject.pro file with the menu **File > Open File or Project**
