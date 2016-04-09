@@ -9,7 +9,7 @@ git clone --recursive https://github.com/cpvrlab/SLProject.git
 cd SLProject
 ```
 
-*If you download only the zipped project* you won't be able to build the project because the zip file misses the submodules.
+**If you download only the zipped project file** you won't be able to build the project because the zip file misses the submodules.
 
 If you hate the console you can install the [GitHub Desktop Client] (https://desktop.github.com/) and do the same with some clicks.
 
