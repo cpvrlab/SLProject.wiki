@@ -1,5 +1,3 @@
-### How to get the SLProject
-
 The SLProject is hosted at GitHub as a GIT repository.
 [GIT](http://git-scm.com/) is a distributed versioning control system.
 
