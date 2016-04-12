@@ -14,6 +14,7 @@
  * Start the Qt Creator and open the SLProject.pro file with the menu **File > Open File or Project**
  * Choose **Desktop Qt 5.x for clang 64bit** build environment and press Configure
  * Build with the menu command **Build > Build all**
+ * Ignore the errors due to the OpenCV dylibs.
 * **Under Linux:**
  * **Ubuntu:**
    * Install the necessary packages: 
