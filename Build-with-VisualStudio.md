@@ -1,6 +1,7 @@
 * Clone the GIT repository into a directory of your choice
 * In the root directory open the file SLProject.sln with Visual Studio 2013
-* You can download a [free Version of VisualStudio](https://www.visualstudio.com/products/visual-studio-community-vs)
+* You can download a [free Version of VisualStudio](https://www.visualstudio.com/products/visual-studio-community-vs
+  * Note on VS 2015:
 
 * You will see the following projects in the solution:
   * **External**: Virtual folder for external libraries
