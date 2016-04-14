@@ -1,7 +1,7 @@
 * Clone the GIT repository into a directory of your choice
 * In the root directory open the file SLProject.sln with Visual Studio 2013
-* You can download a [free Version of VisualStudio](https://www.visualstudio.com/products/visual-studio-community-vs
-  * Note on VS 2015:
+* You can download a [free Version of VisualStudio](https://www.visualstudio.com/products/visual-studio-community-vs)
+  * Note on VS 2015: After the project conversion the lib-SLProject project remains on the Toolset for VS2013. You have to manually change it in the properties > General > Platform Toolset and set it to Visual Studio 2015 (v140) 
 
 * You will see the following projects in the solution:
   * **External**: Virtual folder for external libraries
