@@ -3,9 +3,11 @@
 on desktop OS as well as on iOS and Android. The live video image is constantly fed into and OpenGL texture 
 that can be used as a texture on an objects material or as the scenes background. With the live video in the 
 background you can create Augmented Reality applications. Examples can be found in the demo application 
-under Load Scene > Using Video > Track Chessboard or Calibrate Camera.
+under Load Scene > Using Video > Track Chessboard or Calibrate Camera. See [Introduction Page] (http://cpvrlab.github.io/SLProject_doc/html/md__introduction.html#imageprocessing) for more information.
  * New: Platform independent Android build environment with Android Studio.
  * New: [SLLightDirect](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_light_direct.html#details) for a direct light source with or without an arrow representation.
+ * Change: Several libraries (libjpeg, libpng, zlib) removed and functionality replaced by OpenCV.
+ * Change: libovr for Oculus support removed.
 * **Version 1.30 (current)**, 10-JAN-2016:
  * New: OpenGL forward compatibility: Shader remain unchanged and are still backwards compatible to GLSL 110. For forward compatible contexts 3.0 and higher shaders are parsed and upgraded. See [SLGLShader] (http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_shader.html#details) in the documentation.
  * New: The class [SLGLVertexArray] (http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_vertex_array.html#details) replaces the class SLGLBuffer and simplifies the OpenGL rendering massively.
