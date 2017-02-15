@@ -3,7 +3,8 @@
 * You can download a [free Version of VisualStudio](https://www.visualstudio.com/products/visual-studio-community-vs)
 
 * Set either the **Debug or Release** configuration and the **x64 platform**.
-* Set the **app-Demo-GLFW** project as the active one. It will compile without any further installation.
+* Set the **app-Demo-GLFW** project as the active one by right-click > Set as Startup Program
+* Build the project by right-click > Build. It should build without error.
 
 **Compile and run app-Demo-Qt and app-Viewer-Qt with Visual Studio**
 * The Qt demos in SLProject are using a custom build step to be able to utilize the Qt metacompiler.
