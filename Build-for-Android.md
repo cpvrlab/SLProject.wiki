@@ -10,4 +10,5 @@
   * Open the **SDK manager** with **Tools > Android > SDK Manager**
   * Select the tab **SDK Tools**
   * Check the **NDK** option and click Apply
-* Install cmake if the IDE states it as missing.
+* The SLProject C++ library is configured with **cmake** in the **CMakeList.txt** file.
+  * Install **cmake** if the IDE states it as missing.
