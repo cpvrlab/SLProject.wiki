@@ -6,9 +6,9 @@ After cloning the GIT repository you will have the following folders in the trun
    * **textures**: Folder with texture images
  * **models**: Folder with 3DS model files
 * **_lib**: static library files linked by the applications. Pre-builts for OpenCV for all platforms.
-* **app-Demo-Android**: VisualStudio project that builds the demo app for android (APK).
+* **app-Demo-Android**: Android Studio project folder for the Android version of the demo app.
 * **app-Demo-GLFW**: VisualStudio or QtCreator project that builds the demo app with the GLFW GUI library.
-* **app-Demo-iOS**: XCode Project for Mac OSX for iOS5 demo app.
+* **app-Demo-iOS**: XCode Project for Mac OSX for iOS demo app.
 * **app-Demo-Qt**: VisualStudio or QtCreator project that builds the demo app with the Qt GUI library.
 * **app-NodeManipulationDemo**: VisualStudio or QtCreator project that builds an app for a demonstration of transforms.
 * **app-Viewer-Qt**: VisualStudio or QtCreator project that builds the extended viewer app with the Qt GUI library.
