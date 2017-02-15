@@ -11,6 +11,5 @@
 * [Coding Style Guidelines for Contributors](https://github.com/cpvrlab/SLProject/wiki/Coding-Style-Guidelines)
 * [How to contribute](https://github.com/cpvrlab/SLProject/wiki/How-to-contribute)
 * [Online Documentation](http://cpvrlab.github.io/SLProject_doc/html/index.html)
-* [Back to the SLProject Homepage](http://cpvrlab.github.io/SLProject_doc/)
 * Build on Linux GCC 4.8: [![Build Status](https://travis-ci.org/cpvrlab/SLProject.svg?branch=master)](https://travis-ci.org/cpvrlab/SLProject)
 * Build in Visual Studio 2013: [![Build Status](https://ci.appveyor.com/api/projects/status/d101mkgdfy4lqe01?svg=true)](https://ci.appveyor.com/project/MarcusHudritsch/slproject)
