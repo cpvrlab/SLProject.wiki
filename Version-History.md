@@ -4,7 +4,7 @@ on desktop OS as well as on iOS and Android. The live video image is constantly 
 that can be used as a texture on an objects material or as the scenes background. With the live video in the 
 background you can create Augmented Reality applications. Examples can be found in the demo application 
 under Load Scene > Using Video > Track Chessboard or Calibrate Camera. See [Introduction Page] (http://cpvrlab.github.io/SLProject_doc/html/md__introduction.html#imageprocessing) for more information.
- * New: Platform independent Android build environment with Android Studio.
+ * New: [Platform independent Android build](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android) environment with Android Studio.
  * New: Updated [Android App-Store](https://play.google.com/store/apps/details?id=ch.fhnw.comgr) app version.
  * New: [SLLightDirect](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_light_direct.html#details) for a direct light source with or without an arrow representation.
  * Change: Several libraries (libjpeg, libpng, zlib) removed and functionality replaced by OpenCV.
