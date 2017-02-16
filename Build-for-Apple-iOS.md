@@ -1,4 +1,4 @@
-The iOS project is tested to work in the following environment:
+The iOS project in the subfolder **app-Demo-iOS** is tested in the following environment:
 * OSX 10.10 or newer
 * XCode 8.0 or newer (available on the App Store)
 * 64 bit device with iOS 8 or newer
