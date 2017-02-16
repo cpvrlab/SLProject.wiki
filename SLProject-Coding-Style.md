@@ -2,7 +2,7 @@ If you are a contributor to the SLProject please follow the following coding sty
 
 **Naming Convention**
 
- * Everything is in English (names, comments just everything!)
+ * **Everything is in English** (names, comments just everything!)
  * **Data type** names (classes, structs, typedefs & enums) begin with a big **SL**
    * All classes that contain OpenGL code begin with **SLGL**
    * All classes that contain OpenCV code begin with **SLCV**
@@ -12,7 +12,7 @@ If you are a contributor to the SLProject please follow the following coding sty
  * **Private members** variables begin with an underscore (e.g.: _sceneViewCamera)
    * **Setters** have the same name as the member variable without the underscore
    * **Getters** have the same name as the member variable without the underscore
- * All names use camel case (e.g.: camelCase(), SLSceneView)
+ * All names use **camel case** (e.g.: camelCase(), SLSceneView)
  * All classes should use initialization lists for non basic types to increase efficency                                         
  * Pointer and referenc symbols are always on the left (Type\* ptr, Type& ref)
  * When declaring multiple pointers or references always use a new line per variable. Don't do this: Type\* ptr, \*ptr2, \*ptr2;
@@ -20,7 +20,7 @@ If you are a contributor to the SLProject please follow the following coding sty
  * Try to use short names for variable that are used very often.
  * The std name space is included.
  * Basic types are redefined with typedefs in SL.h (SLint for int etc.)
- * Standard containers typedefed and begin with: 
+ * **Standard containers typedefed** and begin with: 
    * SLV: typedef std::vector<SLMesh*>  SLVMesh;
    * SLL: typedef std::list<SLMesh*>  SLLMesh;
    * SLM: typedef std::map<int, SLMesh*> SLMMesh;
