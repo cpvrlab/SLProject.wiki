@@ -1,4 +1,4 @@
-* **Platform independent** real time 3D rendering with OpenGL ES3 on Windows, Mac OSX, Linux, Android (Android 5+ (SDK 21+)) and Apple iOS 6.
+* **Platform independent** real time 3D rendering with OpenGL ES3 on Windows, Mac OSX, Linux, Android (SDK 21+) and Apple iOS8.
 * **Platform independent Code** in C++ or GLSL
 * **Hierarchical Scene Graph** with grouping and referencing.
   * **View Frustum Culling** for optimal rendering of large scenes
@@ -11,7 +11,7 @@
 * **Simple 2D GUI Buttons** for hierarchical menus.
 * **Space Partitioning** with axis aligned bounding volume hierarchy combined with uniform grids
 * **Object Picking** with fast ray casting
-* **Ray Tracing** as an alternative renderer  
+* **Ray Tracing** as an alternative renderer. It is highly optimized and runs 100% parallel on all available cores also on mobile devices.  
 * **Path Tracing** as an alternative renderer
 * **NEW: Image Processing with OpenCV**.
   * **Live Video Capture** on all platforms.
