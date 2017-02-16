@@ -1,0 +1,1 @@
+* Install latest LT Ubuntu Setup for 64 bit
