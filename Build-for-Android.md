@@ -11,7 +11,7 @@
   * Select the tab **SDK Tools**
     * Check the **NDK** option and click **Apply**
     * Check also the **Google USB Driver** option and click **Apply**
-* If the missing NDK error is still present, restart Android Studio and install possibly new package updates.
+  * If the missing NDK error is still present, restart Android Studio and install possibly new package updates.
 * The SLProject C++ library is configured with **cmake** in the **CMakeList.txt** file.
   * Install **cmake** if the IDE states it as missing.
 * Build the project with **Hammer button** or with **Build > Make Project (Ctrl-F9)**
