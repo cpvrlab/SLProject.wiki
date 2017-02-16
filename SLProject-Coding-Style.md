@@ -3,7 +3,9 @@ If you are a contributor to the SLProject please follow the following coding sty
 **Naming Convention**
 
  * Everything is in English (names, comments just everything!)
- * All data type names (classes, structs, typedefs & enums) begin with a big SL
+ * All data type names (classes, structs, typedefs & enums) begin with a big **SL**
+   * All classes that contain OpenGL code begin with **SLGL**
+   * All classes that contain OpenCV code begin with **SLCV**
  * All class headers are within a file of the same name with the extension .h
  * All class implementations are within a file of the same name with the extension .cpp
  * All method names begin with a small letter
