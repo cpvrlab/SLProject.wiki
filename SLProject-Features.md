@@ -1,4 +1,4 @@
-* **Platform independent** real time 3D rendering with OpenGL ES2 on Windows, Mac OSX, Linux, Android and Apple iOS
+* **Platform independent** real time 3D rendering with OpenGL ES3 on Windows, Mac OSX, Linux, Android (Android 5+ (SDK 21+)) and Apple iOS 6.
 * **Platform independent Code** in C++ or GLSL
 * **Hierarchical Scene Graph** with grouping and referencing.
 * **3D File Import** for many formats (e.g. OBJ, FBX, 3DS, DXF, BLEND)
