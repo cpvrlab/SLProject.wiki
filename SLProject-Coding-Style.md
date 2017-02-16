@@ -25,7 +25,7 @@ If you are a contributor to the SLProject please follow the following coding sty
    * SLL: typedef std::list<SLMesh*>  SLLMesh;
    * SLM: typedef std::map<int, SLMesh*> SLMMesh;
    * SLQ: typedef std::queue<SLMesh*>  SLQMesh;
- * All enumerations are defined in SLEnum.h and have the following pattern:
+ * **Enumerations** are defined in SLEnum.h and have the following pattern:
 ```c++
 //! Mouse button codes
 enum SLMouseButton
