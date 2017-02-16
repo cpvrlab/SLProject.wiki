@@ -14,3 +14,5 @@
 * The SLProject C++ library is configured with **cmake** in the **CMakeList.txt** file.
   * Install **cmake** if the IDE states it as missing.
 * Build the project with **Hammer button** or with **Build > Make Project (Ctrl-F9)**
+* After successful build you can start the app on a USB-connected device by clicking the **green start button**.
+  * If your device is not listed in the **Deployment Targets** dialog please check again your USB driver. In some cases, you have to download the appropriate driver from the device manufacturer.
