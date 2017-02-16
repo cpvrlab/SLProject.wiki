@@ -25,4 +25,7 @@
   * git clone -q --branch=master https://github.com/cpvrlab/SLProject.git
   * git submodule update --init --recursive
 * Open QtCreator
+  * Open the SLProject project file SLProject.pro
+  * Build all projects
+  * Press Start
   
