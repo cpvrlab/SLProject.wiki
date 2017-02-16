@@ -6,7 +6,7 @@
 * The SLProject demo app targets the **Android SDK 24** (= Android 6.0)
   * If not installed the IDE gives you a link for all missing SDK versions. 
   * Click on it to install it.
-* The SLProject uses the Android NDK (native development kit).
+* The SLProject uses the **Android NDK** (native development kit).
   * Open the **SDK manager** with **Tools > Android > SDK Manager**
   * Select the tab **SDK Tools**
     * Check the **NDK** option and click **Apply**
