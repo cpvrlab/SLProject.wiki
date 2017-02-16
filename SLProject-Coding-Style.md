@@ -3,15 +3,15 @@ If you are a contributor to the SLProject please follow the following coding sty
 **Naming Convention**
 
  * Everything is in English (names, comments just everything!)
- * All data type names (classes, structs, typedefs & enums) begin with a big **SL**
+ * **Data type** names (classes, structs, typedefs & enums) begin with a big **SL**
    * All classes that contain OpenGL code begin with **SLGL**
    * All classes that contain OpenCV code begin with **SLCV**
- * All class headers are within a file of the same name with the extension .h
- * All class implementations are within a file of the same name with the extension .cpp
- * All method names begin with a small letter
- * All private member variables begin with an underscore (e.g.: _sceneViewCamera)
- * All setters have the same name as the member variable without the underscore
- * All getters have the same name as the member variable without the underscore
+ * **Class headers** are within a file of the same name with the extension .h
+ * **Class implementations** are within a file of the same name with the extension .cpp
+ * **Method names** begin with a small letter
+ * **Private members** variables begin with an underscore (e.g.: _sceneViewCamera)
+   * **Setters** have the same name as the member variable without the underscore
+   * **Getters** have the same name as the member variable without the underscore
  * All names use camel case (e.g.: camelCase(), SLSceneView)
  * All classes should use initialization lists for non basic types to increase efficency                                         
  * Pointer and referenc symbols are always on the left (Type\* ptr, Type& ref)
