@@ -7,8 +7,8 @@ After cloning the GIT repository you will have the following folders in the trun
    * **configurations**: Folder for the camera calibration files
  * **models**: Folder with 3DS model files
 * **_lib**: static library files linked by the applications. Pre-builts for OpenCV for all platforms.
-* **app-Demo-Android**: Android Studio project folder for the Android version of the demo app.
-* **app-Demo-GLFW**: VisualStudio or QtCreator project that builds the demo app with the GLFW GUI library.
+* **app-Demo-Android**: Android Studio project folder of the demo app.
+* **app-Demo-GLFW**: VisualStudio or QtCreator project for the demo app with the GLFW GUI library.
 * **app-Demo-iOS**: XCode Project for Mac OSX for iOS demo app.
 * **app-Demo-Qt**: VisualStudio or QtCreator project that builds the demo app with the Qt GUI library.
 * **app-NodeManipulationDemo**: VisualStudio or QtCreator project that builds an app for a demonstration of transforms.
@@ -17,6 +17,7 @@ After cloning the GIT repository you will have the following folders in the trun
 * **exercises**: Folder with module exercises:
  * **ch04_HelloCube_Java**: A minimal Java application that draws a spinning cube in 3D without OpenGL. It demonstrates the core transforms of the cube's vertices with a viewport, model-view and projection matrix. 
  * **ch04_HelloCube_Net**: The same as the previous but in .NET-C# that runs also in Mono-C#.   
+ * **ch04_HelloCube_Qt**: The same as the previous but with Qt in C++.   
  * **ch06_ColorCube**: Folder for minimal OpenGL application with minimal GLSL shader.  
  * **ch07_DiffuseCube**: Folder for minimal OpenGL application with minimal diffuse lighting shader.  
  * **ch09_TextureMapping**: Folder of the minimal OpenGL ES C++ application with texture mapping (IDE: VisualStudio or Qt Creator).
