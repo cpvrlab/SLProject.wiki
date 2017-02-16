@@ -16,5 +16,6 @@
   * cd ~/opencv
   * mkdir build
   * cd build
-  * cmake -DCMAKE_BUILD_TYPE=Release -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib/modules ../opencv
+  * cmake -DCMAKE_BUILD_TYPE=Debug -DOPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules -DCMAKE_INSTALL_PREFIX=/usr/local ../../opencv
+  * make -j7 # runs 7 jobs in parallel
   
