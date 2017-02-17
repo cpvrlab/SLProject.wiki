@@ -13,7 +13,7 @@
  * In the Build Step Details of the project dialogue deselect the QML Debugging option.
 * **Under Mac OSX:**
  * Clone the GIT repository into a directory of your choice
- * Start the Qt Creator and open the SLProject.pro file with the menu **File > Open File or Project**
+ * Start the Qt Creator and open the SLProject.pro file
  * Choose **Desktop Qt 5.x for clang 64bit** build environment and press Configure
  * **Important:** Click in the right bar on Project and **deselect the Shadow Build option**.
  * In the Build Step Details of the project dialogue deselect the QML Debugging option.
@@ -24,6 +24,8 @@
  * Above the green run arrow you can choose another startup application.
 * **Under Linux:**
  * See wiki on [Setup Ubuntu for SLProject](https://github.com/cpvrlab/SLProject/wiki/Setup-Ubuntu-for-SLProject)
+ * Clone the GIT repository into a directory of your choice
+ * Start the Qt Creator and open the SLProject.pro file
  * **Important:** Click in the right bar on Project and **deselect the Shadow Build option**.
  * In the Build Step Details of the project dialogue deselect the QML Debugging option.
  * Click on SLProject in the project tree and choose Rebuild.
