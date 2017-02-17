@@ -7,7 +7,7 @@ under Load Scene > Using Video > Track Chessboard or Calibrate Camera. See [Intr
  * New: [Platform independent Android build](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android) environment with Android Studio.
  * New: Updated [Android App-Store](https://play.google.com/store/apps/details?id=ch.fhnw.comgr) app version.
  * New: [SLLightDirect](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_light_direct.html#details) for a direct light source with or without an arrow representation.
- * New: Any lights can be attached to the camera node and then serve as a so-called head light ().
+ * New: All lights can be attached to any other node including the camera in the scenegraph. 
  * Change: Several libraries (libjpeg, libpng, zlib) removed and functionality replaced by OpenCV.
  * Change: libovr for Oculus support removed.
 * **Version 1.30**, 10-JAN-2016:
