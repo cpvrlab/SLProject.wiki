@@ -15,6 +15,7 @@
  * Choose **Desktop Qt 5.x for clang 64bit** build environment and press Configure
  * Build with the menu command **Build > Build all**
  * Ignore the errors due to the OpenCV dylibs.
+ * If the error occurs because of a missing library **libwebp.dylib** you have to install the Google libwebp library. You do this best with [Mac-Ports](https://developers.google.com/speed/webp/docs/precompiled).
 * **Under Linux:**
  * See wiki on [Setup Ubuntu for SLProject](https://github.com/cpvrlab/SLProject/wiki/Setup-Ubuntu-for-SLProject)
 
