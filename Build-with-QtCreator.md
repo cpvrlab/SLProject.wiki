@@ -2,7 +2,7 @@
 * Make sure that you have defined the QTDIR environment variable.
 * Make sure that you add the QTDIR/bin folder to the path environment variable.
 * You need a C++ 11 ready compiler. The latest versions of GCC or LLVM clang are ok.
-* You can download the [Qt Creator IDE](http://qt-project.org/). For Windows download the MinGW version with the GNU toolchain.
+* You can download the [Qt Creator IDE](http://qt-project.org/). For Windows without Visual Studio download the MinGW version with the GNU toolchain. For Windows we recommend to build and work with Visual Studio.
 
 **Build SLProject for Qt**
 * **Under Windows:**
