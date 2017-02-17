@@ -5,8 +5,10 @@ The SLProject contains some GIT submodules. To clone all at once you need to clo
 You can clone recursively with the following command in the console:
 
 ```sh
+cd <Path where ever you want the SLProject folder>
 git clone --recursive https://github.com/cpvrlab/SLProject.git
 cd SLProject
+git submodule update --init --recursive
 ```
 
 **If you download only the zipped project file** you won't be able to build the project because the zip file misses the submodules.
