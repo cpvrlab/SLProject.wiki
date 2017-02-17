@@ -16,9 +16,7 @@
  * Build with the menu command **Build > Build all**
  * Ignore the errors due to the OpenCV dylibs.
 * **Under Linux:**
- * **Ubuntu:**
-   * See wiki on [Setup Ubuntu for SLProject](https://github.com/cpvrlab/SLProject/wiki/Setup-Ubuntu-for-SLProject)
-
+ * **Ubuntu:** See wiki on [Setup Ubuntu for SLProject](https://github.com/cpvrlab/SLProject/wiki/Setup-Ubuntu-for-SLProject)
 
 * Click in the right bar on Project and **deselect the Shadow Build option**.
 * In the Build Step Details of the project dialogue deselect the QML Debugging option.
