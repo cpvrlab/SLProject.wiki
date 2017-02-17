@@ -1,6 +1,6 @@
 * **Version 2.00**, 15-FEB-2017:
  * New: Include of the OpenCV library for integrated image processing. 
-   * Prebuilt version 3.2 for Windows, MacOS, iOS and Android are included in a submodule.
+   * OpenCV 3.2 for Windows, MacOS, iOS and Android are included in a submodule.
    * The framework can now process the images from attached live video cameras.
    * This works via OpenCV on desktop OS as well as on iOS and Android. 
    * The live video image is constantly fed into any OpenGL texture or a background texture.
