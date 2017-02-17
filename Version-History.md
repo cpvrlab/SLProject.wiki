@@ -1,9 +1,9 @@
 * **Version 2.00**, 15-FEB-2017:
  * New: **Include of the OpenCV library** for integrated image processing. OpenCV 3.2 for Windows, MacOS, iOS and Android are included in a submodule. The framework can now process the images from attached live video cameras. This works via OpenCV on desktop OS as well as on iOS and Android. The live video image is constantly fed into any OpenGL texture or a background texture. Used as background texture you can create augmented reality applications. Examples can be found in the demo application under Load Scene > Using Video > Track Chessboard or Calibrate Camera. See [Introduction Page] (http://cpvrlab.github.io/SLProject_doc/html/md__introduction.html#imageprocessing) for more information.
- * New: [Platform independent Android build](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android) environment with Android Studio.
+ * New: **[Platform independent Android build](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android)** environment with Android Studio.
  * New: Updated [Android App-Store](https://play.google.com/store/apps/details?id=ch.fhnw.comgr) app version.
- * New: [SLLightDirect](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_light_direct.html#details) for a direct light source with or without an arrow representation.
- * New: All lights can be attached to any other node including the camera in the scenegraph. 
+ * New: **[SLLightDirect](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_light_direct.html#details)** for a direct light source with or without an arrow representation.
+ * New: **All lights can be attached to any other node** including the camera in the scenegraph. 
 * **Version 1.30**, 10-JAN-2016:
  * New: OpenGL forward compatibility: Shader remain unchanged and are still backwards compatible to GLSL 110. For forward compatible contexts 3.0 and higher shaders are parsed and upgraded. See [SLGLShader] (http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_shader.html#details) in the documentation.
  * New: The class [SLGLVertexArray] (http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_vertex_array.html#details) replaces the class SLGLBuffer and simplifies the OpenGL rendering massively.
