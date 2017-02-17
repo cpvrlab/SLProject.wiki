@@ -9,19 +9,23 @@
  * Clone the GIT repository into a directory of your choice
  * Start the Qt Creator and open the SLProject.pro file with the menu File > Open File or Project.
  * We recommend the Microsoft Platform tools with the VisualStudio compiler. MinGW compiles very slow and is not recommended.
+ * **Important:** Click in the right bar on Project and **deselect the Shadow Build option**.
+ * In the Build Step Details of the project dialogue deselect the QML Debugging option.
 * **Under Mac OSX:**
  * Clone the GIT repository into a directory of your choice
  * Start the Qt Creator and open the SLProject.pro file with the menu **File > Open File or Project**
  * Choose **Desktop Qt 5.x for clang 64bit** build environment and press Configure
- * Build with the menu command **Build > Build all**
+ * **Important:** Click in the right bar on Project and **deselect the Shadow Build option**.
+ * In the Build Step Details of the project dialogue deselect the QML Debugging option.
  * Ignore the errors due to the OpenCV dylibs.
  * If the error occurs because of a missing library **libwebp.dylib** you have to install the Google libwebp library. You do this best with [Mac-Ports](https://developers.google.com/speed/webp/docs/precompiled).
+ * Click on SLProject in the project tree and choose Rebuild.
+ * Click the green run arrow to start the selected application.
+ * Above the green run arrow you can choose another startup application.
 * **Under Linux:**
  * See wiki on [Setup Ubuntu for SLProject](https://github.com/cpvrlab/SLProject/wiki/Setup-Ubuntu-for-SLProject)
-
-
-* Click in the right bar on Project and **deselect the Shadow Build option**.
-* In the Build Step Details of the project dialogue deselect the QML Debugging option.
-* Click on SLProject in the project tree and choose Rebuild.
-* Click the green run arrow to start the selected application.
-* Above the green run arrow you can choose another startup application.
+ * **Important:** Click in the right bar on Project and **deselect the Shadow Build option**.
+ * In the Build Step Details of the project dialogue deselect the QML Debugging option.
+ * Click on SLProject in the project tree and choose Rebuild.
+ * Click the green run arrow to start the selected application.
+ * Above the green run arrow you can choose another startup application.
