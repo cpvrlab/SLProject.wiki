@@ -1,5 +1,6 @@
 * **Version 2.00**, 15-FEB-2017:
- * New: Include of OpenCV library for integrated image processing. The SLProject framework can now process the images from attached live video cameras. This works via OpenCV 
+ * New: Include of OpenCV library for integrated image processing. 
+   * The SLProject framework can now process the images from attached live video cameras. This works via OpenCV 
 on desktop OS as well as on iOS and Android. The live video image is constantly fed into and OpenGL texture 
 that can be used as a texture on an objects material or as the scenes background. With the live video in the 
 background you can create Augmented Reality applications. Examples can be found in the demo application 
