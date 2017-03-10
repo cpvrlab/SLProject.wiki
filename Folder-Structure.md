@@ -24,6 +24,7 @@ After cloning the GIT repository you will have the following folders in the trun
  * **ch09_TextureMapping_Java**: Folder of the minimal OpenGL ES Java application with texture mapping (IDE: Eclipse).
  * **ch09_TextureMapping_Net**: Folder of the minimal OpenGL ES C# application with texture mapping (IDE: Visual Studio).
  * **ch09_TextureMapping_WebGL**: Folder of the minimal OpenGL WebGL/JavaScript application with texture mapping (IDE: any text editor).
+ * **cv01_ChangeBrightnessAndContrast**: Folder of the minimal standalone OpenCV example.
 * **includes**: Folder with all SLProject header files.
 * **lib-SLExternal**: External libraries such as ASSIMP & GLFW
 * **lib-SLProject**: The SLProject library used by all apps.
