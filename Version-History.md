@@ -1,4 +1,4 @@
-**Version 2.10**, Autumn 2017:
+**Version 2.10**, Autumn 2017 (Develop branch):
  * New: **New GUI** built with the very easy to use ImGui library. 
 
 **Version 2.00**, 15-FEB-2017:
