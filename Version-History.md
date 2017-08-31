@@ -4,6 +4,7 @@
  * New: Updated **[BFH-SLProject-Android-App-Store-App](https://play.google.com/store/apps/details?id=ch.fhnw.comgr)**.
  * New: **[SLLightDirect](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_light_direct.html#details)** for a direct light source with or without an arrow representation.
  * New: **All lights can be attached to any other node** including the camera in the scenegraph. 
+
 **Version 1.30**, 10-JAN-2016:
  * New: OpenGL forward compatibility: Shader remain unchanged and are still backwards compatible to GLSL 110. For forward compatible contexts 3.0 and higher shaders are parsed and upgraded. See [SLGLShader] (http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_shader.html#details) in the documentation.
  * New: The class [SLGLVertexArray] (http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_vertex_array.html#details) replaces the class SLGLBuffer and simplifies the OpenGL rendering massively.
@@ -16,13 +17,16 @@
  * New: [SLDisk](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_disk.html#details) and [SLLens](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_lens.html#details) 3D object based on the revolution object SLRevolver.
  * New: Animation Skeleton visualization
  * New: Inclusion of the OpenCV library for live camera stream into a texture or the background image. See app-Demo-GLFW in the source file glfwMain.cpp.
+
 **Version 1.11**, 31-MAR-2015:
  * New: Volume rendering test application
  * New: 3D-texture mapping
+
 **Version 1.10**, 7-FEB-2015:
  * New: Skeleton animation (see the new set of example applications)
  * New: Re-designed node animations
  * New: LeapMotion device interface
+
 **Version 1.00**, 1-OCT-2014: This major release is not anymore backwards compatible:
  * The SLProject library is now separated as a library from the applications.
  * Simplified SLNode class: There is no more SLGroup and SLShape class needed.
@@ -33,6 +37,9 @@
  * New Oculus Rift library included. New Binding compatible with DK1 & DK2
  * New distorted stereo projection for Oculus Rift rendering.
  * New GitHub repository.
+
 **Version 0.92**, 4-APR-2014: New BFH Logo, Bug fixes, some improvements by student works (thanks).
+
 **Version 0.91**, 19-FEB-2013: Google Code Repository, Minimal OpenGL ES projects in C++, C`#`, Java & WebGL added.
+
 **Version 0.90**, 23-JAN-2012: Initial release.
