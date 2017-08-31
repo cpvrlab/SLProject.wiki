@@ -1,3 +1,6 @@
+**Version 2.10**, Autumn 2017:
+ * New: **New GUI** built with the very easy to use ImGui library. 
+
 **Version 2.00**, 15-FEB-2017:
  * New: **Include of the OpenCV library** for integrated image processing. OpenCV 3.2 for Windows, MacOS, iOS and Android are included in a submodule. The framework can now process the images from attached live video cameras. This works via OpenCV on desktop OS as well as on iOS and Android. The live video image is constantly fed into any OpenGL texture or a background texture. Used as background texture you can create augmented reality applications. Examples can be found in the demo application under Load Scene > Using Video > Track Chessboard or Calibrate Camera. See [Introduction Page] (http://cpvrlab.github.io/SLProject_doc/html/md__introduction.html#imageprocessing) for more information.
  * New: **[Platform independent Android build](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android)** environment with Android Studio.
