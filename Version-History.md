@@ -8,9 +8,11 @@ The new UI works on all OS including iOS and Android without changing a single l
 [Raul Mur](https://github.com/raulmur/ORB_SLAM2) is provided and used as default detector/descriptor.
 See the demos in _Load Test Scene > Using Video > Track Features_. This will be the base for markerless augmented reality apps in the future. Thanks a lot to the students!
   * **New Volume Ray Casting Demo Scene**: New volume rendering shader in GLSL that implements ray cast volume rendering. See the demos scenes in _Load Test Scene > Volume Rendering > Head MRI ray casting_ and _Head MRI ray casting lighted_.
+![Lighted Volume Ray Casting](http://cpvrlab.github.io/SLProject_doc/images/Ray-Cast-Volume-Rendering-Lighted.png)
   * **New Cook-Torrance Physically Based Shading**: Added new GLSL shaders _PerPixCookTorrance_ and _PerPixCookTorranceTex_ for Cook-Torrance physically based lighting calculation. See the demo scene 
 _Load Test Scene > Shader > Per Pixel Cook Torrance Lighting_. This will be the base for a modern real-time physically based lighting that will replace the old Phong model. Based on the 
 [PBR Tutorial](https://learnopengl.com/#!PBR/Theory) at [learnopengl.com](https://learnopengl.com/).
+![New Cook-Torrance Lighting](http://cpvrlab.github.io/SLProject_doc/images/Cook-Torrance-Lighting.png)
  * **Change: No more Qt project maintenance**: All Qt projects (app-Viewer-Qt, app-Demo-Qt) were moved to the _old folder and are not anymore maintained. The use of Qt with SLProject is of course still possible. The maintenance of the UI is far more complicated compared to the ease of use of ImGUI. The SLProject project build files are provided for:
     * **Qt Creator** (SLProject.pro) on any desctop OS
     * **Visual Studio** 2015 or newer (SLProject.sln)
