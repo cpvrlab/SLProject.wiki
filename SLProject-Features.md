@@ -4,7 +4,7 @@
   * **View Frustum Culling** for optimal rendering of large scenes
   * **Sorted Alpha Blending** for transparencies.
 * **3D File Import** for many formats (e.g. OBJ, FBX, 3DS, DXF, BLEND)
-* **Standard GLSL Shaders** for per-vertex lighting, per-pixel lighting, bump mapping, parallax mapping, water and glass shading.
+* **Standard GLSL Shaders** for per-vertex lighting, per-pixel lighting, Cook-Torrance lighting, bump mapping, parallax mapping, water and glass shading.
 * **Node and skeleton animation**
 * **Turntable and First Person Camera Animation**
 * **Stereo Rendering** with anaglyphs, side-by-side or distorted side-by-side for cardboard
