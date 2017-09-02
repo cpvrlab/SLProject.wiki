@@ -14,16 +14,16 @@ After cloning the GIT repository you will have the following folders in the trun
 * **app-Demo-iOS**: XCode Project for Mac OSX for iOS demo app.
 * **app-NodeManipulationDemo**: VisualStudio or QtCreator project that builds an app for a demonstration of transforms.
 * **exercises**: Folder with module exercises:
- * **ch04_HelloCube_Java**: A minimal Java application that draws a spinning cube in 3D without OpenGL. It demonstrates the core transforms of the cube's vertices with a viewport, model-view and projection matrix. 
- * **ch04_HelloCube_Net**: The same as the previous but in .NET-C# that runs also in Mono-C#.   
- * **ch04_HelloCube_Qt**: The same as the previous but with Qt in C++.   
- * **ch06_ColorCube**: Folder for minimal OpenGL application with minimal GLSL shader.  
- * **ch07_DiffuseCube**: Folder for minimal OpenGL application with minimal diffuse lighting shader.  
- * **ch09_TextureMapping**: Folder of the minimal OpenGL ES C++ application with texture mapping (IDE: VisualStudio or Qt Creator).
- * **ch09_TextureMapping_Java**: Folder of the minimal OpenGL ES Java application with texture mapping (IDE: Eclipse).
- * **ch09_TextureMapping_Net**: Folder of the minimal OpenGL ES C# application with texture mapping (IDE: Visual Studio).
- * **ch09_TextureMapping_WebGL**: Folder of the minimal OpenGL WebGL/JavaScript application with texture mapping (IDE: any text editor).
- * **cv01_ChangeBrightnessAndContrast**: Folder of the minimal standalone OpenCV example.
+  * **ch04_HelloCube_Java**: A minimal Java application that draws a spinning cube in 3D without OpenGL. It demonstrates the core transforms of the cube's vertices with a viewport, model-view and projection matrix. 
+  * **ch04_HelloCube_Net**: The same as the previous but in .NET-C# that runs also in Mono-C#.   
+  * **ch04_HelloCube_Qt**: The same as the previous but with Qt in C++.   
+  * **ch06_ColorCube**: Folder for minimal OpenGL application with minimal GLSL shader.  
+  * **ch07_DiffuseCube**: Folder for minimal OpenGL application with minimal diffuse lighting shader.  
+  * **ch09_TextureMapping**: Folder of the minimal OpenGL ES C++ application with texture mapping (IDE: VisualStudio or Qt Creator).
+  * **ch09_TextureMapping_Java**: Folder of the minimal OpenGL ES Java application with texture mapping (IDE: Eclipse).
+  * **ch09_TextureMapping_Net**: Folder of the minimal OpenGL ES C# application with texture mapping (IDE: Visual Studio).
+  * **ch09_TextureMapping_WebGL**: Folder of the minimal OpenGL WebGL/JavaScript application with texture mapping (IDE: any text editor).
+  * **cv01_ChangeBrightnessAndContrast**: Folder of the minimal standalone OpenCV example.
 * **includes**: Folder with all SLProject header files.
 * **lib-SLExternal**: External libraries such as ASSIMP & GLFW
 * **lib-SLProject**: The SLProject library used by all apps.
