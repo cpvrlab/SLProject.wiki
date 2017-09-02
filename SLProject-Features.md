@@ -8,14 +8,14 @@
 * **Node and skeleton animation**
 * **Turntable and First Person Camera Animation**
 * **Stereo Rendering** with anaglyphs, side-by-side or distorted side-by-side for cardboard
-* **Simple 2D GUI Buttons** for hierarchical menus.
+* **Extensive UI using ImGUI**
 * **Space Partitioning** with axis aligned bounding volume hierarchy combined with uniform grids
 * **Object Picking** with fast ray casting
 * **Ray Tracing** as an alternative renderer. It is highly optimized and runs 100% parallel on all available cores also on mobile devices.  
 * **Path Tracing** as an alternative renderer
-* **NEW: Image Processing with OpenCV**.
+* **Image Processing with OpenCV**.
   * **Live Video Capture** on all platforms.
   * **Camera Calibration**
-  * **Chessboard** and **AruCo-Marker** tracking for augmented reality applications.
+  * **Chessboard**, **AruCo-Marker** and **Feature** tracking for augmented reality applications.
 * **Ready to compile**: The repository contains all dependencies and is ready to compile. OpenCV 3.2 is included in a git submodule and prebuilt for Windows, MacOX, Android and iOS.
 * **Minimal OpenGL Apps** to demonstrate minimal core profile application in C++, C#, Java and WebGL 
