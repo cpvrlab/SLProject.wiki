@@ -1,19 +1,18 @@
 After cloning the GIT repository you will have the following folders in the trunc folder:
 
 * **_data**: Folder with assets loaded at run time
+  * **calibrations**: Folder with video calibration and tracking marker files
   * **images**: Folder with texture images
     * **fonts**: Folder with font images
     * **textures**: Folder with texture images
-    * **configurations**: Folder for the camera calibration files
+    * **xcf**: Folder with GIMP files for SLProject artwork
   * **models**: Folder with 3DS model files
+  * **shaders**: Folder with all GLSL shader files
 * **_lib**: static library files linked by the applications. Pre-builts for OpenCV for all platforms.
 * **app-Demo-Android**: Android Studio project folder of the demo app.
 * **app-Demo-GLFW**: VisualStudio or QtCreator project for the demo app with the GLFW GUI library.
 * **app-Demo-iOS**: XCode Project for Mac OSX for iOS demo app.
-* **app-Demo-Qt**: VisualStudio or QtCreator project that builds the demo app with the Qt GUI library.
 * **app-NodeManipulationDemo**: VisualStudio or QtCreator project that builds an app for a demonstration of transforms.
-* **app-Viewer-Qt**: VisualStudio or QtCreator project that builds the extended viewer app with the Qt GUI library.
-* **app-VolumeRendering**: A minimal OpenGL application for testing different volume rendering approaches.
 * **exercises**: Folder with module exercises:
  * **ch04_HelloCube_Java**: A minimal Java application that draws a spinning cube in 3D without OpenGL. It demonstrates the core transforms of the cube's vertices with a viewport, model-view and projection matrix. 
  * **ch04_HelloCube_Net**: The same as the previous but in .NET-C# that runs also in Mono-C#.   
