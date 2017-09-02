@@ -10,7 +10,7 @@ See the demos in _Load Test Scene > Using Video > Track Features_. This will be 
  * **New Cook-Torrance Physically Based Shading**: Added new GLSL shaders _PerPixCookTorrance_ and _PerPixCookTorranceTex_ for Cook-Torrance physically based lighting calculation. See the demo scene 
 _Load Test Scene > Shader > Per Pixel Cook Torrance Lighting_. This will be the base for a modern real-time physically based lighting that will replace the old Phong model. Based on the 
 [PBR Tutorial](https://learnopengl.com/#!PBR/Theory) at [learnopengl.com](https://learnopengl.com/).
- * **Change: All Qt projects deprecated**: All Qt projects (app-Viewer-Qt, app-Demo-Qt) were moved to the _old folder and are not anymore maintained. The use of Qt with SLProject is of course still possible. The maintenance of the UI is far too complicated compared to the ease of use of ImGUI. 
+ * **Change: All Qt projects got deprecated**: All Qt projects (app-Viewer-Qt, app-Demo-Qt) were moved to the _old folder and are not anymore maintained. The use of Qt with SLProject is of course still possible. The maintenance of the UI is far more complicated compared to the ease of use of ImGUI. 
 
 **Version 2.00**, 15-FEB-2017:
  * New: **Include of the OpenCV library** for integrated image processing. OpenCV 3.2 for Windows, MacOS, iOS and Android are included in a submodule. The framework can now process the images from attached live video cameras. This works via OpenCV on desktop OS as well as on iOS and Android. The live video image is constantly fed into any OpenGL texture or a background texture. Used as background texture you can create augmented reality applications. Examples can be found in the demo application under _Load Scene > Using Video > Track Chessboard_ or _Track Aruco_. 
