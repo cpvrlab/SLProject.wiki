@@ -1,16 +1,18 @@
 **Version 2.10**, 2-SEP-2017:
- * **New GUI** built with the very easy to use [ImGui Library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree-views and much more. The entire UI is built and implemented in 
+  * **New GUI** built with the very easy to use [ImGui Library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree-views and much more. The entire UI is built and implemented in 
 [SLDemoGui](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_demo_gui.html) and called once per frame.
 The new UI works on all OS including iOS and Android without changing a single line of code.
- * **New class for feature tracking**:  
+  * **New class for feature tracking**:  
 [SLTrackedFeatures](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_tracked_features.html) implemented by the students Timo Tschanz and Pascal Zingg offers video feature tracking with any feature detectors and descriptors that OpenCV includes. In addition, an enhanced ORB implementation developed by 
 [Raul Mur](https://github.com/raulmur/ORB_SLAM2) is provided and used as default detector/descriptor.
 See the demos in _Load Test Scene > Using Video > Track Features_. This will be the base for markerless augmented reality apps in the future. Thanks a lot to the students!
- * **New Volume Ray Casting Demo Scene**: New volume rendering shader in GLSL that implements ray cast volume rendering. See the demos scenes in _Load Test Scene > Volume Rendering > Head MRI ray casting_ and _Head MRI ray casting lighted_.
- * **New Cook-Torrance Physically Based Shading**: Added new GLSL shaders _PerPixCookTorrance_ and _PerPixCookTorranceTex_ for Cook-Torrance physically based lighting calculation. See the demo scene 
+  * **New Volume Ray Casting Demo Scene**: New volume rendering shader in GLSL that implements ray cast volume rendering. See the demos scenes in _Load Test Scene > Volume Rendering > Head MRI ray casting_ and _Head MRI ray casting lighted_.
+  * **New Cook-Torrance Physically Based Shading**: Added new GLSL shaders _PerPixCookTorrance_ and _PerPixCookTorranceTex_ for Cook-Torrance physically based lighting calculation. See the demo scene 
 _Load Test Scene > Shader > Per Pixel Cook Torrance Lighting_. This will be the base for a modern real-time physically based lighting that will replace the old Phong model. Based on the 
 [PBR Tutorial](https://learnopengl.com/#!PBR/Theory) at [learnopengl.com](https://learnopengl.com/).
- * **Change: No more Qt project maintenance**: All Qt projects (app-Viewer-Qt, app-Demo-Qt) were moved to the _old folder and are not anymore maintained. The use of Qt with SLProject is of course still possible. The maintenance of the UI is far more complicated compared to the ease of use of ImGUI. The SLProject project definitions (the .pro files) for the use of Qt Creator development environment are still maintained.
+ * **Change: No more Qt project maintenance**: All Qt projects (app-Viewer-Qt, app-Demo-Qt) were moved to the _old folder and are not anymore maintained. The use of Qt with SLProject is of course still possible. The maintenance of the UI is far more complicated compared to the ease of use of ImGUI. The SLProject project build files are provided for:
+    * Qt Creator (SLProject.pro) on any desctop OS
+    * Visual Studio (SLProject.sln) 
 
 **Version 2.00**, 15-FEB-2017:
  * New: **Include of the OpenCV library** for integrated image processing. OpenCV 3.2 for Windows, MacOS, iOS and Android are included in a submodule. The framework can now process the images from attached live video cameras. This works via OpenCV on desktop OS as well as on iOS and Android. The live video image is constantly fed into any OpenGL texture or a background texture. Used as background texture you can create augmented reality applications. Examples can be found in the demo application under _Load Scene > Using Video > Track Chessboard_ or _Track Aruco_. 
