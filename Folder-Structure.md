@@ -1,11 +1,11 @@
 After cloning the GIT repository you will have the following folders in the trunc folder:
 
 * **_data**: Folder with assets loaded at run time
- * **images**: Folder with texture images
-   * **fonts**: Folder with font images
-   * **textures**: Folder with texture images
-   * **configurations**: Folder for the camera calibration files
- * **models**: Folder with 3DS model files
+  * **images**: Folder with texture images
+    * **fonts**: Folder with font images
+    * **textures**: Folder with texture images
+    * **configurations**: Folder for the camera calibration files
+  * **models**: Folder with 3DS model files
 * **_lib**: static library files linked by the applications. Pre-builts for OpenCV for all platforms.
 * **app-Demo-Android**: Android Studio project folder of the demo app.
 * **app-Demo-GLFW**: VisualStudio or QtCreator project for the demo app with the GLFW GUI library.
