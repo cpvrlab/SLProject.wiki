@@ -1,10 +1,12 @@
-**Version 2.10**, Autumn 2017 (Develop branch):
- * **New GUI** built with the very easy to use [ImGui library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree-views and much more. The entire UI is built and implemented in 
+**Version 2.10**, 2-SEP-2017:
+ * **New GUI** built with the very easy to use [ImGui Library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree-views and much more. The entire UI is built and implemented in 
 [SLDemoGui](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_demo_gui.html) and called once per frame.
 The new UI works on all OS including iOS and Android without changing a single line of code.
  * **New class for feature tracking**:  
-[SLTrackedFeatures](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_tracked_features.html) implemented by the students Timo Tschanz and Pascal Zingg offer video feature tracking with any feature detector and descriptor that OpenCV offers. See the demos in _Load Test Scene > Using Video > Track Features_. This will be the base for markerless augmented reality app in the future. Thanks a lot to the students!
- * **New Volume Ray Casting Demo Scene**: New volume rendering shader in GLSL that implements ray casted volume rendering. See the demos scenes in _Load Test Scene > Volume Rendering > Head MRI ray casting_ and _Head MRI ray casting lighted_.
+[SLTrackedFeatures](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_tracked_features.html) implemented by the students Timo Tschanz and Pascal Zingg offers video feature tracking with any feature detectors and descriptors that OpenCV includes. In addition, an enhanced ORB implementation developed by 
+[Raul Mur](https://github.com/raulmur/ORB_SLAM2) is provided and used as default detector/descriptor.
+See the demos in _Load Test Scene > Using Video > Track Features_. This will be the base for markerless augmented reality app in the future. Thanks a lot to the students!
+ * **New Volume Ray Casting Demo Scene**: New volume rendering shader in GLSL that implements ray cast volume rendering. See the demos scenes in _Load Test Scene > Volume Rendering > Head MRI ray casting_ and _Head MRI ray casting lighted_.
  * **New Cook-Torrance Physically Based Shading**: Added new GLSL shaders _PerPixCookTorrance_ and _PerPixCookTorranceTex_ for Cook-Torrance physically based lighting calculation. See the demo scene 
 _Load Test Scene > Shader > Per Pixel Cook Torrance Lighting_. This will be the base for a modern real-time physically based lighting that will replace the old Phong model. Based on the 
 [PBR Tutorial](https://learnopengl.com/#!PBR/Theory) at [learnopengl.com](https://learnopengl.com/).
@@ -18,7 +20,7 @@ See [Introduction Page](http://cpvrlab.github.io/SLProject_doc/html/md__introduc
  * New: **All lights can be attached to any other node** including the camera in the scenegraph. 
 
 **Version 1.30**, 10-JAN-2016:
- * New: OpenGL forward compatibility: Shader remains unchanged and are still backwards compatible to GLSL 110. For forwarding compatible contexts 3.0 and higher shaders are parsed and upgraded. 
+ * New: OpenGL forward compatibility: Shader remains unchanged and are still backward compatible to GLSL 110. For forwarding compatible contexts 3.0 and higher shaders are parsed and upgraded. 
 See [SLGLShader](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_shader.html#details) in the documentation.
  * New: The class 
 [SLGLVertexArray](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_vertex_array.html#details) replaces the class SLGLBuffer and simplifies the OpenGL rendering massively.
