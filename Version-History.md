@@ -1,5 +1,6 @@
 **Version 2.10**, Autumn 2017 (Develop branch):
- * **New GUI** built with the very easy to use [ImGui library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree-views and much more.
+ * **New GUI** built with the very easy to use [ImGui library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree-views and much more. The entire UI is built and implemented in 
+[SLDemoGui](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_demo_gui.html) and called once per frame.
  * **New class for feature tracking**: SLTrackedFeatures implemented by the students Timo Tschanz and Pascal Zingg offer video feature tracking with any feature detector and descriptor that OpenCV offers. See the demos in _Load Test Scene > Using Video > Track Features_. 
 
 **Version 2.00**, 15-FEB-2017:
@@ -15,7 +16,8 @@ See [Introduction Page](http://cpvrlab.github.io/SLProject_doc/html/md__introduc
 See [SLGLShader](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_shader.html#details) in the documentation.
  * New: The class 
 [SLGLVertexArray](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_vertex_array.html#details) replaces the class SLGLBuffer and simplifies the OpenGL rendering massively.
- * New: Implemented [Travis](https://travis-ci.org/cpvrlab/SLProject) and [AppVeyor] (https://ci.appveyor.com/project/MarcusHudritsch/slproject) Build Tests
+ * New: Implemented [Travis](https://travis-ci.org/cpvrlab/SLProject) and 
+[AppVeyor](https://ci.appveyor.com/project/MarcusHudritsch/slproject) Build Tests
  * New: Over all test of all scenes with startup parameter testScene=0 with the app-demo-GLFW and app-demo-Qt.
 
 **Version 1.20**, 05-AUG-2015:
