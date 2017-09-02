@@ -2,7 +2,7 @@
   * **New GUI** built with the very easy to use [ImGui Library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree-views and much more. The entire UI is built and implemented in 
 [SLDemoGui](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_demo_gui.html) and called once per frame.
 The new UI works on all OS including iOS and Android without changing a single line of code.
-![New UI with ImGUI](http://cpvrlab.github.io/SLProject_doc/images/SLProject_UML_min.svg)
+![New UI with ImGUI](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-GLFW-ImGUI.png)
   * **New class for feature tracking**:  
 [SLTrackedFeatures](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_tracked_features.html) implemented by the students Timo Tschanz and Pascal Zingg offers video feature tracking with any feature detectors and descriptors that OpenCV includes. In addition, an enhanced ORB implementation developed by 
 [Raul Mur](https://github.com/raulmur/ORB_SLAM2) is provided and used as default detector/descriptor.
