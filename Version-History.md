@@ -4,6 +4,8 @@
 The new UI works on all OS including iOS and Android without changing a single line of code.
  * **New class for feature tracking**: SLTrackedFeatures implemented by the students Timo Tschanz and Pascal Zingg offer video feature tracking with any feature detector and descriptor that OpenCV offers. See the demos in _Load Test Scene > Using Video > Track Features_.
  * **New Volume Ray Casting Demo Scene**: New volume rendering shader in GLSL that implements ray casted volume rendering. See the demos scenes in _Load Test Scene > Volume Rendering > Head MRI ray casting_ and _Head MRI ray casting lighted_.
+ * **New Cook-Torrance Physically Based Shading**: Added new GLSL shaders _PerPixCookTorrance_ and _PerPixCookTorranceTex_ for Cook-Torrance physically based lighting calculation. See the demo scene 
+_Load Test Scene > Shader > Per Pixel Cook Torrance Lighting_.
 
 **Version 2.00**, 15-FEB-2017:
  * New: **Include of the OpenCV library** for integrated image processing. OpenCV 3.2 for Windows, MacOS, iOS and Android are included in a submodule. The framework can now process the images from attached live video cameras. This works via OpenCV on desktop OS as well as on iOS and Android. The live video image is constantly fed into any OpenGL texture or a background texture. Used as background texture you can create augmented reality applications. Examples can be found in the demo application under _Load Scene > Using Video > Track Chessboard_ or _Track Aruco_. 
