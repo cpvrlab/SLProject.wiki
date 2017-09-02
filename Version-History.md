@@ -1,6 +1,6 @@
 **Version 2.10**, Autumn 2017 (Develop branch):
  * **New GUI** built with the very easy to use [ImGui library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree-views and much more.
- * **New class for feature tracking**: SLTrackedFeatures implemented by the students Timo Tschanz and Pascal Zingg offer video feature tracking.
+ * **New class for feature tracking**: SLTrackedFeatures implemented by the students Timo Tschanz and Pascal Zingg offer video feature tracking with any feature detector and descriptor that OpenCV offers. See the demos in _Load Test Scene > Using Video > Track Features_. 
 
 **Version 2.00**, 15-FEB-2017:
  * New: **Include of the OpenCV library** for integrated image processing. OpenCV 3.2 for Windows, MacOS, iOS and Android are included in a submodule. The framework can now process the images from attached live video cameras. This works via OpenCV on desktop OS as well as on iOS and Android. The live video image is constantly fed into any OpenGL texture or a background texture. Used as background texture you can create augmented reality applications. Examples can be found in the demo application under Load Scene > Using Video > Track Chessboard or Calibrate Camera. See [Introduction Page] (http://cpvrlab.github.io/SLProject_doc/html/md__introduction.html#imageprocessing) for more information.
