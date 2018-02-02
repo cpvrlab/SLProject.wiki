@@ -2,7 +2,7 @@
   * **New video textures from file**:
 Videos from a file can be played on textures on any object or background on all platforms incl. iOS and Android.
 
-  * **New XCode Project for MacOS:**:
+  * **New XCode Project for MacOS and iOS:**:
 A new XCode Workspace file with all projects has been added.
 
   * **Cleaner separation of application from lib-SLProject:**:
