@@ -11,7 +11,7 @@
 
   * **New camera animation:**: New camera animation for *Trackball* interaction and for an *IMU rotated* or *IMU rotated and GPS located* camera when used on a mobile device. See the *Animations* menu under the *Camera* menu.
 
-  * **Update OpenCV library to version 3.4** 
+  * **Update OpenCV library to version 3.4:** The library with all contribution modules comes prebuilt for all platforms except Linux.
 
 
 **Version 2.10**, 2-SEP-2017:
