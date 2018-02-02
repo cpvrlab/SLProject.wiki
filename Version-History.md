@@ -6,9 +6,9 @@ Videos from a file can be played on textures on any object or background on all 
 
   * **Cleaner separation of application from lib-SLProject:**: All scene definition and UI definition code have moved into the demo application. For a new application just copy the demo project of your platform and remove the demo stuff that you don't need.
 
-  * **New mobile device rotation and location events:**: For iOS and Android applications, the rotation information from the IMU and the location information from GPS are now read and converted to the same interpretation and passed to the framework. See [SLDeviceRotation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_rotation.html) and [SLDeviceLocation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_location.html) for more information. See also the new Video scene named Sensor AR.
+  * **New mobile device rotation and location events:**: For iOS and Android applications, the rotation information from the IMU and the location information from GPS are now read and converted to the same interpretation and passed to the framework. See [SLDeviceRotation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_rotation.html) and [SLDeviceLocation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_location.html) for more information. See also the new Video scene named *Sensor AR*.
 
-  * **New camera animation:**: New camera animation for *Trackball* interaction and for an *IMU rotated* or *IMU rotated and GPS located* camera when used on a mobile device. 
+  * **New camera animation:**: New camera animation for *Trackball* interaction and for an *IMU rotated* or *IMU rotated and GPS located* camera when used on a mobile device. See the *Animations* menu under the *Camera* menu.
 
 **Version 2.10**, 2-SEP-2017:
   * **New class for feature tracking**:  
