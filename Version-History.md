@@ -10,6 +10,9 @@ Videos from a file can be played on textures on any object or background on all 
 
   * **New camera animation:**: New camera animation for *Trackball* interaction and for an *IMU rotated* or *IMU rotated and GPS located* camera when used on a mobile device. See the *Animations* menu under the *Camera* menu.
 
+  * **Update OpenCV library to version 3.4** 
+
+
 **Version 2.10**, 2-SEP-2017:
   * **New class for feature tracking**:  
 [SLTrackedFeatures](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_tracked_features.html) implemented by the students Timo Tschanz and Pascal Zingg offers video feature tracking with any feature detectors and descriptors that OpenCV includes. In addition, an enhanced ORB implementation developed by 
