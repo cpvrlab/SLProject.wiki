@@ -1,6 +1,7 @@
 **Version 2.20**, 1-FEB-2018:
-  * **New video textures from file**:
-Videos from a file can be played on textures on any object or background on all platforms incl. iOS and Android.
+  * **New Skybox background**: A sceneview can now have a skybox with a cube map as background that is automatically moved with the active camera. Try the Scene under Shader > Skybox. 
+
+  * **New video textures from file**: Videos from a file can be played on textures on any object or background on all platforms incl. iOS and Android.
 
   * **New XCode Project for MacOS and iOS:**: A new XCode Workspace file with all projects has been added.
 
