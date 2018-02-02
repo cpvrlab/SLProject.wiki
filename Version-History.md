@@ -1,6 +1,12 @@
 **Version 2.20**, 1-FEB-2018:
-  * **New Video textures from file**:
+  * **New video textures from file**:
 Videos from a file can be played on textures on any object or background on all platforms incl. iOS and Android.
+
+  * **New XCode Project for MacOS:**:
+A new XCode Workspace file with all projects has been added.
+
+  * **Cleaner separation of application from lib-SLProject:**:
+All scene definition and UI definition code have moved into the demo application. For a new application just copy the demo project of your platform and remove the demo stuff that you don't need.
 
 **Version 2.10**, 2-SEP-2017:
   * **New class for feature tracking**:  
