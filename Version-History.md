@@ -8,6 +8,9 @@ A new XCode Workspace file with all projects has been added.
   * **Cleaner separation of application from lib-SLProject:**:
 All scene definition and UI definition code have moved into the demo application. For a new application just copy the demo project of your platform and remove the demo stuff that you don't need.
 
+  * **New mobile device rotation and location events:**:
+For iOS and Android applications, the rotation information from the IMU and the location information from GPS are now read and converted to the same interpretation and passed to the framework. See [SLDeviceRotation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_rotation.html) and [SLDeviceLocation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_location.html) for more information. See also the new Video scene named Sensor AR. 
+
 **Version 2.10**, 2-SEP-2017:
   * **New class for feature tracking**:  
 [SLTrackedFeatures](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_tracked_features.html) implemented by the students Timo Tschanz and Pascal Zingg offers video feature tracking with any feature detectors and descriptors that OpenCV includes. In addition, an enhanced ORB implementation developed by 
