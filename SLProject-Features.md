@@ -17,5 +17,5 @@
   * **Live Video Capture** on all platforms.
   * **Camera Calibration**
   * **Chessboard**, **AruCo-Marker** and **Feature** tracking for augmented reality applications.
-* **Ready to compile**: The repository contains all dependencies and is ready to compile. OpenCV 3.2 is included in a git submodule and prebuilt for Windows, MacOX, Android and iOS.
+* **Ready to compile**: The repository contains all dependencies and is ready to compile. OpenCV 3.4 is included in a git submodule and prebuilt for Windows, MacOX, Android and iOS.
 * **Minimal OpenGL Apps** to demonstrate minimal core profile application in C++, C#, Java and WebGL 
