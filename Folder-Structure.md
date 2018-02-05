@@ -8,6 +8,7 @@ After cloning the GIT repository you will have the following folders in the trun
     * **xcf**: Folder with GIMP files for SLProject artwork
   * **models**: Folder with 3DS model files
   * **shaders**: Folder with all GLSL shader files
+  * **videos**: Folder with all videos from the video examples
 * **_lib**: static library files linked by the applications. Pre-builts for OpenCV for all platforms.
 * **app-Demo-Android**: Android Studio project folder of the demo app.
 * **app-Demo-GLFW**: VisualStudio or QtCreator project for the demo app with the GLFW GUI library.
@@ -37,3 +38,4 @@ After cloning the GIT repository you will have the following folders in the trun
 * **SLProject_no_Qt.sln**: VisualStudio 2015 solution file without Qt GUI apps.
 * **SLProject.pro**: QtCreator solution file
 * **SLProjectCommon.pro**: SLProject common definitions project file
+* **SLProject.xcworkspace**: MacOS XCode project workspace file
