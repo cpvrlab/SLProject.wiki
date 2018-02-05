@@ -1,7 +1,8 @@
-The iOS project in the subfolder **app-Demo-iOS** is tested in the following environment:
+All projects can be built in the XCode development environment from Apple:
 * OSX 10.10 or newer
 * XCode 8.0 or newer (available on the App Store)
-* 64 bit device with iOS 8 or newer
+* 64-bit Apple mobile device for the iOS demo project.
+* You can open all projects in an XCode workspace with the file *SLProject.xcworkspace*. 
 
 Additional information:
 * You need to register a free iOS Developer Account (http://developer.apple.com)
