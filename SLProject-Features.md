@@ -8,7 +8,7 @@
 * **Node and skeleton animation**
 * **Turntable and First Person Camera Animation**
 * **Stereo Rendering** with anaglyphs, side-by-side or distorted side-by-side for cardboard
-* **Extensive UI using ImGUI**
+* **Extensive and easy to be implemented user interface using ImGUI**
 * **Space Partitioning** with axis aligned bounding volume hierarchy combined with uniform grids
 * **Object Picking** with fast ray casting
 * **Ray Tracing** as an alternative renderer. It is highly optimized and runs 100% parallel on all available cores also on mobile devices.  
