@@ -6,10 +6,10 @@
 * **3D File Import** for many formats (e.g. OBJ, FBX, 3DS, DXF, BLEND)
 * **Standard GLSL Shaders** for per-vertex lighting, per-pixel lighting, Cook-Torrance lighting, bump mapping, parallax mapping, water and glass shading.
 * **Node and skeleton animation**
-* **Turntable and First Person Camera Animation**
+* **Camera Animations**: Turntable, trackball and first-person camera animation. Automatic camera animations for the use with the IMU rotation and GPS location sensors of mobile devices.
 * **Stereo Rendering** with anaglyphs, side-by-side or distorted side-by-side for cardboard
 * **Extensive and easy to be implemented user interface using ImGUI**
-* **Space Partitioning** with axis aligned bounding volume hierarchy combined with uniform grids
+* **Space Partitioning** with axis-aligned bounding volume hierarchy combined with uniform grids
 * **Object Picking** with fast ray casting
 * **Ray Tracing** as an alternative renderer. It is highly optimized and runs 100% parallel on all available cores also on mobile devices.  
 * **Path Tracing** as an alternative renderer
