@@ -8,7 +8,7 @@
 
   * **Cleaner separation of application from library code:**: All scene and UI definition code have been moved into the demo application. For a new application, you just can copy the demo project of your platform and remove the demo stuff that you don't need.
 
-  * **New mobile device rotation and location events:**: For iOS and Android applications, the rotation from the IMU and the location from GPS are now read and converted to the same interpretation and passed to the framework. See [SLDeviceRotation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_rotation.html) and [SLDeviceLocation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_location.html) for more information. See also the new video scene named *Sensor AR*.
+  * **New mobile device rotation and location events:**: For iOS and Android applications, the rotation from the IMU and the location from GPS are now read and converted to the same interpretation and passed to the framework. See [SLDeviceRotation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_rotation.html) and [SLDeviceLocation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_location.html) for more information. See also the new video scene named *Sensor AR* and the new info dialog with the sensor information.
 
   * **New camera animation:**: New camera animation have been added for *Trackball* interaction and for an *IMU rotated* or *IMU rotated and GPS located* camera when used on a mobile device. See the *Animations* menu under the *Camera* menu.
 
