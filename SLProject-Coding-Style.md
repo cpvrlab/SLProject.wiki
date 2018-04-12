@@ -99,3 +99,10 @@ void SLExampleClass::exampleMethod(SLint index)
     _index = index;
 }
 ```
+**Header files**
+
+* Add an include guard right behind the file header
+* A header file should have everything it needs to compile by itself:
+  * Put the corresponding header file in a test.cpp with no other includes to check if it compiles on its own
+  * Forward declare where possible
+  * Reduce include files to a minimum
