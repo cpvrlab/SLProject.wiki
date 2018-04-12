@@ -105,4 +105,4 @@ void SLExampleClass::exampleMethod(SLint index)
 * A header file should have everything it needs to compile by itself:
   * Put the corresponding header file in a test.cpp with no other includes to check if it compiles on its own
   * Forward declare where possible
-  * Reduce include files to a minimum
+  * Reduce includes to a minimum
