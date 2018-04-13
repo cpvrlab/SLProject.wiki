@@ -30,7 +30,7 @@ After cloning the GIT repository you will have the following folders in the trun
   * **cv13_FacialLandmarkDetection**: Folder of a minimal OpenCV program that detects the facial landmarks.
   * **cv13_HeadPoseEstimation**: Folder of a minimal OpenCV program that estimates the pose of a face.
 * **includes**: Folder with all SLProject header files.
-* **lib-SLExternal**: External libraries such as ASSIMP & GLFW
+* **lib-SLExternal**: External libraries such as assimp, GLEW, GLFW, imgui, etc.
 * **lib-SLProject**: The SLProject library used by all apps.
   * **source**: Folder with all SLProject source files.
     * **Math**: All math classes for vectors and matrices
