@@ -31,4 +31,4 @@
  * Click on SLProject in the project tree and choose Rebuild.
  * Click the green run arrow to start the selected application.
  * Above the green run arrow you can choose another startup application.
-* **Parallel Build:** To speed up the build time you can add the option -j8 (8 for NO. of threads) under Projects > Build Steps > Make Arguments
+* **Parallel Build:** To speed up the build time you can add the option -j8 (8 for NO. of threads) under Projects > Build Steps > Make Arguments. This make flag is valid for the clang and gcc compiler.
