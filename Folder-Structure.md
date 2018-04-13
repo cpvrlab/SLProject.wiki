@@ -32,12 +32,12 @@ After cloning the GIT repository you will have the following folders in the trun
 * **includes**: Folder with all SLProject header files.
 * **lib-SLExternal**: External libraries such as ASSIMP & GLFW
 * **lib-SLProject**: The SLProject library used by all apps.
- * **source**: Folder with all SLProject source files.
-   * **Math**: All math classes for vectors and matrices
-   * **oglsl**: OpenGL GLSL shader files
-   * **GL**: All classes that use OpenGL
-   * **CV**: All classes that use OpenCV
-   * **SL**: Core classes of the SLProject
+  * **source**: Folder with all SLProject source files.
+    * **Math**: All math classes for vectors and matrices
+    * **oglsl**: OpenGL GLSL shader files
+    * **GL**: All classes that use OpenGL
+    * **CV**: All classes that use OpenCV
+    * **SL**: Core classes of the SLProject
 * **SLProject.sln**: VisualStudio 2015 solution file for all projects.
 * **SLProject_no_Qt.sln**: VisualStudio 2015 solution file without Qt GUI apps.
 * **SLProject.pro**: QtCreator solution file
