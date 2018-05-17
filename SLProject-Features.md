@@ -1,4 +1,4 @@
-* **Platform independent** real-time 3D rendering with OpenGL ES3 on Windows, Mac OSX, Linux, Android (SDK 21+) and Apple iOS8.
+* **Platform independent** real-time 3D rendering with OpenGL ES3 on Windows, Mac OSX, Linux, Android (SDK 21+) and Apple iOS8+.
 * **Platform independent Code** in C++ or GLSL. Demo projects provided for Windows Visual Studio, Qt Creator, Apple XCode and Android Studio.
 * **Hierarchical Scene Graph** with grouping and referencing.
   * **View Frustum Culling** for optimal rendering of large scenes
