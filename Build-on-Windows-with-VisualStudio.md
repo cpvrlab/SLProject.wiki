@@ -1,4 +1,12 @@
 * Clone the GIT repository into a directory of your choice
+
+```sh
+cd <Path where ever you want the SLProject folder>
+git clone --recursive https://github.com/cpvrlab/SLProject.git
+cd SLProject
+git submodule update --init --recursive
+```
+
 * In the root directory open the file SLProject.sln with Visual Studio 2015 or newer.
 * You can download a [free Version of VisualStudio](https://www.visualstudio.com/products/visual-studio-community-vs) for Windows.
 
