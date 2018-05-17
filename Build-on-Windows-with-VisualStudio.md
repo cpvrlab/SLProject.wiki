@@ -13,7 +13,7 @@ git submodule update --init --recursive
 * Set either the **Debug or Release** configuration and the **x64 platform**.
 * Set the **app-Demo-GLFW** project as the active one by right-click > Set as Startup Program
 * Build the project by right-click > Build. It should build without error.
-* If you build one of the exercises projects you must set the correct working directory:
+* If you build one of the **exercises projects** you must set the correct working directory:
   * Right-click on the project > Properties
   * Choose Configuration Properties > Debugging
   * Set Working Directory to **$(TargetDir)**
