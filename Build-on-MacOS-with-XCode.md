@@ -1,5 +1,5 @@
 All projects can be built in the XCode development environment from Apple:
-* OSX 10.10 or newer
+* MacOS 10.10 or newer
 * XCode 8.0 or newer (available on the App Store)
 * 64-bit Apple mobile device for the iOS demo project.
 * You can open all projects in an XCode workspace with the file *SLProject.xcworkspace*. 
