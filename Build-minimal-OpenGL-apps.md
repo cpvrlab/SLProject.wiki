@@ -1,5 +1,7 @@
 **Minimal Core Profile OpenGL Apps in different Languages**
 
+These minimal OpenGL apps are located in the folder exercises and begin with ch04_* to ch09_*.
+
 The purpose of these minimal OpenGL apps is:
 * To help students to have a minimal OpenGL app in their language up & running.
 * To help somebody to migrate an OpenGL app from one language to another, why ever this has to be done. The code in these examples is therefore as similar as it can be.
