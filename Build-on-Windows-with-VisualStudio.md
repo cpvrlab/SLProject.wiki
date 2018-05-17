@@ -16,4 +16,4 @@ git submodule update --init --recursive
 * If you build one of the exercises projects you must set the correct working directory:
   * Right-click on the project > Properties
   * Choose Configuration Properties > Debugging
-  * Set Working Directory to $(TargetDir)
+  * Set Working Directory to **$(TargetDir)**
