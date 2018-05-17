@@ -6,7 +6,7 @@
 
 **Build SLProject for Qt**
 * **Under Windows:**
-  * Clone the GIT repository into a directory of your choice
+  * [Clone the GIT repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
   * Start the Qt Creator and open the SLProject.pro file.
   * We recommend the Microsoft Platform tools with the VisualStudio compiler. MinGW compiles very slow and is not recommended.
   * **Important:** Click in the right bar on Project and **deselect the Shadow Build option**.
