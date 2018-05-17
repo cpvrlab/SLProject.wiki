@@ -13,9 +13,5 @@ git submodule update --init --recursive
 * Set either the **Debug or Release** configuration and the **x64 platform**.
 * Set the **app-Demo-GLFW** project as the active one by right-click > Set as Startup Program
 * Build the project by right-click > Build. It should build without error.
-
-**Compile and run app-Demo-Qt and app-Viewer-Qt with Visual Studio**
-* The Qt demos in SLProject are using a custom build step to be able to utilize the Qt metacompiler.
-* For this to work you must install Qt on your computer. [Download](http://qt-project.org/downloads) a specific version at the bottom. You'll need Qt with OpenGL for the projects to compile.
-* After the installation make sure that the environment variable **QTDIR** is pointing to the root of your Qt installation.
-* Make sure to close Visual Studio and open it again after the installation is complete because all the system information gets loaded on startup only.
+* If you build one of the exercises projects you must set the correct working directory:
+  * Right-click on the project > Properties 
