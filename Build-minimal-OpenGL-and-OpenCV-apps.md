@@ -11,12 +11,12 @@ The purpose of these minimal OpenGL apps is:
 * It's not the goal to learn OpenGL or GLSL from these apps. They only draw a textured rectangle that can be rotated with the mouse. But it's done with core profile OpenGL with vertex buffer objects and two simple GLSL shaders for diffuse lighting. The biggest difference among the languages is the loading of the texture file.
 * It's also not the goal to prove that it doesn't matter which language you use for big OpenGL projects. The SLProject will always remain in C++ because you can never have enough performance.
 
-**Minimal OpenGL or OpenCV Apps in **C++** in Visual Studio**
+**Minimal OpenGL or OpenCV Apps in C++ in Visual Studio**
   * Open the SLProject solution file SLProject.sln in Visual Studio
   * Set one of the projects as Startup project (menu Project)
   * Build & run the application.
 
-**Minimal OpenGL or OpenCV Apps in **C++** in Qt Creator**
+**Minimal OpenGL or OpenCV Apps in C++ in Qt Creator**
 * Download the Qt Creator IDE at http://qt-project.org/.
   * The minimal app does NOT use the Qt library itself. Qt Creator is just a good and free IDE.
 * Open the SLProject.pro file with the menu File > Open File. 
@@ -27,13 +27,13 @@ The purpose of these minimal OpenGL apps is:
   * Deselect the Shadow Build option in the project
 * Select one of the exercises apps and build and run it.
 
-**Minimal OpenGL App in **C#** in Visual Studio**
+**Minimal OpenGL App in C# in Visual Studio**
 * Open the SLProject solution file SLProject.sln in Visual Studio
 * Set the ch09_TextureMapping_Net project as Startup project (menu Project)
 * Build & run the application.
 * The app uses the OpenTK framework for OpenGL binding. The OpenTK.dll is in the project folder for simplicity. Please see the [OpenTK](http://www.opentk.com) website for further information.
 
-**Minimal OpenGL App in **Java** (needs improvements on OSX)**
+**Minimal OpenGL App in Java (needs improvements on OSX)**
 * Be sure that you checked out the GIT repository to a local drive and not to a network drive.
 * The project requires the Eclipse IDE. Please [download](http://www.eclipse.org/downloads) & install it first.
 * The project uses JOGL for the OpenGL JNI (Java Native Interface) binding to OpenGL.
@@ -47,7 +47,7 @@ The purpose of these minimal OpenGL apps is:
 
 **Minimal App in WebGL and JavaScript**
 * [WebGL](http://www.khronos.org/webgl/wiki/Main_Page) is the JavaScript binding for OpenGL ES2.
-* For security reason the HTML-page that includes the WebGL HTML5 canvas needs to be called from a web server. For local development we therefore need a simple local web server. I suggest to download the language Python that provides such a simple web server.
+* For security reason the HTML-page that includes the WebGL HTML5 canvas needs to be called from a web server. For local development, we therefore need a simple local web server. I suggest downloading the language Python that provides such a simple web server.
 * Start the python web server with: python -m http.server 8000
 * I recommend the Google web browser Chrome for WebGL development.
 * Open the file !TextureMapping.WebGL.html in Chrome with the URL: http://localhost:8000/TextureMapping.WebGL.html
