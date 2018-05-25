@@ -1,7 +1,7 @@
 **Minimal OpenGL and OpenCV Apps**
 
-* The minimal OpenGL with different languages apps are located in the folder exercises and begin with ch04_* to ch09_*.
-* The minimal OpemCV apps in C++ are in the same folder exercises and begin with cv**_*. 
+* The minimal **OpenGL** with different languages apps are located in the folder exercises and begin with ch04_* to ch09_*.
+* The minimal **OpemCV** apps in C++ are in the same folder exercises and begin with cv**_*. 
 
 The purpose of these minimal OpenGL apps is:
 * To help students to have a minimal OpenGL app in their language up & running.
@@ -11,19 +11,21 @@ The purpose of these minimal OpenGL apps is:
 * It's not the goal to learn OpenGL or GLSL from these apps. They only draw a textured rectangle that can be rotated with the mouse. But it's done with core profile OpenGL with vertex buffer objects and two simple GLSL shaders for diffuse lighting. The biggest difference among the languages is the loading of the texture file.
 * It's also not the goal to prove that it doesn't matter which language you use for big OpenGL projects. The SLProject will always remain in C++ because you can never have enough performance.
 
-**Minimal App in C++ in Visual Studio**
+**Minimal Apps in C++ in Visual Studio**
   * Open the SLProject solution file SLProject.sln in Visual Studio
-  * Set the ch09_TextureMapping project as Startup project (menu Project)
+  * Set one of the projects as Startup project (menu Project)
   * Build & run the application.
 
 **Minimal App in C++ in Qt Creator**
 * Download the Qt Creator IDE at http://qt-project.org/.
 * The minimal app does NOT use the Qt library itself. Qt Creator is just a good and free IDE.
-* Open the CG-External.pro file with the menu File > Open File. Deselect the Shadow Build option.
-* Add the second project ch09_TextureMapping.pro (in the folder ch09_TextureMapping). Deselect the Shadow Build option.
-* Build first the CG-External library that is linked later by the application.
-* Build the ch09_TextureMapping application and run it. 
-* The executable is built into the folder _bin. The executable needs no dynamic linked library.
+* Open the SLProject.pro file with the menu File > Open File. 
+  * Choose the proposed build configuration for your desktop environment.
+  * Deselect the Shadow Build option in the project settings.
+* Open the SLProject_exercises.pro file. 
+  * Choose the proposed build configuration for your desktop environment.
+  * Deselect the Shadow Build option in the project
+* s
 
 **Minimal App in C# in Visual Studio**
 * Open the SLProject solution file SLProject.sln in Visual Studio
