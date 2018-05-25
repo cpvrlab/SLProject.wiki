@@ -1,6 +1,7 @@
-**Minimal Core Profile OpenGL Apps in different Languages**
+**Minimal OpenGL and OpenCV Apps**
 
-These minimal OpenGL apps are located in the folder exercises and begin with ch04_* to ch09_*.
+* The minimal OpenGL with different languages apps are located in the folder exercises and begin with ch04_* to ch09_*.
+* The minimal OpemCV apps in C++ are in the same folder exercises and begin with cv**_*. 
 
 The purpose of these minimal OpenGL apps is:
 * To help students to have a minimal OpenGL app in their language up & running.
@@ -8,7 +9,7 @@ The purpose of these minimal OpenGL apps is:
 * To demonstrate how platform independent and portable OpenGL is.
 * To demonstrate how easy it is to use modern (core profile) OpenGL in a specific language.
 * It's not the goal to learn OpenGL or GLSL from these apps. They only draw a textured rectangle that can be rotated with the mouse. But it's done with core profile OpenGL with vertex buffer objects and two simple GLSL shaders for diffuse lighting. The biggest difference among the languages is the loading of the texture file.
-* It's also not the goal to proof that it doesn't matter which language you use for big OpenGL projects. The SLProject will allways remain in C++, because you can never have enough performance.
+* It's also not the goal to prove that it doesn't matter which language you use for big OpenGL projects. The SLProject will always remain in C++ because you can never have enough performance.
 
 **Minimal App in C++ in Visual Studio**
   * Open the SLProject solution file SLProject.sln in Visual Studio
@@ -30,7 +31,7 @@ The purpose of these minimal OpenGL apps is:
 * Build & run the application.
 * The app uses the OpenTK framework for OpenGL binding. The OpenTK.dll is in the project folder for simplicity. Please see the [OpenTK](http://www.opentk.com) website for further information.
 
-**Minimal App in Java (needs improments on OSX)**
+**Minimal App in Java (needs improvements on OSX)**
 * Be sure that you checked out the GIT repository to a local drive and not to a network drive.
 * The project requires the Eclipse IDE. Please [download](http://www.eclipse.org/downloads) & install it first.
 * The project uses JOGL for the OpenGL JNI (Java Native Interface) binding to OpenGL.
