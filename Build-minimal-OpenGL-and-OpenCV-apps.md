@@ -1,7 +1,7 @@
 **Minimal OpenGL and OpenCV Apps**
 
 * The minimal **OpenGL** with different languages apps are located in the folder exercises and begin with ch04_* to ch09_*.
-* The minimal **OpemCV** apps in C++ are in the same folder exercises and begin with cv**_*. 
+* The minimal **OpenCV** apps in C++ are in the same folder exercises and begin with cv**_*. 
 
 The purpose of these minimal OpenGL apps is:
 * To help students to have a minimal OpenGL app in their language up & running.
@@ -16,24 +16,24 @@ The purpose of these minimal OpenGL apps is:
   * Set one of the projects as Startup project (menu Project)
   * Build & run the application.
 
-**Minimal App in C++ in Qt Creator**
+**Minimal Apps in C++ in Qt Creator**
 * Download the Qt Creator IDE at http://qt-project.org/.
-* The minimal app does NOT use the Qt library itself. Qt Creator is just a good and free IDE.
+  * The minimal app does NOT use the Qt library itself. Qt Creator is just a good and free IDE.
 * Open the SLProject.pro file with the menu File > Open File. 
   * Choose the proposed build configuration for your desktop environment.
   * Deselect the Shadow Build option in the project settings.
 * Open the SLProject_exercises.pro file. 
   * Choose the proposed build configuration for your desktop environment.
   * Deselect the Shadow Build option in the project
-* s
+* Select one of the exercises apps and build and run it.
 
-**Minimal App in C# in Visual Studio**
+**Minimal OpenGL App in C# in Visual Studio**
 * Open the SLProject solution file SLProject.sln in Visual Studio
 * Set the ch09_TextureMapping_Net project as Startup project (menu Project)
 * Build & run the application.
 * The app uses the OpenTK framework for OpenGL binding. The OpenTK.dll is in the project folder for simplicity. Please see the [OpenTK](http://www.opentk.com) website for further information.
 
-**Minimal App in Java (needs improvements on OSX)**
+**Minimal OpenGL App in Java (needs improvements on OSX)**
 * Be sure that you checked out the GIT repository to a local drive and not to a network drive.
 * The project requires the Eclipse IDE. Please [download](http://www.eclipse.org/downloads) & install it first.
 * The project uses JOGL for the OpenGL JNI (Java Native Interface) binding to OpenGL.
