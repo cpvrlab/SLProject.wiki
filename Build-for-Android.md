@@ -13,8 +13,8 @@
     * Check also the **Google USB Driver** option and click **Apply**
   * If the missing NDK error is still present, restart Android Studio and install possibly new package updates.
 ```diff
-- The current NDK release **r17** doesn't work and produces various linker errors
-- The last known working NDK release is **r16b**
+- The current NDK release r17 doesn't work and produces various linker errors
+- The last known working NDK release is 16b
 - Download it from https://developer.android.com/ndk/downloads/older_releases
 - Copy it into the sdk/ndk-bundle folder
 ```
