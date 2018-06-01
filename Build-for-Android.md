@@ -13,8 +13,7 @@
     * Check also the **Google USB Driver** option and click **Apply**
   * If the missing NDK error is still present, restart Android Studio and install possibly new package updates.
 ```diff
-+ this will be highlighted in green
-- this will be highlighted in red
+- The current NDK release r17 doesn't work and produces various linker errors. The last known working NDK release is r16b. You have to download outside of Android Studio and put it in the appropriate folder.
 ```
 * The SLProject C++ library is configured with **cmake** in the **CMakeList.txt** file.
   * Install **cmake** if the IDE states it as missing.
