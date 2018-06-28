@@ -7,7 +7,7 @@
   * If not installed the IDE gives you a link for all missing SDK versions. 
   * The min. SDK needed is 21 (Android 5.0)
 * The SLProject uses the **Android NDK** (native development kit). If not installed:
-  * Open the **SDK manager** with **Tools > Android > SDK Manager**
+  * Open the **SDK manager** with **Tools > SDK Manager**
   * Select the tab **SDK Tools**
     * Check the **NDK** option and click **Apply**
     * Check also the **Google USB Driver** option and click **Apply**
