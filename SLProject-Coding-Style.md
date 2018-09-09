@@ -29,7 +29,8 @@ If you are a contributor to the SLProject please follow the following coding sty
 ```c++
 //! Mouse button codes
 enum SLMouseButton
-{   MB_none,
+{   
+    MB_none,
     MB_left,
     MB_middle,
     MB_right
@@ -40,7 +41,7 @@ enum SLMouseButton
 
  * IDENTIFICATION: 4 SPACES, NO TAB SIGNS
  * BRACES: IN FRONT OF THE BLOCK
- * First line: On the same or the next line of the opening brace
+ * First line: On the next line of the opening brace
  * Parameters: No space after ( and before ).
  * One space after keywords (if, for, do, while, switch, ...)
  * One space before and after all types of operators
@@ -56,10 +57,6 @@ void SLExampleClass::exampleMethod(SLint index, SLfloat speedKMH, SLCamera* came
         return;
 
     if (index == 3)
-    {   return;
-    }
-
-    if (index == 4)
     {	
         return;
     }
@@ -86,10 +83,10 @@ and a long comment.
 class SLExampleClass
 {
     public:
-        void exampleMethode (int index);
+    void exampleMethode (int index);
 
     private:
-        int _index;   //!< The index is an example member
+    int _index;   //!< The index is an example member
 
 }
 
