@@ -48,21 +48,21 @@ enum SLMouseButton
  * Parameters: No space after ( and before ).
  * One space after keywords (if, for, do, while, switch, ...)
  * One space before and after all types of operators
- * Code Width: Try to be no longer than around 80 characters. Clang-Format does not enforce this to allow exceptions.
- * Short code after if, for or while can be on the same line without braces:
+ * Code Width: 
+    * Try to be no longer than around 80 characters. Clang-Format does not enforce this to allow exceptions.
+    * Short code after if, for or while can be on the same line.
+    * If code doesn't fit within 80 characters just break the second parameter. clang-format does the automatic alignment:
 
 ```c++
-void SLExampleClass::exampleMethod(SLint index, SLfloat speedKMH, SLCamera* camera)
+void SLExampleClass::exampleMethod(SLint     index, 
+                                   SLfloat   speedKMH, 
+                                   SLCamera* camera)
 {	
-    if (index == 1) return;
-
-    if (index == 2)
-        return;
-
-    if (index == 3)
-    {	
-        return;
-    }
+    // Float array with vertex X & Y of corners
+    SLVVec2f P = {{0.0f, (SLfloat)_resY},
+                  {0.0f, 0.0f},
+                  {(SLfloat)_resX, (SLfloat)_resY},
+                  {(SLfloat)_resX, 0.0f}};
 }
 ```
 
