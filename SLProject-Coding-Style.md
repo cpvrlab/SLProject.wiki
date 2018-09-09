@@ -39,10 +39,7 @@ enum SLMouseButton
 **Automatic Formatting with clang-format**
  * The following _Formatting Rules_ can be automatically applied with the **clang-format** tool. It allows powerful formatting and saves a lot of time during coding. Applied on a keyboard shortcut, on saving or even on a git commit make a consistent code style possible.
  * The options for the following _Formatting Rules_ is defined in the file  _.clang-format_. Please do not change them without contacting m.hudritsch@vtxmail.ch. See the [documentation](https://clang.llvm.org/docs/ClangFormatStyleOptions.html) about the clang-format options for more information.
- * **clang-format** can be integrated into:
-   * [Qt Creator](https://doc.qt.io/qtcreator/creator-beautifier.html)
-   * [Visual Studio](https://doc.qt.io/qtcreator/creator-beautifier.html)
-   * [Android Studio](https://plugins.jetbrains.com/plugin/8396-clangformatij). 
+ * **clang-format** can be integrated into [Qt Creator](https://doc.qt.io/qtcreator/creator-beautifier.html), [Visual Studio](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format) and [Android Studio](https://plugins.jetbrains.com/plugin/8396-clangformatij). 
 
 **Formatting Rules**
  * IDENTIFICATION: 4 SPACES, NO TAB SIGNS
