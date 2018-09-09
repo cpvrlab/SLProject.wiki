@@ -36,16 +36,17 @@ enum SLMouseButton
     MB_right
 };
 ```
+**Automatic Formatting with clang-format**
+The following _Formatting Rules_ can be automatically applied with the **clang-format** tool.
 
-**Formatting**
-
+**Formatting Rules**
  * IDENTIFICATION: 4 SPACES, NO TAB SIGNS
  * BRACES: IN FRONT OF THE BLOCK
  * First line: On the next line of the opening brace
  * Parameters: No space after ( and before ).
  * One space after keywords (if, for, do, while, switch, ...)
  * One space before and after all types of operators
- * Line break if line is longer than 80 characters.
+ * Code Width: Try to be no longer than around 80 characters. Clang-Format does not enforce this to allow exceptions.
  * Short code after if, for or while can be on the same line without braces:
 
 ```c++
