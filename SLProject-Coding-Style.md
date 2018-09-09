@@ -37,7 +37,11 @@ enum SLMouseButton
 };
 ```
 **Automatic Formatting with clang-format**
-The following _Formatting Rules_ can be automatically applied with the **clang-format** tool.
+ * The following _Formatting Rules_ can be automatically applied with the **clang-format** tool.
+ * clang-format can be integrated in:
+   * Qt Creator:
+   * Visual Studio:
+   * IntelliJ (Android Studio): 
 
 **Formatting Rules**
  * IDENTIFICATION: 4 SPACES, NO TAB SIGNS
