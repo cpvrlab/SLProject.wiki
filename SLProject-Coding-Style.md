@@ -51,7 +51,7 @@ enum SLMouseButton
  * Code Width: 
     * Try to be no longer than around 80 characters. Clang-Format does not enforce this to allow exceptions.
     * Short code after if, for or while can be on the same line.
-    * If code doesn't fit within 80 characters just break the second parameter. clang-format does the automatic alignment:
+    * If code doesn't fit within 80 characters just break the second parameter. clang-format does the automatic alignment for you:
 
 ```c++
 void SLExampleClass::exampleMethod(SLint     index, 
