@@ -38,7 +38,8 @@ enum SLMouseButton
 ```
 **Automatic Formatting with clang-format**
  * The following _Formatting Rules_ can be automatically applied with the **clang-format** tool. It allows powerful formatting and saves a lot of time during coding. Applied on a keyboard shortcut, on saving or even on a git commit make a consistant code style possible.
- * The options for the following _Formatting Rules_ is defined in the file  _.clang-format_. Please do not change them without contacting m.hudritsch@vtxmail.ch. See the [documentation](https://clang.llvm.org/docs/ClangFormatStyleOptions.html) about the clang-format options for more information.
+ * The options for the following _Formatting Rules_ is defined in the file  _.clang-format_. Please do not change them without contacting m.hudritsch@vtxmail.ch. See the 
+<a href="https://clang.llvm.org/docs/ClangFormatStyleOptions.html" target="_blank">documentation</a> about the clang-format options for more information.
  * **clang-format** can be integrated into:
    * Qt Creator:
    * Visual Studio:
