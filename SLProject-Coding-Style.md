@@ -66,6 +66,15 @@ void SLExampleClass::exampleMethod(SLint     index,
                   {(SLfloat)_resX, 0.0f}};
 }
 ```
+* In special cases you can turn off/on clang-format:
+```c++
+    // clang-format off
+    SLMat4f      SLM(M->a1, M->a2, M->a3, M->a4,
+                     M->b1, M->b2, M->b3, M->b4,
+                     M->c1, M->c2, M->c3, M->c4,
+                     M->d1, M->d2, M->d3, M->d4);
+    // clang-format on
+```
 
 **Commenting**
  * Comment as much as necessary.
