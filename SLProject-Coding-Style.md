@@ -38,8 +38,8 @@ enum SLMouseButton
 ```
 **Automatic Formatting with clang-format**
  * The following _Formatting Rules_ can be automatically applied with the **clang-format** tool. It allows powerful formatting and saves a lot of time during coding. Applied on a keyboard shortcut, on saving or even on a git commit makes a consistent code style possible.
- * The options for the following _Formatting Rules_ is defined in the file  _.clang-format_. Please do not change this file without contacting m.hudritsch@vtxmail.ch. See the [documentation](https://clang.llvm.org/docs/ClangFormatStyleOptions.html) about the clang-format options for more information.
- * **clang-format** can be integrated into [Qt Creator](https://doc.qt.io/qtcreator/creator-beautifier.html), [Visual Studio](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format), [XCode](http://blog.manbolo.com/2015/05/14/code-beautifier-in-xcode) and [Android Studio](https://plugins.jetbrains.com/plugin/8396-clangformatij).
+ * The options for the _Formatting Rules_ are defined in the file  _.clang-format_ in the SLProject root directory. Please do not change this file without contacting m.hudritsch@vtxmail.ch. See the [documentation](https://clang.llvm.org/docs/ClangFormatStyleOptions.html) about the clang-format options for more information.
+ * **clang-format** can be integrated into almost any IDE: [Qt Creator](https://doc.qt.io/qtcreator/creator-beautifier.html), [Visual Studio](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format), [XCode](http://blog.manbolo.com/2015/05/14/code-beautifier-in-xcode) and [Android Studio](https://plugins.jetbrains.com/plugin/8396-clangformatij).
  * On Mac or Linux **clang-format** must be installed with a package manager (on mac with _brew install clang-format_)
 
 **Formatting Rules**
