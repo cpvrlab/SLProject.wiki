@@ -4,7 +4,7 @@
 * Install the latest [**CMake**](https://cmake.org/). You need at least CMake Version 3.3.
 * Open the QtCreator IDE.
 * Choose **Open File or Project...** and select the top-level CMakeLists.txt file in the SLProject root folder.
-* Expand the proposed **build configurations**. Uncheck all except the **Debug** and the **Release** configuration. Change or leave the proposed build directories. Press **Configure Project**:
+* **Set build configurations**: Uncheck all except the **Debug** and the **Release** configuration. Change or leave the proposed build directories. Press **Configure Project**:
 ![QtCreatorConfigurations](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator1.png)
 * **Parallel build**: Open the **Project Settings** on the left toolbar. Expand the **Build Steps**. In the field **Tool Arguments** enter **-j8**. This guides the make process to build the project in parallel with 8 threads.
 ![QtCreatorParallelBuild](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator3.png)
