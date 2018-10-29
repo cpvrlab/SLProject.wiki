@@ -2,7 +2,7 @@ After cloning the GIT repository you will have the following folders in the root
 
 * **apps**:
   * **app-Demo-Node**: GLFW-app that demonstrates all node transform possibilities. 
-  * **app-Demo-SLProject**: SLProject demo app for GLFW desktop, Apple-iOS and Android OS.
+  * **app-Demo-SLProject**: SLProject demo app for GLFW desktop, iOS and Android OS.
     * **android**: Project for Android Studio
     * **GLFW**: Project with GLFW windows for any desktop OS.
     * **include**: Include files
