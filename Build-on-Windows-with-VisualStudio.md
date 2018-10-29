@@ -1,6 +1,6 @@
 * [Clone the GIT repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
-* In the root directory open the file SLProject.sln with Visual Studio 2015 or newer.
 * You can download a [free Version of VisualStudio](https://www.visualstudio.com/products/visual-studio-community-vs) for Windows.
+* Install the latest [CMake](https://cmake.org/). Min. CMake Version required: 3.3. 
 
 * Set either the **Debug or Release** configuration and the **x64 platform**.
 * Set the **app-Demo-GLFW** project as the active one by right-click > Set as Startup Program
