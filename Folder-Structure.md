@@ -35,3 +35,5 @@ After cloning the GIT repository you will have the following folders in the root
     * **CV**: All classes that use OpenCV
     * **SL**: Core classes of the SLProject
   * CMakeLists.txt: CMake project definition file
+* CMakeLists.txt: Top-level CMake project definition file
+* readme.md: Top-level readme in markup language
