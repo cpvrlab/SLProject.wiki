@@ -6,3 +6,7 @@
 * Choose **Open File or Project...** and select the top-level CMakeLists.txt file in the SLProject root folder.
 * Expand the proposed **build configurations**. Uncheck all except the **Debug** and the **Release** configuration. Change or leave the proposed build directories. Press **Configure Project**:
 ![QtCreatorConfigurations](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator1.png)
+* **Parallel build**: 
+  * Open the Project Settings on the left toolbar.
+  * Expand the **Build Steps**.
+  * Enter **-j8** in the field _Tool Arguments_. 
