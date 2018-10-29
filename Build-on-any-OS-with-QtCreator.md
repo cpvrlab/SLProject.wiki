@@ -1,5 +1,4 @@
-* All C++ projects can also be built with the platform independent IDE **QtCreator** from Qt.
-* You can [download it](http://qt-project.org/). For Windows without Visual Studio download the MinGW version with the GNU toolchain. For Windows, we recommend to build and work with [Visual Studio](https://github.com/cpvrlab/SLProject/wiki/Build-on-Windows-with-VisualStudio).
+* All C++ projects can also be built with the platform independent IDE **QtCreator** from [Qt](http://qt-project.org/). For Windows without Visual Studio download the MinGW version with the GNU toolchain. For Windows, we recommend to build and work with [Visual Studio](https://github.com/cpvrlab/SLProject/wiki/Build-on-Windows-with-VisualStudio).
 * [Clone the GIT repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice.
 * Install the latest [**CMake**](https://cmake.org/). You need at least CMake Version 3.3.
 * Open the QtCreator IDE.
