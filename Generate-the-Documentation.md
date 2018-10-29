@@ -1,5 +1,5 @@
 **Clone the GIT Repo SLProject_doc**
-* Clone GIT Repo SLProject_doc into the SLProject folder
+* Clone GIT Repo _SLProject_doc_ into the SLProject folder
 * Rename the folder into _doc
  
 **Download Doxygen and the Graphviz tool**
