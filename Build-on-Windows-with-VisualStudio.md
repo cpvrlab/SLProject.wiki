@@ -8,4 +8,4 @@
 * Set either the **Debug or Release** configuration and the **x64 platform**.
 * Build alls project by right-clicking > Build on the **ALL_BUILD** project. It should build all projects without error.
 * To run an application you must first set it as the startup program with **right-click > Set as Startup Program**.
-  * To run the application you hit choose _Debug > Start without Debugging_.
+  * To run the application you choose _Debug > Start without Debugging_.
