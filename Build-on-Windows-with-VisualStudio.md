@@ -7,8 +7,5 @@
 * Double click the generated **SLProject.sln** solution file to open Visual Studio.
 * Set either the **Debug or Release** configuration and the **x64 platform**.
 * Build alls project by right-clicking > Build on the **ALL_BUILD** project. It should build all projects without error.
-* Set the **app-Demo-GLFW** project as the active one by right-click > Set as Startup Program
-* If you build one of the **exercises projects** you must set the correct working directory:
-  * Right-click on the project > Properties
-  * Choose Configuration Properties > Debugging
-  * Set Working Directory to **$(TargetDir)**
+* To run an application you must first set it as the startup program with **right-click > Set as Startup Program**.
+  * To run the application you hit choose _Debug > Start without Debugging_.
