@@ -7,4 +7,6 @@
 * Expand the proposed **build configurations**. Uncheck all except the **Debug** and the **Release** configuration. Change or leave the proposed build directories. Press **Configure Project**:
 ![QtCreatorConfigurations](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator1.png)
 * **Parallel build**: Open the **Project Settings** on the left toolbar. Expand the **Build Steps**. In the field **Tool Arguments** enter **-j8**. This guides the make process to build the project in parallel with 8 threads.
-![QtCreatorConfigurations](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator3.png)
+![QtCreatorParallelBuild](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator3.png)
+* **Start Application**: Click on the **green run button** to start the selected application. You can select there the application and configuration to start as well:
+![QtCreatorStartApplication](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator2.png)
