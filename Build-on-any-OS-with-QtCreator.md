@@ -1,7 +1,6 @@
 * All C++ projects can also be built with the free and platform independent IDE from Qt.
 * You can download the [Qt Creator IDE](http://qt-project.org/). For Windows without Visual Studio download the MinGW version with the GNU toolchain. For Windows, we recommend to build and work with [Visual Studio](https://github.com/cpvrlab/SLProject/wiki/Build-on-Windows-with-VisualStudio).
 
-**Build SLProject for Qt**
 * **Under Windows:**
   * [Clone the GIT repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
   * Start the Qt Creator and open the SLProject.pro file.
