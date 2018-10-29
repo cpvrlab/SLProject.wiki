@@ -1,8 +1,14 @@
 After cloning the GIT repository you will have the following folders in the root folder:
 
 * **apps**:
-  * **app-Demo-Node**: GLFW-application that demonstrates all node transform possibilities. 
-  * **app-Demo-SLProject**: SLProject demo application for GLFW desktop, Apple-iOS and Android OS.
+  * **app-Demo-Node**: GLFW-app that demonstrates all node transform possibilities. 
+  * **app-Demo-SLProject**: SLProject demo app for GLFW desktop, Apple-iOS and Android OS.
+    * **android**: Project for Android Studio
+    * **GLFW**: Project with GLFW windows for any desktop OS.
+    * **include**: Include files
+    * **iOS**: Project for iOS devices built in Apple XCode IDE.
+    * **source**: Source files
+    * CMakeLists.txt: CMake project definition file 
   * **exercises**: Folder with minimal OpenGL and OpenCV exercises.
 * **cmake**: Various cmake scripts included in the various CMakeLists files.
 * **data**: Folder with assets loaded at runtime
@@ -19,7 +25,7 @@ After cloning the GIT repository you will have the following folders in the root
   * **lib-assimp**: assimp asset import library.
   * **lib-SLExternal**: Various other libraries used by SLProject: GLEW, GLFW, imgui etc.
   * **prebuild_scripts**: Script for building the prebuilt libraries.
-  * **prebuilt**: Downloaded and prebuilt libraries such as OpenCV for all platforms.
+  * **prebuilt**: Downloaded and prebuilt libraries such as OpenCV.
   * **lib-SLExternal**: External libraries such as assimp, GLEW, GLFW, imgui, etc.
 * **lib-SLProject**: The SLProject library used by all apps.
   * **includes**: Folder with all SLProject header files.
@@ -28,4 +34,4 @@ After cloning the GIT repository you will have the following folders in the root
     * **GL**: All classes that use OpenGL
     * **CV**: All classes that use OpenCV
     * **SL**: Core classes of the SLProject
-  * **CMakeLists.txt**: CMake project definition file
+  * CMakeLists.txt: CMake project definition file
