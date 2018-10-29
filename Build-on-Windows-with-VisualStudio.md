@@ -2,6 +2,7 @@
 * You can download a [free Version of VisualStudio](https://www.visualstudio.com/products/visual-studio-community-vs) for Windows.
 * Install the latest [CMake](https://cmake.org/). Min. CMake Version required: 3.3.
 * Create a build folder name e.g. _build-Win64-VS2017_ in or outside of the SLProject root folder.
+  * Open a console and go into the build directory.
 
 
 * Set either the **Debug or Release** configuration and the **x64 platform**.
