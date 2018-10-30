@@ -4,6 +4,5 @@
   * Open a terminal and go into the build directory.
   * Type _cmake -G Xcode .."_ to build the project files for the Apple XCode IDE. With _cmake -G_ you get all possible other build systems that you could generate the project files for.
 * Double click the generated **SLProject.xcodeproj** project file to open the XCode IDE.
-* Build all projects by right-clicking > Build on the **ALL_BUILD** project. It should build all projects without error.
-* To run an application you must first set it as the startup program with **right-click > Set as Startup Program**.
-  * To run the application you choose **Debug > Start without Debugging**.
+* Press Cmd-B to build the **ALL_BUILD** project. It should build all projects without error.
+* To run an application you must first set it as the startup program:
