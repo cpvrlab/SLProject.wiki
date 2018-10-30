@@ -7,3 +7,4 @@
   * Choose _Open Existing Project_
   * Wait for the configuration to complete.
 * Press the _Hammer Button_ on the top toolbar to build all projects.
+* Press the _Run Button_ on the top toolbar to run the selected app|configuration.
