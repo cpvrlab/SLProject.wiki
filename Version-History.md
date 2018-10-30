@@ -3,7 +3,7 @@
   * **No more large submodules for prebuilt libraries**: The prebuilt libraries such as OpenCV get downloaded and installed automatically by the new cmake scripts.
   * **New consistent code format with Clang-Format**: See the [Code-Style wiki page](https://github.com/cpvrlab/SLProject/wiki/SLProject-Coding-Style) for detailed information on how to integrate clang-format into various IDEs.  
   * **New vertex selection mode**: Besides selecting a single object with double-clicking it, you can now also select multiple vertices by rectangle select with CTRL-LMB.
-  * **New minimal OpenCV apps**:
+  * **New minimal OpenCV apps**: Many apps are inspired by the OpenCV Tutorials at [LearnOpenCV.com](https://www.learnopencv.com/) from Satyja Mallick
     * apps/exercises/[cv02_CalderonFilter](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv02_CalderonFilter/cv02_CalderonFilter.cpp)
     * apps/exercises/[cv06_WarpTriangle](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv06_WarpTriangle/cv06_WarpTriangle.cpp)
     * apps/exercises/[cv07_MeshWarping](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv07_MeshWarping/cv07_MeshWarping.cpp)
