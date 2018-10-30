@@ -4,7 +4,7 @@
 * The minimal **OpenCV** apps in C++ are in folder apps/exercises and begin with _cv*_.
 * To build them see the different build instruction in this wiki.
 
-The purpose of these minimal OpenGL apps is:
+**The purpose of these OpenGL apps is**:
 * To help students to have a minimal OpenGL app in their language up & running.
 * To help somebody to migrate an OpenGL app from one language to another, why ever this has to be done. The code in these examples is therefore as similar as it can be.
 * To demonstrate how platform independent and portable OpenGL is.
