@@ -11,7 +11,7 @@
     * apps/exercises/[cv13_FaceTracking](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_FaceTracking/cv13_FaceTracking.cpp)
     * apps/exercises/[cv13_FacialLandMarkDetection](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_FacialLandmarkDetection/cv13_FacialLandmarkDetection.cpp)
     * apps/exercises/[cv13_HeadPoseEstimation](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_HeadPoseEstimation/cv13_HeadPoseEstimation.cpp)
-    * apps/exercises/[cv14_Snapchat2D](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv14_Snapchat2D/cv14_Snapchat2D.cpp)
+    * apps/exercises/[cv13_Snapchat2D](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_Snapchat2D/cv13_Snapchat2D.cpp)
   
 **Version 2.20**, 1-FEB-2018:
   * **New Skybox background**: A sceneview can now have a skybox with a cube map as background that is automatically moved with the active camera. Try the Scene under Shader > Skybox.
