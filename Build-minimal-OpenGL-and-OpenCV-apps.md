@@ -11,22 +11,6 @@ The purpose of these minimal OpenGL apps is:
 * It's not the goal to learn OpenGL or GLSL from these apps. They only draw a textured rectangle that can be rotated with the mouse. But it's done with core profile OpenGL with vertex buffer objects and two simple GLSL shaders for diffuse lighting. The biggest difference among the languages is the loading of the texture file.
 * It's also not the goal to prove that it doesn't matter which language you use for big OpenGL projects. The SLProject will always remain in C++ because you can never have enough performance.
 
-**Minimal OpenGL or OpenCV Apps in C++ in Visual Studio**
-  * Open the SLProject solution file SLProject.sln in Visual Studio
-  * Set one of the projects as Startup project (menu Project)
-  * Build & run the application.
-
-**Minimal OpenGL or OpenCV Apps in C++ in Qt Creator**
-* Download the Qt Creator IDE at http://qt-project.org/.
-  * The minimal app does NOT use the Qt library itself. Qt Creator is just a good and free IDE.
-* Open the SLProject.pro file with the menu File > Open File. 
-  * Choose the proposed build configuration for your desktop environment.
-  * Deselect the Shadow Build option in the project settings.
-* Open the SLProject_exercises.pro file. 
-  * Choose the proposed build configuration for your desktop environment.
-  * Deselect the Shadow Build option in the project
-* Select one of the exercises apps and build and run it.
-
 **Minimal OpenGL App in C# in Visual Studio**
 * Open the SLProject solution file SLProject.sln in Visual Studio
 * Set the ch09_TextureMapping_Net project as Startup project (menu Project)
