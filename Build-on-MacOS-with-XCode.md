@@ -1,11 +1,9 @@
-All projects can be built in the XCode development environment from Apple:
-* MacOS 10.10 or newer
-* XCode 8.0 or newer (available on the App Store)
-* 64-bit Apple mobile device for the iOS demo project.
-* You can open all projects in an XCode workspace with the file *SLProject.xcworkspace*. 
-
-Additional information for the iOS build:
-* You need to register a free iOS Developer Account (http://developer.apple.com)
-* With a developer account you can debug, run and install the application on any device with the iOS version 8.0 or newer
-* You need a device with arm64 support (iPhone 5s, iPad Air, iPad Mini 2 or newer)
-* The XCode environment provides also sophisticated tools for profiling and for the OpenGL ES pipeline analysis.
+* [**Clone the GIT repository**](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
+* Install the latest [**CMake**](https://cmake.org/). You need at least CMake Version 3.3.
+* **Create a build folder** name e.g. _build-Mac64-XCode_ in the SLProject root folder.
+  * Open a terminal and go into the build directory.
+  * Type _cmake -G XCode .."_ to build the project files for the Apple XCode IDE. With _cmake -G_ you get all possible other build systems that you could generate the project files for.
+* Double click the generated **SLProject** solution file to open the XCode IDE.
+* Build all projects by right-clicking > Build on the **ALL_BUILD** project. It should build all projects without error.
+* To run an application you must first set it as the startup program with **right-click > Set as Startup Program**.
+  * To run the application you choose **Debug > Start without Debugging**.
