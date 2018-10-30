@@ -22,7 +22,7 @@
 * The project requires the Eclipse IDE. Please [download](http://www.eclipse.org/downloads) & install it first.
 * The project uses JOGL for the OpenGL JNI (Java Native Interface) binding to OpenGL.
 * Start Eclipse and choose any workspace you want.
-* Use the menu {File > Import > General > Existing Project into Workspace} to import the project in the folder _apps/exercises/ch09_TextureMapping_Java_.
+* Use the menu _File>Import>General>Existing Project into Workspace_ to import the project in the folder _apps/exercises/ch09_TextureMapping_Java_.
 * Run the build.ant script that extracts the right jogl archives into the lib folder.
 * Press F5 to refresh the project tree. You should see now the lib folder.
 * Build & run the application.
