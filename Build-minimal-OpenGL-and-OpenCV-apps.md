@@ -1,7 +1,8 @@
 **Minimal OpenGL and OpenCV Apps**
 
 * The minimal **OpenGL** apps with different languages are in the folder apps/exercises and begin with _ch*_.
-* The minimal **OpenCV** apps in C++ are in folder apps/exercises and begin with _cv*_. 
+* The minimal **OpenCV** apps in C++ are in folder apps/exercises and begin with _cv*_.
+* To build them see the different build instruction in this wiki.
 
 The purpose of these minimal OpenGL apps is:
 * To help students to have a minimal OpenGL app in their language up & running.
