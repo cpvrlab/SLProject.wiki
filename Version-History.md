@@ -9,7 +9,7 @@
     * apps/exercises/[cv07_MeshWarping](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv07_MeshWarping/cv07_MeshWarping.cpp)
     * apps/exercises/[cv08_MeshMorphing](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv08_MeshMorphing/cv08_MeshMorphing.cpp)
     * apps/exercises/[cv13_FaceTracking](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_FaceTracking/cv13_FaceTracking.cpp)
-    * apps/exercises/[cv13_FacialLandMarkDetection](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_FacialLandMarkDetection/cv13_FacialLandMarkDetection.cpp)
+    * apps/exercises/[cv13_FacialLandMarkDetection](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_FacialLandmarkDetection/cv13_FacialLandmarkDetection.cpp)
     * apps/exercises/[cv13_HeadPoseEstimation](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_HeadPoseEstimation/cv13_HeadPoseEstimation.cpp)
     * apps/exercises/[cv14_Snapchat2D](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv14_Snapchat2D/cv14_Snapchat2D.cpp)
   
