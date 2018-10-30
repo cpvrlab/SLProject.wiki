@@ -2,7 +2,7 @@
   * Add appropriate keyboard layout in System Settings > Text Entry
 * Open a terminal and execute the following commands:
   * sudo apt-get update
-  * sudo apt-get install -y -f -q cmake git
+  * sudo apt-get install -y -f -q cmake git qtcreator
   * sudo apt-get install -y -f -q libxi-dev libxrandr-dev libx11-dev libxinerama-dev libxcursor-dev libxxf86vm-dev
   * sudo apt-get install -y -f -q libgl1-mesa-dev libglu-dev
   * sudo apt-get install -y -f -q ffmpeg
