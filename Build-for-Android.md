@@ -4,7 +4,7 @@
   * Install with all options left as default.
   * Remember where the Android SDK gets installed (e.g. c:\Users\???\AppData\Local\Android\sdk\)
 * Startup **Android Studio** and choose **Import project (Eclipse ADT, Gradle, etc.)**
-  * Choose the **build.gradle** file in the folder **app-Demo-Android**
+  * Choose the **build.gradle** file in the folder **apps/app-Demo-SLProject/android**
 * The SLProject demo app targets the **Android SDK 24** (= Android 6.0)
   * If not installed the IDE gives you a link for all missing SDK versions. 
   * The min. SDK needed is 21 (Android 5.0)
