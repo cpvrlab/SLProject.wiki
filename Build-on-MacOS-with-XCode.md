@@ -7,3 +7,4 @@
 * Press Cmd-B to build the **ALL_BUILD** project. It should build all projects without error.
 * To run an application you must first set it as the startup program:
 ![XcodeStartApplication](http://cpvrlab.github.io/SLProject_doc/images/SLProject-Xcode1.png)
+* Press the Run button to start the application.
