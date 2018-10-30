@@ -1,6 +1,8 @@
 **Version 2.30**, 1-NOV-2018:
   * **New build configuration in CMake**: All project definitions for Visual Studio, Qt Creator, XCode and Android Studio got replaced by IDE independent CMakeLists files. The wiki pages for the various IDEs and platforms got adapted.
   * **No more large submodules for prebuilt libraries**: The prebuilt libraries such as OpenCV get downloaded and installed automatically by the new cmake scripts.
+  * **New consistent code format with Clang Format**:
+  * **New vertex selection mode**:
   
 **Version 2.20**, 1-FEB-2018:
   * **New Skybox background**: A sceneview can now have a skybox with a cube map as background that is automatically moved with the active camera. Try the Scene under Shader > Skybox.
