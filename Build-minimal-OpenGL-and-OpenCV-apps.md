@@ -12,8 +12,7 @@ The purpose of these minimal OpenGL apps is:
 * It's also not the goal to prove that it doesn't matter which language you use for big OpenGL projects. The SLProject will always remain in C++ because you can never have enough performance.
 
 **Minimal OpenGL App in C# in Visual Studio**
-* Open the SLProject solution file SLProject.sln in Visual Studio
-* Set the ch09_TextureMapping_Net project as Startup project (menu Project)
+* Open the project _apps/exercises/ch09_TextureMapping_Net/ch09_TextureMapping_Net.csproj_ in Visual Studio
 * Build & run the application.
 * The app uses the OpenTK framework for OpenGL binding. The OpenTK.dll is in the project folder for simplicity. Please see the [OpenTK](http://www.opentk.com) website for further information.
 
