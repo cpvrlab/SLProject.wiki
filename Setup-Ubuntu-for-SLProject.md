@@ -1,4 +1,4 @@
-* Install latest LT Ubuntu Setup for 64 bit
+* Install latest [LT Ubuntu Setup for 64 bit](https://www.ubuntu.com/#download)
   * Add appropriate keyboard layout in System Settings > Text Entry
 * Open a terminal do the following installations:
   * sudo apt-get update
