@@ -4,7 +4,7 @@
   * **New consistent code format with Clang-Format**: See the [Code-Style wiki page](https://github.com/cpvrlab/SLProject/wiki/SLProject-Coding-Style) for detailed information on how to integrate clang-format into various IDEs.  
   * **New vertex selection mode**: Besides selecting a single object with double-clicking it, you can now also select multiple vertices by rectangle select with CTRL-LMB.
   * **New minimal OpenCV apps**:
-    * apps/exercises/cv02_CalderonFilter
+    * apps/exercises/[cv02_CalderonFilter](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv02_CalderonFilter/cv02_CalderonFilter.cpp)
     * apps/exercises/cv06_WarpTriangle
     * apps/exercises/cv07_MeshWarping
     * apps/exercises/cv08_MeshMorphing
