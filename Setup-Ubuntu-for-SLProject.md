@@ -6,6 +6,9 @@
   * sudo apt-get install -y -f -q libxi-dev libxrandr-dev libx11-dev libxinerama-dev libxcursor-dev libxxf86vm-dev
   * sudo apt-get install -y -f -q libgl1-mesa-dev libglu-dev
   * sudo apt-get install -y -f -q ffmpeg
+* Download SLProject
+  * cd <Path to where you want the SLProject folder>
+  * git clone https://github.com/cpvrlab/SLProject.git
 * Install OpenCV using the provided installation script:
   * cd <SLProject root>/externals/prebuild_scripts
   * ./build_opencv_w_contrib_for_linux.sh 3.4.1
