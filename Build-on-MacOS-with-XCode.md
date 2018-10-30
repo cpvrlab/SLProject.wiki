@@ -1,4 +1,4 @@
-* [**Clone the GIT repository**](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
+* [**Clone the SLProject GIT repository**](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
 * Install the latest [**CMake**](https://cmake.org/). You need at least CMake Version 3.3.
 * **Create a build folder** name e.g. _build-Mac64-XCode_ in the SLProject root folder.
   * Open a terminal and go into the build directory.
