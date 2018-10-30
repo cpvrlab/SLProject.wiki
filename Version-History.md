@@ -5,8 +5,13 @@
   * **New vertex selection mode**: Besides selecting a single object with double-clicking it, you can now also select multiple vertices by rectangle select with CTRL-LMB.
   * **New minimal OpenCV apps**:
     * apps/exercises/cv02_CalderonFilter
-    * apps/exercises/cv02_CalderonFilter
-    * apps/exercises/cv02_CalderonFilter
+    * apps/exercises/cv06_WarpTriangle
+    * apps/exercises/cv07_MeshWarping
+    * apps/exercises/cv08_MeshMorphing
+    * apps/exercises/cv13_FaceTracking
+    * apps/exercises/cv13_FacialLandMarks
+    * apps/exercises/cv13_HeadPoseEstimation
+    * apps/exercises/cv14_Snapchat2D
   
 **Version 2.20**, 1-FEB-2018:
   * **New Skybox background**: A sceneview can now have a skybox with a cube map as background that is automatically moved with the active camera. Try the Scene under Shader > Skybox.
