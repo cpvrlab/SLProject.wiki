@@ -12,7 +12,7 @@
     * Check the **NDK** option and click **Apply**
     * Check also the **Google USB Driver** option and click **Apply**
   * If the missing NDK error is still present, restart Android Studio and install possibly new package updates.
-* The SLProject C++ library is configured with **cmake** in the **CMakeList.txt** file.
+* The SLProject C++ library is configured with **cmake** in the **CMakeLists.txt** file.
   * Install **cmake** if the IDE states it as missing.
 * Build the project with **Hammer button** or with **Build > Make Project (Ctrl-F9)**
   * The app can only run on real but not on virtual devices because the prebuilt OpenCV libraries (_lib/prebuilt/Android) are only built for the arm architectures armeabi-v7a and arm64-v8a. To run the app in a virtual device you would have to build OpenCV also for Android on the x86 architecture.
