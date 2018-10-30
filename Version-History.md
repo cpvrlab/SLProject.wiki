@@ -5,13 +5,13 @@
   * **New vertex selection mode**: Besides selecting a single object with double-clicking it, you can now also select multiple vertices by rectangle select with CTRL-LMB.
   * **New minimal OpenCV apps**:
     * apps/exercises/[cv02_CalderonFilter](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv02_CalderonFilter/cv02_CalderonFilter.cpp)
-    * apps/exercises/cv06_WarpTriangle
-    * apps/exercises/cv07_MeshWarping
-    * apps/exercises/cv08_MeshMorphing
-    * apps/exercises/cv13_FaceTracking
-    * apps/exercises/cv13_FacialLandMarks
-    * apps/exercises/cv13_HeadPoseEstimation
-    * apps/exercises/cv14_Snapchat2D
+    * apps/exercises/[cv06_WarpTriangle](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv06_WarpTriangle/cv06_WarpTriangle.cpp)
+    * apps/exercises/[cv07_MeshWarping](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv07_MeshWarping/cv07_MeshWarping.cpp)
+    * apps/exercises/[cv08_MeshMorphing](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv08_MeshMorphing/cv08_MeshMorphing.cpp)
+    * apps/exercises/[cv13_FaceTracking](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_FaceTracking/cv13_FaceTracking.cpp)
+    * apps/exercises/[cv13_FacialLandMarks](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_FacialLandMarks/cv13_FacialLandMarks.cpp)
+    * apps/exercises/[cv13_HeadPoseEstimation](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_HeadPoseEstimation/cv13_HeadPoseEstimation.cpp)
+    * apps/exercises/[cv14_Snapchat2D](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv14_Snapchat2D/cv14_Snapchat2D.cpp)
   
 **Version 2.20**, 1-FEB-2018:
   * **New Skybox background**: A sceneview can now have a skybox with a cube map as background that is automatically moved with the active camera. Try the Scene under Shader > Skybox.
