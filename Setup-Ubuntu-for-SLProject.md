@@ -1,15 +1,13 @@
-* Install latest [LT Ubuntu Setup for 64 bit](https://www.ubuntu.com/#download)
+* Install latest LT Ubuntu Setup for 64 bit
   * Add appropriate keyboard layout in System Settings > Text Entry
-* Open a terminal do the following installations:
+* Open a terminal and execute the following commands:
   * sudo apt-get update
-  * sudo apt-get install build-essential 
-  * sudo apt-get install -y -f -q g++-4.8
-  * sudo apt-get install -y -f -q libxxf86vm-dev libxcursor-dev libxrandr-dev libxi-dev libxinerama-dev
-  * sudo apt-get install -y -f -q libfontconfig1 mesa-common-dev libglu1-mesa-dev -y
-  * sudo apt-get install -y -f -q qtbase5-dev qt5-default qttools5-dev-tools libqt5opengl5-dev
-  * sudo apt-get install -y -f -q qtcreator 
-  * sudo apt-get install -y -f -q libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
-  * sudo apt-get install -y -f -q python-dev python-numpy libtbb2 libtbb-dev
-  * sudo apt-get install -y -f -q libpng-dev libjasper-dev libdc1394-22-dev libudev-dev
+  * sudo apt-get install -y -f -q cmake git
+  * sudo apt-get install -y -f -q libxi-dev libxrandr-dev libx11-dev libxinerama-dev libxcursor-dev libxxf86vm-dev
+  * sudo apt-get install -y -f -q libgl1-mesa-dev libglu-dev
+  * sudo apt-get install -y -f -q ffmpeg
+* Install OpenCV using the provided installation script:
+  * cd <SLProject root>/externals/prebuild_scripts
+  * ./build_opencv_w_contrib_for_linux.sh 3.4.1
 * Follow the [build instructions for QtCreator](https://github.com/cpvrlab/SLProject/wiki/Build-with-QtCreator).
   
