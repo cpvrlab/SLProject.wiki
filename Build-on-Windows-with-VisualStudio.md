@@ -1,5 +1,4 @@
 * [Clone the GIT repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
-* You can download a [free Version of VisualStudio](https://www.visualstudio.com/products/visual-studio-community-vs) for Windows.
 * Install the latest [**CMake**](https://cmake.org/). You need at least CMake Version 3.3.
 * **Create a build folder** name e.g. _build-Win64-VS2017_ in or outside of the SLProject root folder.
   * Open a console and go into the build directory.
