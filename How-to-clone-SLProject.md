@@ -9,7 +9,7 @@ git clone https://github.com/cpvrlab/SLProject.git
 cd SLProject
 ```
 
-If you hate the console you can install the [GitHub Desktop Client] (https://desktop.github.com/) and do the same with some clicks.
+If you hate the console you can install the [GitHub Desktop Client](https://desktop.github.com/) and do the same with some clicks.
 
 For detailed build instructions on various platforms go to the [SLProject wiki](https://github.com/cpvrlab/SLProject/wiki).
 
