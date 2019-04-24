@@ -2,5 +2,9 @@
 * [Clone the SLProject GIT repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice.
 * Install the latest [CMake](https://cmake.org/). You need at least CMake Version 3.3.
 * Install [Visual Studio Code](https://code.visualstudio.com/).
+* Within Visual Studio Code:
+  * Install the extension C/C++
+  * Install CMake
+  * Install CMake Tools
 
 
