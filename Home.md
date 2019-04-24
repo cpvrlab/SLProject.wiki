@@ -5,7 +5,7 @@
 * [Folder Structure](https://github.com/cpvrlab/SLProject/wiki/Folder-Structure)
 * [Build on Windows with Visual Studio](https://github.com/cpvrlab/SLProject/wiki/Build-on-Windows-with-VisualStudio)
 * [Build on MacOS with XCode](https://github.com/cpvrlab/SLProject/wiki/Build-on-MacOS-with-XCode)
-* [Build on any OS with QtCreator](https://github.com/cpvrlab/SLProject/wiki/Build-with-QtCreator) or [CLion](https://github.com/cpvrlab/SLProject/wiki/Build-on-any-OS-with-CLion)
+* [Build on any OS with QtCreator](https://github.com/cpvrlab/SLProject/wiki/Build-with-QtCreator), [Visual Studio Code](https://code.visualstudio.com/) or [CLion](https://github.com/cpvrlab/SLProject/wiki/Build-on-any-OS-with-CLion)
 * [Build on any OS with Android Studio](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android)
 * [Setup Ubuntu for SLProject](https://github.com/cpvrlab/SLProject/wiki/Setup-Ubuntu-for-SLProject)
 * [Minimal OpenGL Apps](https://github.com/cpvrlab/SLProject/wiki/Minimal-OpenGL-Apps)
