@@ -4,6 +4,7 @@
 * Install [Visual Studio Code](https://code.visualstudio.com/)
 * Open Visual Studio Code and install the extension for _C/C++_, _CMake_ and _CMake Tools_.
 * With _File/Open..._ choose the SLProject folder. The cmake configuration and generation should automatically start. This can last a minute or so. After that a cmake icon appears at the bottom of the left toolbar.
+* Click on the cmake icon to show the cmake project structure tree. Click on the hammer icon to build all projects.
 
 
 
