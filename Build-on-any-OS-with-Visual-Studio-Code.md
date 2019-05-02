@@ -8,7 +8,7 @@
 * Click on the hammer icon on top of the cmake structure tree. This will build the _app-Demo-SLProject-debug_ executable into the folder named _build_.
 * To run the _app-Demo-SLProject_ select the _Run in terminal_ command in the context menu: 
 ![Run app-Demo-SLProject](http://cpvrlab.github.io/SLProject_doc/images/VSCode_RunInTerminal.png)
-* If you choose to _Run with debugger_ you will be asked for a configuration of the debugger. VS Code will propose you one with missing values. You can complete it e.g. as follows:
+* If you choose to _Run with debugger_ you will be asked for a configuration of the debugger. VS Code will propose you one with missing values. It will be stored in _.vscode/launch.json_. You can complete it e.g. as follows:
 ```c++
 {
     // Use IntelliSense to learn about possible attributes.
