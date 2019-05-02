@@ -3,7 +3,7 @@
 * Install the latest [CMake](https://cmake.org/). You need at least CMake Version 3.3.
 * Install [Visual Studio Code](https://code.visualstudio.com/)
 * Open Visual Studio Code and install the extension for _C/C++_, _CMake_ and _CMake Tools_.
-* With _File/Open..._ choose the SLProject folder. The cmake configuration and generation should automatically start. This can last a minute or so. After that a cmake icon appears at the bottom of the left toolbar.
+* With _File/Open..._ choose the SLProject folder. The cmake configuration and generation should automatically start. This can last a minute or so. You will also be asked which of the found compiler toolchains shall be used. After that a cmake icon appears at the bottom of the left toolbar.
 * Click on the cmake icon to show the cmake project structure tree.
 * Click on the hammer icon on top of the cmake structure tree. This will build the app-Demo-SLProject-debug executable into the folder named _build_.
 
