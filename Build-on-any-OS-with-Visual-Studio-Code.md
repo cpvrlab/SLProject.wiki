@@ -6,8 +6,8 @@
 * With _File/Open..._ choose the SLProject folder. The cmake configuration and generation should automatically start. This can last a minute or so. You will also be asked which of the found compiler toolchains shall be used. After that a cmake icon appears at the bottom of the left toolbar.
 * Click on the cmake icon to show the cmake project structure tree.
 * Click on the hammer icon on top of the cmake structure tree. This will build the app-Demo-SLProject-debug executable into the folder named _build_.
-* To run the app-Demo-SLProject select the _Run in terminal_ command in the context menu: 
-
+* To run the _app-Demo-SLProject_ select the _Run in terminal_ command in the context menu: 
+![Run app-Demo-SLProject](http://cpvrlab.github.io/SLProject_doc/images/VSCode_RunInTerminal.png)
 
 
 
