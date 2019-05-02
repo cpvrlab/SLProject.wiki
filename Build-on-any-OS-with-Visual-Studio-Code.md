@@ -9,7 +9,7 @@
 * To run the _app-Demo-SLProject_ select the _Run in terminal_ command in the context menu: 
 ![Run app-Demo-SLProject](http://cpvrlab.github.io/SLProject_doc/images/VSCode_RunInTerminal.png)
 
-```json
+```c++
 {
     // Use IntelliSense to learn about possible attributes.
     // Hover to view descriptions of existing attributes.
