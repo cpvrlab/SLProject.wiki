@@ -9,6 +9,29 @@
 * To run the _app-Demo-SLProject_ select the _Run in terminal_ command in the context menu: 
 ![Run app-Demo-SLProject](http://cpvrlab.github.io/SLProject_doc/images/VSCode_RunInTerminal.png)
 
+```json
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "app-Demo-SLProject-debug",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/app-Demo-SLProject-debug",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "lldb"
+        }
+    ]
+}
+```
+
 
 
 
