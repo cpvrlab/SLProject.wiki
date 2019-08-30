@@ -11,11 +11,11 @@
 * Install the Graphviz tool with default option.
 
 **Generate the HTML-Documentation**
-* Under Windows: Double-click the batch file **GenerateHTMLDoc.bat**.
+* Under Windows: Double-click the batch file **_docs/GenerateHTMLDoc.bat**.
  * It goes to the folder **lib-SLProject** and calls the **dogygen.exe** tool.
  * The documentation is generated into the folder **_doc**.
  * After generation it opens the default browser with the **index.html** page.
-* Under Linux or OSX: Open a terminal an navigate to the folder **lib-SLProject**
+* Under Linux or OSX: Open a terminal an navigate to the folder **_doc**
  * call the **doxygen** tool.
  * The documentation is generated into the folder **_doc**
  * After generation open the **index.html** page inside the **_doc** folder.
