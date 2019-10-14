@@ -20,7 +20,7 @@ git clone https://github.com/cpvrlab/SLProject.git
 4. Install OpenCV using the provided installation script:
 ```
 cd <SLProject root>/externals/prebuild_scripts
-./build_opencv_w_contrib_for_linux.sh 3.4.1
+./build_opencv_w_contrib_for_linux.sh 4.1.1
 ```
 
 5. Follow the [build instructions for QtCreator](https://github.com/cpvrlab/SLProject/wiki/Build-with-QtCreator).
