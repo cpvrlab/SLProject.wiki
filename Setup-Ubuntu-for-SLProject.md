@@ -23,4 +23,4 @@ cd <SLProject root>/externals/prebuild_scripts
 ./build_opencv_w_contrib_for_linux.sh 4.1.1
 ```
 
-5. Now you best use a development environment that directly can read cmake files. This could be e.g. [QtCreator](https://github.com/cpvrlab/SLProject/wiki/Build-with-QtCreator) or CLion.
+5. Now you best use a development environment that directly can read cmake files. This could be e.g. [QtCreator](https://github.com/cpvrlab/SLProject/wiki/Build-with-QtCreator) or [CLion](https://github.com/cpvrlab/SLProject/wiki/Build-on-any-OS-with-CLion).
