@@ -1,3 +1,6 @@
+**Version 2.400**, 23-OCT-2019:
+  * **New Viewport Setting**: A scene view can now define a specific viewport that allows specific aspect ratios. You can test this in the app-Demo-SLProject over the menu Preferences > Viewport Aspect.
+
 **Version 2.30**, 1-NOV-2018:
   * **New build configuration in CMake**: All project definitions for Visual Studio, Qt Creator, XCode and Android Studio got replaced by IDE independent CMakeLists files. The wiki pages for the various IDEs and platforms got adapted.
   * **No more large submodules for prebuilt libraries**: The prebuilt libraries such as OpenCV get downloaded and installed automatically by the new cmake scripts.
