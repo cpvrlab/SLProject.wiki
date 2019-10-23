@@ -1,7 +1,7 @@
 **Version 2.400**, 23-OCT-2019:
   * **New library _WAI_** that stands for _Where Am I_. It uses the [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for [Simultaneous Localisation and Mapping](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping). All dependencies are included and prebuilt for Windows, MacOS, Linux and Android. New _app-Demo-WAI_ for 3D point cloud creation with ORB-SLAM.
   * **New Video Resolutions**: You can set now the video resolution on mobile devices over the menu _Video Sensor > Resolutions_.
-  * **New Viewport Setting**: A scene view can now define a specific viewport that allows specific aspect ratios. You can test this in the app-Demo-SLProject over the menu Preferences > Viewport Aspect.
+  * **New Viewport Setting**: A scene view can now define a specific viewport that allows specific aspect ratios. You can test this in the app-Demo-SLProject over the menu _Preferences > Viewport Aspect_.
   * **New Library structure into subparts**:
     * All classes with SL (SceneLibrary) contain the scenegraph functionality.
     * All classes with CV (ComputerVision) contain the image and video processing using OpenCV.
