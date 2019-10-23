@@ -1,4 +1,5 @@
 **Version 2.400**, 23-OCT-2019:
+  * **New Video Resolutions**: You can set now the video resolution on mobile devices over the menu Video Sensor > Resolutions.
   * **New Viewport Setting**: A scene view can now define a specific viewport that allows specific aspect ratios. You can test this in the app-Demo-SLProject over the menu Preferences > Viewport Aspect.
 
 **Version 2.30**, 1-NOV-2018:
