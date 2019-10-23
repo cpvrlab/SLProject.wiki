@@ -4,7 +4,7 @@
   * **New Viewport Setting**: A scene view can now define a specific viewport that allows specific aspect ratios. You can test this in the app-Demo-SLProject over the menu _Preferences > Viewport Aspect_.
   * **New Library structure into subparts**:
     * All classes with SL (SceneLibrary) contain the scenegraph functionality.
-    * All classes with CV (ComputerVision) contain the image and video processing using OpenCV.
+    * All classes with CV (ComputerVision) contain the image processing using OpenCV.
     * A Utils class contains utility functions. 
   * **New File Down- and Upload** in the Utils library.
   * **New Parallel Job Feature** that allows non-OpenGL tasks to run in parallel while a progress bar is visualized.
