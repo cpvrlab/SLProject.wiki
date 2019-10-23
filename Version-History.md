@@ -7,7 +7,8 @@
     * All classes with CV (ComputerVision) contain the image and video processing using OpenCV.
     * A Utils class contains utility functions. 
   * **New File Down- and Upload** in the Utils library.
-  * **New Parallel Job Feature** that allows non-OpenGL tasks to run in parallel while a progress bar is visualized. 
+  * **New Parallel Job Feature** that allows non-OpenGL tasks to run in parallel while a progress bar is visualized.
+  * **New Gamma Correction** for OpenGL, Ray Tracing and Path Tracing.
   * **Upgraded OpenCV Version 4.1.1** for all platforms except Linux.
   * **Added Bresenham line drawing example** in the _apps/examples_ folder.
 
