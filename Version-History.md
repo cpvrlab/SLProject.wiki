@@ -28,7 +28,7 @@
     * apps/exercises/[cv13_Snapchat2D](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv13_Snapchat2D/cv13_Snapchat2D.cpp)
   
 **Version 2.20**, 1-FEB-2018:
-  * **New Skybox background**: A sceneview can now have a skybox with a cube map as background that is automatically moved with the active camera. Try the Scene under Shader > Skybox.
+  * **New Skybox background**: A sceneview can now have a skybox with a cube map as background that is automatically moved with the active camera. Try the Scene under _Shader > Skybox_.
 ![Skybox Shader](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-Skybox.png)
 
   * **New video textures from file**: Videos from a file can be played on textures on any object or background on all platforms incl. iOS and Android.
