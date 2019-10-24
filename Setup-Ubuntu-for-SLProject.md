@@ -18,5 +18,4 @@ git clone https://github.com/cpvrlab/SLProject.git
 cd <SLProject root>/externals/prebuild_scripts
 ./build_opencv_w_contrib_for_linux.sh 4.1.1
 ```
-5. Open QtCreator
-* Choose _File > Open File or Project_ and choose the CmakeLists.txt file within the SLProject folder.
+5. Follow the instructions for [QtCreator] (https://github.com/cpvrlab/SLProject/wiki/Build-with-QtCreator).
