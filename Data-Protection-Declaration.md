@@ -1,6 +1,6 @@
-The SLProject uses the following permissions:
+The SLProject applications use the following permissions:
 
-* **Internet access**: If available the app downloads predefined camera calibration parameters.
-* **Local file access**: The app only accesses local storage (within the app bundle) for writing the application configuration parameters. 
-* **GPS location sensor**: If available the app can use the GPS location information in augmented reality scenes.
-* **IMU orientation sensor**: If available the app can use the IMU orientation information in augmented reality scenes. 
+* **Internet access**: If available the apps can download predefined camera calibration parameters.
+* **Local file access**: The apps only access local storage (within the app bundle) for writing the application configuration parameters. 
+* **GPS location sensor**: If available the apps can use the GPS location information in augmented reality scenes.
+* **IMU orientation sensor**: If available the apps can use the IMU orientation information in augmented reality scenes. 
