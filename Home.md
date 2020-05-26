@@ -14,4 +14,5 @@
 * [How to contribute](https://github.com/cpvrlab/SLProject/wiki/How-to-contribute)
 * [Coding Style for Contributors](https://github.com/cpvrlab/SLProject/wiki/SLProject-Coding-Style)
 * [Online Documentation](http://cpvrlab.github.io/SLProject_doc/html/index.html)
+* [Data Protection Declaration](https://github.com/cpvrlab/SLProject/wiki/Data-Protection-Declaration)
 * Test build in Visual Studio 15 2017 (master and develop branch): [![Build Status](https://ci.appveyor.com/api/projects/status/d101mkgdfy4lqe01?svg=true)](https://ci.appveyor.com/project/MarcusHudritsch/slproject)
