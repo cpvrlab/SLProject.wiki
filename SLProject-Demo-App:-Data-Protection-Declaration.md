@@ -6,3 +6,4 @@ The purpose of this Data Protection Declaration is to inform the user how the ap
 * **IMU orientation sensor**: If available the apps can use the IMU orientation information in augmented reality scenes. The orientation information is neither stored nor communicated externally.
 * **No private data access**: The app does not access any private data on the device. We, therefore, do not sell, trade, or otherwise transfer any information to outside parties. 
 * **No offensive content**: All content shown by the app does not contain any offensive visual or audio content.
+* **Open Source**: The entire project 
