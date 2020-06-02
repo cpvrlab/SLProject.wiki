@@ -7,10 +7,10 @@ The purpose of this Data Protection Declaration is to inform the user how the ap
 * **No private data access**: The app does not access any private data on the device. We, therefore, do not sell, trade, or otherwise transfer any information to outside parties. 
 * **No offensive content**: All content shown by the app does not contain any offensive visual or audio content.
 * **Open Source**: The entire project on which the app is base on is open source and provided under the GNU [General Public License (GPL)](http://www.gnu.org/licenses/gpl-3.0.html). The source code is available at [github.com/cpvrlab/SLProject](https://github.com/cpvrlab/SLProject)
-* **Contact**: If you have any questions about the app, the SLProject framework or about this data protection declaration please contact:
+* **Contact**: If you have any questions about the app, the SLProject framework or about this data protection declaration please contact:<br>
 Berne University of Applied Sciences<br>
-Höhenweg 80
-2502 Biel-Bienne
-Switzerland
-Marcus Hudritsch
+Marcus Hudritsch<br>
+Höhenweg 80<br>
+2502 Biel-Bienne<br>
+Switzerland<br>
 marcus.hudritsch(at)bfh.ch
