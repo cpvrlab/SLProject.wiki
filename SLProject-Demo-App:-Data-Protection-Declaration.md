@@ -1,7 +1,7 @@
 The SLProject Demo app declares the following data protection:
 
 * **Internet access**: If available the apps can download larger 3D models to be displayed.
-* **Camera access**: For Augmented Reality demos the app uses the cameras live stream. No pictures or videos are stored.
+* **Camera access**: For augmented reality demos the app uses the cameras live stream. No pictures or videos are stored internally or externally.
 * **GPS location sensor**: If available the apps can use the GPS location information in augmented reality scenes. The location information is neither stored nor communicated externally.
 * **IMU orientation sensor**: If available the apps can use the IMU orientation information in augmented reality scenes. The orientation information is neither stored nor communicated externally.
 * **No private data access**: The app does not access any private data on the device such as contacts, album files or any other file on the device. 
