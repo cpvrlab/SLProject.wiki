@@ -2,8 +2,8 @@ The purpose of this Data Protection Declaration is to inform the user how the ap
 
 * **Internet access**: If available the apps can download larger 3D models to be displayed.
 * **Camera access**: For augmented reality demos the app uses the cameras live stream. No pictures or videos are stored internally or externally.
-* **GPS location sensor**: If available the apps can use the GPS location information in augmented reality scenes. The location information is neither stored nor communicated externally.
-* **IMU orientation sensor**: If available the apps can use the IMU orientation information in augmented reality scenes. The orientation information is neither stored nor communicated externally.
+* **GPS location sensor**: If available the apps can use the GPS location information in augmented reality demos. The location information is neither stored nor communicated externally.
+* **IMU orientation sensor**: If available the apps can use the IMU orientation information in augmented reality demos. The orientation information is neither stored nor communicated externally.
 * **No private data access**: The app does not access any private data on the device. We, therefore, do not sell, trade, or otherwise transfer any information to outside parties. 
 * **No offensive content**: All content shown by the app does not contain any offensive visual or audio content.
 * **Open Source**: The entire project on which the app is base on is open source and provided under the GNU [General Public License (GPL)](http://www.gnu.org/licenses/gpl-3.0.html). The source code is available at [github.com/cpvrlab/SLProject](https://github.com/cpvrlab/SLProject)
