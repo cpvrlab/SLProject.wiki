@@ -6,7 +6,7 @@ The purpose of this Data Protection Declaration is to inform the user how the ap
 * **IMU orientation sensor**: If available the apps can use the IMU orientation information in augmented reality demos. The orientation information is neither stored nor communicated externally.
 * **No private data access**: The app does not access any private data on the device. We, therefore, do not sell, trade, or otherwise transfer any information to outside parties. 
 * **No offensive content**: All content shown by the app does not contain any offensive visual or audio content.
-* **Open Source**: The entire project on which the app is base on is open source and provided under the GNU [General Public License (GPL)](http://www.gnu.org/licenses/gpl-3.0.html). The source code is available at [github.com/cpvrlab/SLProject](https://github.com/cpvrlab/SLProject)
+* **Open Source**: The entire project on which the app is base on, is open source and provided under the [GNU General Public License (GPL)](http://www.gnu.org/licenses/gpl-3.0.html). The source code is available at [github.com/cpvrlab/SLProject](https://github.com/cpvrlab/SLProject)
 * **Contact**: If you have any questions about the app, the SLProject framework or about this data protection declaration please contact:<br>
 _Berne University of Applied Sciences_<br>
 _Marcus Hudritsch_<br>
