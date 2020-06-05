@@ -8,6 +8,8 @@ sudo apt-get install -y -f -q libxi-dev libxrandr-dev libx11-dev libxinerama-dev
 sudo apt-get install -y -f -q libgl1-mesa-dev libglu-dev
 sudo apt-get install -y -f -q ffmpeg
 ```
+Depending on the Linux distribution these packages may vary.
+
 3. Download SLProject
 ```
 cd <Path to where you want the SLProject folder>
