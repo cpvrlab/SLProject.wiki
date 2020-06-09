@@ -1,6 +1,6 @@
 If you are a contributor to the SLProject please follow the following coding style:
 
-**Naming Convention**
+**Naming Convention within lib-SLProject**
 
  * **Everything is in English** (names, comments just everything!)
  * **Data type** names (classes, structs, typedefs & enums) begin with a big **SL**
@@ -8,16 +8,16 @@ If you are a contributor to the SLProject please follow the following coding sty
    * All classes that contain OpenCV code begin with **SLCV**
  * **Class headers** are within a file of the same name with the extension .h
  * **Class implementations** are within a file of the same name with the extension .cpp
- * **Method names** begin with a small letter
+ * **Method and variable names** begin with a small letter
  * **Private members** variables begin with an underscore (e.g.: _sceneViewCamera)
    * **Setters** have the same name as the member variable without the underscore
    * **Getters** have the same name as the member variable without the underscore
  * All names use **camel case** (e.g.: camelCase(), SLSceneView)
- * All classes should use initialization lists for non basic types to increase efficency                                         
- * Pointer and referenc symbols are always on the left (Type\* ptr, Type& ref)
+ * All classes should use initialization lists for non-basic types to increase efficiency                                         
+ * Pointer and reference symbols are always on the left (Type\* ptr, Type& ref)
  * When declaring multiple pointers or references always use a new line per variable. Don't do this: Type\* ptr, \*ptr2, \*ptr2;
  * If a variable has a unit append it to the variable name (angleRAD, angleDEG, speedKMH)
- * Try to use short names for variable that are used very often.
+ * Try to use short names for variables that are used very often.
  * The std name space is included.
  * Basic types are redefined with typedefs in SL.h (SLint for int etc.)
  * **Standard containers typedefed** and begin with: 
