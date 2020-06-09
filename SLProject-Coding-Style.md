@@ -78,6 +78,7 @@ void SLExampleClass::exampleMethod(SLint     index,
 
 **Commenting**
  * Comment as much as necessary.
+ * There must be an empty line before a single line comment.
  * We use the [Doxygen](http://www.stack.nl/~dimitri/doxygen) tool for the source code documentation.
  * Comment code objects (classes, structs, members & methods) with Doxygen tags:
    * The short comment tag before a code object is //!
