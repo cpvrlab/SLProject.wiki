@@ -4,5 +4,12 @@
 ```
 mkdir build_ios
 cd build_ios
-cmake .. -GXcode -DCMAKE_SYSTEM_NAME=iOS -DCMAKE_SYSTEM_PROCESSOR=arm -DCMAKE_OSX_DEPLOYMENT_TARGET=8.0 -DDEVELOPMENT_TEAM_ID "858Y9EWZ4B" -DAPP_BUNDLE_IDENTIFIER "ch.bfh.ti.cpvrlab.demo-sl") -DCODE_SIGN_IDENTITY "Apple Development: Marcus Hudritsch (AC3R56ZPYR)"
+cmake .. 
+  -GXcode 
+  -DCMAKE_SYSTEM_NAME=iOS 
+  -DCMAKE_SYSTEM_PROCESSOR=arm 
+  -DCMAKE_OSX_DEPLOYMENT_TARGET=8.0 
+  -DDEVELOPMENT_TEAM_ID="858Y9EWZ4B" 
+  -DAPP_BUNDLE_IDENTIFIER="ch.bfh.ti.cpvrlab.demo-sl" 
+  -DCODE_SIGN_IDENTITY="Apple Development: Marcus Hudritsch (AC3R56ZPYR)"
 ```
