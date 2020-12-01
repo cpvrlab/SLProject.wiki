@@ -4,7 +4,7 @@
   * You need an apple id and a free apple developer account
   * You have to install xcode
   * You have to install cmake (I use dmg from the official website, uninstall all other versions before)
-* Add your apple id to xcode (https://learnappmaking.com/how-to-create-a-free-apple-developer-account/)
+* Add your apple id to xcode (https://learnappmaking.com/how-to-create-a-free-apple-developer-account/) if have not done that yet.
   * Start Xcode on your Mac
   * Choose the Xcode → Preferences menu and navigate to the Account pane
   * Click the +-button in the bottom-left corner and choose Apple ID
