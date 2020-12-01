@@ -9,12 +9,12 @@
   * Choose the Xcode → Preferences menu and navigate to the Account pane
   * Click the +-button in the bottom-left corner and choose Apple ID
   * Log in with your Apple ID email address and password
-  * Transfer your personal developer team-id in the generate_xcode_project_ios_personal.sh script
+  * Transfer your personal developer team-id into the generate_xcode_project_ios_personal.sh script
 * Open the app "Keychain Access"
   * On the top left of the window, select "login" under "Keychains" and underneath in "Category" select "Certificates"
   * In the main window double click on your apple developer certificate (e.g. Apple Development: youremail@nothing.com (1234556))
   * In the pop up window, copy (only) the id in the line containing "Organisational Unit". This is your personal developer team id.
-  * Transfer you developer team id to cmake (e.g. -DXCODE_DEVELOPMENTTEAM="<your_id>")
+  * Transfer you developer team id into the generate_xcode_project_ios_personal.sh script (e.g. -DXCODE_DEVELOPMENTTEAM="<your_id>")
 * Open a terminal, navigate to this directory and run the following commands
   * chmod +x generate_xcode_project_ios_personal.sh
   * ./generate_xcode_project_ios_personal.sh
