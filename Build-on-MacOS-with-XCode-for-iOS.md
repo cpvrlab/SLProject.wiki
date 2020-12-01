@@ -1,9 +1,9 @@
 * [**Clone the SLProject GIT repository**](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
-For the setup with automatic app signing to enable app installation on your device:
-* You need an iPhone or an iPad
-* You need an apple id and a free apple developer account
-* You have to install xcode
-* You have to install cmake (I use dmg from the official website, uninstall all other versions before)
+* For the setup with automatic app signing to enable app installation on your device:
+  * You need an iPhone or an iPad
+  * You need an apple id and a free apple developer account
+  * You have to install xcode
+  * You have to install cmake (I use dmg from the official website, uninstall all other versions before)
 * Add your apple id to xcode (https://learnappmaking.com/how-to-create-a-free-apple-developer-account/)
 * Start Xcode on your Mac
 * Choose the Xcode → Preferences menu and navigate to the Account pane
