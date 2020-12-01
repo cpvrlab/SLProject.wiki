@@ -9,7 +9,7 @@
   * Choose the Xcode → Preferences menu and navigate to the Account pane
   * Click the +-button in the bottom-left corner and choose Apple ID
   * Log in with your Apple ID email address and password
-  * Transfer your personal developer team id to cmake
+  * Transfer your personal developer team-id in the generate_xcode_project_ios_personal.sh script
 * Open the app "Keychain Access"
   * On the top left of the window, select "login" under "Keychains" and underneath in "Category" select "Certificates"
   * In the main window double click on your apple developer certificate (e.g. Apple Development: youremail@nothing.com (1234556))
@@ -23,10 +23,3 @@
 * On your device: go to Settings/General/Device Management and select "Apple Development: <your email user>". 
   * Select "Trust "Apple Development: <your email user>""
 * Back in xcode, build and install the app.
-
-* Open a terminal in the SLProject root folder and enter:
-```
-mkdir build_ios
-cd build_ios
-cmake .. -GXcode -DCMAKE_SYSTEM_NAME=iOS -DCMAKE_SYSTEM_PROCESSOR=arm -DCMAKE_OSX_DEPLOYMENT_TARGET=8.0
-```
