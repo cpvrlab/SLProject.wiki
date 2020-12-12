@@ -1,4 +1,10 @@
-**Version 2.400**, 23-OCT-2019:
+**Version 3.100**, 12-DEC-2020 (development branch):
+  * **New cmake project for iOS builds**. All platforms use now cmake a build system.
+  * **Performance Improvement** with rendering by material. See new Benchmark scenes.
+  * **Baked Ambient Occlusion** with secondary uv coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html)
+  * **New utilities: ZipUtils, FtpUtils and HttpUtils for file download.
+
+**Version 2.400**, 23-OCT-2019 (master branch):
   * **New library _WAI_** that stands for _Where Am I_. It uses the [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for [Simultaneous Localisation and Mapping](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping). All dependencies are included and prebuilt for Windows, MacOS, Linux and Android. New _app-Demo-WAI_ for 3D point cloud creation with ORB-SLAM.
   * **New Video Resolutions**: You can set now the video resolution on mobile devices over the menu _Video Sensor > Resolutions_.
   * **New Viewport Setting**: A scene view can now define a specific viewport that allows specific aspect ratios. You can test this in the app-Demo-SLProject over the menu _Preferences > Viewport Aspect_.
