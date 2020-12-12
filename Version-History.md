@@ -1,5 +1,6 @@
 **Version 3.100**, 12-DEC-2020 (development branch):
   * **Realtime shadows with shadow mapping** for all light types.
+  * **New node transform edit mode with gizmos**. See menu Edit.
   * **New cmake project for iOS builds**. All platforms use now cmake a build system.
   * **Performance improvement** with rendering by material. See new Benchmark scenes.
   * **Baked ambient occlusion** with secondary uv coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html)
@@ -9,6 +10,10 @@
   * **New drawing flags: WITH_EDGES and ONLY_EDGES**
   * **New Vulkan test project**
   * **New geoTiff file support** used in SLDeviceLocation.
+  * **New OpenCV library version 4.5 (prebuilt for all platforms)**
+  * **New assimp library version 5.0 (prebuilt for all platforms)**
+  * **New glfw library version 5.0 (prebuilt for all platforms)**
+  * **New ImGui library version 1.76 with dock widgets**
 
 **Version 2.400**, 23-OCT-2019 (master branch):
   * **New library _WAI_** that stands for _Where Am I_. It uses the [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for [Simultaneous Localisation and Mapping](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping). All dependencies are included and prebuilt for Windows, MacOS, Linux and Android. New _app-Demo-WAI_ for 3D point cloud creation with ORB-SLAM.
