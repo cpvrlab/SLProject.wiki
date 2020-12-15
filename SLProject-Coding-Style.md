@@ -1,6 +1,6 @@
 If you are a contributor to the SLProject please follow the following coding style:
 
-**Naming Convention within lib-SLProject**
+**Naming Convention within lib-SLProject and lib-SLMath**
 
  * **Everything is in English** (names, comments just everything!)
  * **Data type** names (classes, structs, typedefs & enums) begin with a big **SL**
@@ -18,7 +18,7 @@ If you are a contributor to the SLProject please follow the following coding sty
  * When declaring multiple pointers or references always use a new line per variable. Don't do this: Type\* ptr, \*ptr2, \*ptr2;
  * If a variable has a unit append it to the variable name (angleRAD, angleDEG, speedKMH)
  * Try to use short names for variables that are used very often.
- * The std name space is included.
+ * Do **NOT** use **using namespace std;**. Use e.g. using std::string; for often used std datatype.
  * Basic types are redefined with typedefs in SL.h (SLint for int etc.)
  * **Standard containers typedefed** and begin with: 
    * SLV: typedef std::vector<SLMesh*>  SLVMesh;
