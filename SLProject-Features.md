@@ -5,7 +5,8 @@
   * **View Frustum Culling** for optimal rendering of large scenes
   * **Sorted Alpha Blending** for transparencies.
 * **3D File Import** for many formats (e.g. OBJ, FBX, 3DS, DXF, BLEND)
-* **Standard GLSL Shaders** for per-vertex lighting, per-pixel lighting, Cook-Torrance lighting, bump mapping, parallax mapping, water and glass shading.
+* **Automatic GLSL Shader Generation** for per-pixel Blinn-Phong lighting with diffuse texture mapping, normal map bump mapping and ambient occlusion mapping. All these material properties can be combined with shadow mapping.
+* **Custom GLSL Shaders** for Cook-Torrance lighting, parallax mapping, water and glass shading.
 * **Node and skeleton animation**
 * **Camera Animations**: Turntable, trackball and first-person camera animation. Automatic camera animations for the use with the IMU rotation and GPS location sensors of mobile devices.
 * **Stereo Rendering** with anaglyphs, side-by-side or distorted side-by-side for cardboard
