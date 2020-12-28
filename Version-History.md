@@ -4,8 +4,8 @@
   * **New node transform edit mode with gizmos**. See menu Edit.
   * **New cmake project for iOS builds**. All platforms use now cmake a build system.
   * **Performance improvement** with rendering by material. See new Benchmark scenes.
-  * **Baked ambient occlusion** with secondary uv coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html)
-  * **Automatic shader assignment** for materials with colors, texture maps, normal maps, ambient occlusion maps and shadow mapping. See Suzanne test scenes.
+  * **New baked ambient occlusion** with secondary uv coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html)
+  * **New automatic shader generation** for materials with texture maps, normal maps, ambient occlusion maps and shadow mapping. See Suzanne test scenes.
   * **New utilities**: ZipUtils, FtpUtils and HttpUtils for file download.
   * **Video background shader** for augmented reality apps.
   * **New drawing flags: WITH_EDGES and ONLY_EDGES**
