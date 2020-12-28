@@ -2,6 +2,7 @@
   * **Realtime shadows with shadow mapping** for all light types.
 ![ShadowMappingLightTypes](http://cpvrlab.github.io/SLProject_doc/images/shadowMappingLightTypes.png)
   * **New node transform edit mode with gizmos**. See menu Edit.
+![TransformGizmos_TRS](http://cpvrlab.github.io/SLProject_doc/images/TransformGizmos_TRS.png)
   * **New cmake project for iOS builds**. All platforms use now cmake a build system.
   * **Performance improvement** with rendering by the material. See new Benchmark scenes.
   * **New baked ambient occlusion** with secondary uv coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html). See next image to the left without ambient occlusion and to the right with ambient occlusion:
