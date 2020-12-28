@@ -6,7 +6,7 @@
   * **Performance improvement** with rendering by the material. See new Benchmark scenes.
   * **New baked ambient occlusion** with secondary uv coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html). See next image to the left without ambient occlusion and to the right with ambient occlusion:
 ![Suzanne_withAndWithout_AO](http://cpvrlab.github.io/SLProject_doc/images/Suzanne_withAndWithout_AO.png)
-  * **New automatic shader generation** for materials with texture maps, normal maps, ambient occlusion maps and shadow mapping. See Suzanne test scenes and class [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html)
+  * **New automatic shader generation** for materials with texture maps, normal maps, ambient occlusion maps and shadow mapping. See Suzanne test scenes and class [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html).
   * **New utilities**: [ZipUtils](http://cpvrlab.github.io/SLProject_doc/html/namespace_zip_utils.html), [FtpUtils](http://cpvrlab.github.io/SLProject_doc/html/namespace_ftp_utils.html) and [HttpUtils](http://cpvrlab.github.io/SLProject_doc/html/namespace_http_utils.html) for file download.
   * **Video background shader** for augmented reality apps.
   * **New drawing flags: WITH_EDGES and ONLY_EDGES**
