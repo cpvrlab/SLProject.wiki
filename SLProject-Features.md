@@ -5,6 +5,7 @@
   * **View Frustum Culling** for optimal rendering of large scenes
   * **Sorted Alpha Blending** for transparencies.
 * **3D File Import** for many formats (e.g. OBJ, FBX, 3DS, DXF, BLEND)
+* **Realtime Shadows** for all light types (directional, rectangular, point and spot light) with shadow mapping.
 * **Automatic GLSL Shader Generation** for per-pixel Blinn-Phong lighting with diffuse texture mapping, normal map bump mapping and ambient occlusion mapping. All these material properties can be combined with shadow mapping.
 * **Custom GLSL Shaders** for Cook-Torrance lighting, parallax mapping, water and glass shading.
 * **Node and skeleton animation**
