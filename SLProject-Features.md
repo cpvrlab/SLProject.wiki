@@ -1,6 +1,6 @@
 * **Platform independent** real-time 3D rendering with OpenGL ES3 on Windows, Mac OSX, Linux, Android (SDK 24+) and Apple iOS8+.
 * **Platform independent Code** in C++ or GLSL. Demo projects and exercises are provided as IDE independent CMake projects. There are wiki pages for how to build it for Windows Visual Studio, Qt Creator, CLion, Apple XCode, and Android Studio.
-* **All dependencies included**: All dependent libraries for all platforms are included in this repository and in the cmake build process. This can be either in code form or in prebuilt form. The major dependencies that are included are OpenCV (incl. contributions), assimp, ImGui, ORB-SLAM2, g2o GLFW and OpenSSL.
+* **All dependencies included**: All dependent libraries for all platforms are included in this repository and in the cmake build process. This can be either in code form or in prebuilt form. The major dependencies that are included are OpenCV (incl. contributions) for image processing, assimp for model loading, Imgui for UI, ORB-SLAM2 for SLAM, GLFW for desktop OS OpenGL abstraction and OpenSSL for base networking.
 * **Hierarchical Scene Graph** with grouping and referencing.
   * **View Frustum Culling** for optimal rendering of large scenes
   * **Sorted Alpha Blending** for transparencies.
