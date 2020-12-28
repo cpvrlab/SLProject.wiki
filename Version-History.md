@@ -5,7 +5,7 @@
   * **New cmake project for iOS builds**. All platforms use now cmake a build system.
   * **Performance improvement** with rendering by material. See new Benchmark scenes.
   * **New baked ambient occlusion** with secondary uv coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html)
-  * **New automatic shader generation** for materials with texture maps, normal maps, ambient occlusion maps and shadow mapping. See Suzanne test scenes.
+  * **New automatic shader generation** for materials with texture maps, normal maps, ambient occlusion maps and shadow mapping. See Suzanne test scenes and class [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html)
   * **New utilities**: ZipUtils, FtpUtils and HttpUtils for file download.
   * **Video background shader** for augmented reality apps.
   * **New drawing flags: WITH_EDGES and ONLY_EDGES**
