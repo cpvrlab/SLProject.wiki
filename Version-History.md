@@ -1,6 +1,6 @@
 **Version 3.100**, 12-DEC-2020 (development branch):
   * **Realtime shadows with shadow mapping** for all light types.
-![ShadowMappingLightTypea](http://cpvrlab.github.io/SLProject_doc/images/shadowMappingLightTypes.png)
+![ShadowMappingLightTypes](http://cpvrlab.github.io/SLProject_doc/images/shadowMappingLightTypes.png)
   * **New node transform edit mode with gizmos**. See menu Edit.
   * **New cmake project for iOS builds**. All platforms use now cmake a build system.
   * **Performance improvement** with rendering by material. See new Benchmark scenes.
