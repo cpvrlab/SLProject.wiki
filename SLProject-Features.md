@@ -3,6 +3,7 @@
 * **All dependencies included**: All dependent libraries for all platforms are included in this repository and in the cmake build process. This can be either in code form or in prebuilt form. The major dependencies that are included are OpenCV (incl. contributions) for image processing, assimp for model loading, ImGui for UI, ORB-SLAM2 for SLAM, GLFW for desktop OS OpenGL abstraction and OpenSSL for base networking.
 * **Hierarchical Scene Graph** with grouping and referencing.
   * **View Frustum Culling** for optimal rendering of large scenes
+  * **Sorted per Material Rendering** for optimal few OpenGL state changes.
   * **Sorted Alpha Blending** for transparencies.
 * **3D File Import** for many formats (e.g. OBJ, FBX, 3DS, DXF, BLEND)
 * **Realtime Shadows** for all light types (directional, rectangular, point and spotlight) with shadow mapping.
