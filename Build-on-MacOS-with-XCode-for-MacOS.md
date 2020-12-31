@@ -1,6 +1,6 @@
 * [**Clone the SLProject GIT repository**](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
 * Install the latest [**CMake**](https://cmake.org/). You need at least CMake Version 3.3.
-* **Create a build folder** name e.g. _build-Mac64-XCode_ in the SLProject root folder.
+* **Create a build folder** name e.g. _build-MacOS-XCode_ in the SLProject root folder.
   * Open a terminal and go into the build directory.
   * Type _cmake -G Xcode .._ to build the project files for the Apple XCode IDE. With _cmake -G_ you get all possible other build systems that you could generate the project files for.
   * If you want to build for the new Apple Silicon M1 processors you need CMake Verison 3.19.2 or newer and you have to specify the arm64 architecture as follows: _cmake -G Xcode -DCMAKE_OSX_ARCHITECTURES=arm64 .._
