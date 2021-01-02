@@ -12,13 +12,13 @@
 * **Custom GLSL Shaders** for Cook-Torrance lighting, parallax mapping, water and glass shading.
 * **Node and skeleton animation**
 * **Camera Animations**: Turntable, trackball and first-person camera animation. Automatic camera animations for the use with the IMU rotation and GPS location sensors of mobile devices.
-* **Stereo Rendering** with anaglyphs, side-by-side or distorted side-by-side for cardboard
+* **Stereo Rendering** with anaglyphs, side-by-side or distorted side-by-side projections for virtual reality applications.
 * **Extensive and easy to be implemented user interface using ImGui**
 * **Space Partitioning** with axis-aligned bounding volume hierarchy combined with uniform grids
 * **Object Picking** with fast ray casting
 * **Ray Tracing** as an alternative renderer. It is highly optimized and runs 100% parallel on all available cores also on mobile devices.  
 * **Path Tracing** as an alternative renderer for fully global illumination simulation.
-* **Device Location (GPS) and Orientation (IMU)** from Android and iOS are provided in a uniform manner.
+* **Device Location (GPS) and Orientation (IMU)** from Android and iOS are provided in a uniform manner and can be used for augmented or virtual reality applications.
 * **Image Processing with OpenCV**.
   * **Live Video Capture** on all platforms.
   * **Camera Calibration**
