@@ -24,7 +24,7 @@
   * **Camera Calibration**
   * **Chessboard**, **AruCo-Marker**, **2D-Feature** and **Face** tracking for augmented reality applications.
   * **SLAM - Simultaneous Localization and Mapping** using ORB-SLAM-2.
-* **Platform independent Utility classes** for string manipulation, file handling, [data compression](http://cpvrlab.github.io/SLProject_doc/html/namespace_zip_utils.html) and [networking via FTP](http://cpvrlab.github.io/SLProject_doc/html/namespace_ftp_utils.html) and HTTPS.
+* **Platform independent Utility classes** for string manipulation, file handling, [data compression](http://cpvrlab.github.io/SLProject_doc/html/namespace_zip_utils.html) and [networking via FTP](http://cpvrlab.github.io/SLProject_doc/html/namespace_ftp_utils.html) and [HTTPS](http://cpvrlab.github.io/SLProject_doc/html/namespace_http_utils.html).
 * **Minimal Educational Apps** separate from SLProject in the subfolder apps/exercises:
   * **Minimal OpenGL Apps** for demonstrating a minimal core profile application in C++, C#, Java and WebGL.
   * **Minimal OpenCV Apps** for several minimal image processing tasks.
