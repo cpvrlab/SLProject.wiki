@@ -23,5 +23,5 @@
   * **Chessboard**, **AruCo-Marker**, **2D-Feature** and **Face** tracking for augmented reality applications.
   * **SLAM - Simultaneous Localization and Mapping** using ORB-SLAM-2.
 * **Minimal Educational Apps** separate from SLProject in the subfolder apps/exercises:
-  * Minimal OpenGL Apps** for demonstrating a minimal core profile application in C++, C#, Java and WebGL.
-  * Minimal OpenCV Apps** for several minimal image processing tasks.
+  * **Minimal OpenGL Apps** for demonstrating a minimal core profile application in C++, C#, Java and WebGL.
+  * **Minimal OpenCV Apps** for several minimal image processing tasks.
