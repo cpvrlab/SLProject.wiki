@@ -17,13 +17,14 @@
 * **Space Partitioning** with axis-aligned bounding volume hierarchy combined with uniform grids
 * **Object Picking** with fast ray casting
 * **Ray Tracing** as an alternative renderer. It is highly optimized and runs 100% parallel on all available cores also on mobile devices.  
-* **Path Tracing** as an alternative renderer.
+* **Path Tracing** as an alternative renderer for fully global illumination simulation.
 * **Device Location (GPS) and Orientation (IMU)** from Android and iOS are provided in a uniform manner.
 * **Image Processing with OpenCV**.
   * **Live Video Capture** on all platforms.
   * **Camera Calibration**
   * **Chessboard**, **AruCo-Marker**, **2D-Feature** and **Face** tracking for augmented reality applications.
   * **SLAM - Simultaneous Localization and Mapping** using ORB-SLAM-2.
+* **Platform independent Utility classes** for string manipulation, file handling, data compression and networking via FTP and HTTPS.
 * **Minimal Educational Apps** separate from SLProject in the subfolder apps/exercises:
   * **Minimal OpenGL Apps** for demonstrating a minimal core profile application in C++, C#, Java and WebGL.
   * **Minimal OpenCV Apps** for several minimal image processing tasks.
