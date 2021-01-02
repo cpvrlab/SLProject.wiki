@@ -12,7 +12,7 @@
 * [Minimal OpenGL Apps](https://github.com/cpvrlab/SLProject/wiki/Minimal-OpenGL-Apps)
 * [Minimal OpenCV Apps](https://github.com/cpvrlab/SLProject/wiki/Minimal-OpenCV-Apps)
 * [How to contribute](https://github.com/cpvrlab/SLProject/wiki/How-to-contribute)
-* [How to generate the documentation](https://github.com/cpvrlab/SLProject/wiki/Generate-the-Documentation)
+* [How to generate the documentation](https://github.com/cpvrlab/SLProject/wiki/How-to-Generate-the-Documentation)
 * [Coding Style for Contributors](https://github.com/cpvrlab/SLProject/wiki/SLProject-Coding-Style)
 * [Online Documentation](http://cpvrlab.github.io/SLProject_doc/html/index.html)
 * [Data Protection Declaration for SLProject Demo App](https://github.com/cpvrlab/SLProject/wiki/SLProject-Demo-App:-Data-Protection-Declaration)
