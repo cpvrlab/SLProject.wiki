@@ -1,6 +1,7 @@
 * **Platform independent real-time 3D rendering** with OpenGL ES3 on Windows, Mac OSX, Linux, Android (SDK 24+) and Apple iOS8+.
 * **Platform & IDE independent Code** in C++. Demo projects and exercises are provided as IDE independent CMake projects. There are wiki pages for how to build it for Windows Visual Studio, Qt Creator, CLion, Apple XCode, and Android Studio.
 * **All dependencies included**: All dependent libraries for all platforms are included in this repository or in the cmake build process. This can be either in code form or in prebuilt form. The major dependencies that are included for all platforms (either x86_64 or arm64 architectures) are: [OpenCV](https://opencv.org/) (incl. contributions) for image processing, [assimp](https://www.assimp.org/) for model loading, [ImGui](https://github.com/ocornut/imgui) for the user interface, [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for Simultaneous Localization and Mapping, [GLFW](https://www.glfw.org/) for desktop OS OpenGL abstraction and [OpenSSL](https://www.openssl.org/) for base networking.
+* All features are demonstrated in the **app-Demo-SLProject** app.
 * **Hierarchical Scene Graph** with grouping and referencing.
   * **View Frustum Culling** for optimal rendering of large scenes
   * **Sorted per Material Rendering** for optimal few OpenGL state changes.
@@ -16,7 +17,8 @@
 * **Space Partitioning** with axis-aligned bounding volume hierarchy combined with uniform grids
 * **Object Picking** with fast ray casting
 * **Ray Tracing** as an alternative renderer. It is highly optimized and runs 100% parallel on all available cores also on mobile devices.  
-* **Path Tracing** as an alternative renderer
+* **Path Tracing** as an alternative renderer.
+* **Device Location (GPS) and Orientation (IMU)** from Android and iOS are provided in a uniform manner.
 * **Image Processing with OpenCV**.
   * **Live Video Capture** on all platforms.
   * **Camera Calibration**
