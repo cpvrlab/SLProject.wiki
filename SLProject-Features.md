@@ -28,4 +28,4 @@
 * **Minimal Educational Apps** separate from SLProject in the subfolder apps/exercises:
   * **Minimal OpenGL Apps** for demonstrating a minimal core profile application in C++, C#, Java and WebGL.
   * **Minimal OpenCV Apps** for several minimal image processing tasks.
-* **Doxygen generated Documentation**: Last but not least a Doxygen generated online documentation enhanced with some introductory pages that should eas the introduction to the framework.  
+* **Doxygen generated Documentation**: Last but not least a [Doxygen generated](https://github.com/cpvrlab/SLProject/wiki/How-to-Generate-the-Documentation) online documentation enhanced with some introductory pages that should eas the introduction to the framework.  
