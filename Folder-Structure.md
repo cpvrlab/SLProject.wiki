@@ -22,11 +22,12 @@ After cloning the GIT repository you will have the following folders in the root
   * **shaders**: Folder with all GLSL shader files
   * **videos**: Folder with all videos from the video examples
 * **externals**:
-  * **lib-assimp**: assimp asset import library.
-  * **lib-SLExternal**: Various other libraries used by SLProject: GLEW, GLFW, imgui etc.
+  * **eigen**: A header only linear algebra library.
+  * **lib-optix**: Nvidia Optix library for accelerated ray tracing on Windows.
+  * **libiigl**: An easy to use C++ geometry processing library used in SLMesh.
   * **prebuild_scripts**: Script for building the prebuilt libraries.
   * **prebuilt**: Downloaded and prebuilt libraries such as OpenCV.
-  * **lib-SLExternal**: External libraries such as assimp, GLEW, GLFW, imgui, etc.
+  * **utils**: External libraries used in the utils library module.
 * **modules:** The library module, each with its own CMakeLists.txt file:
   * **math**: A math helper library
   * **sens**: A sensor library
