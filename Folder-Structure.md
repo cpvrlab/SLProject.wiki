@@ -4,7 +4,7 @@ Only the main folders and files are shown here:
 * **apps**:
   * **app_demo_imgui**: Demo app from the imgui UI framework. 
   * **app_demo_node**: GLFW-app that demonstrates all node transform possibilities. 
-  * **app_demo_slroject**: SLProject demo app for GLFW desktop, iOS and Android OS.
+  * **app_demo_slproject**: SLProject demo app for GLFW desktop, iOS and Android OS.
     * **android**: Project files for Android Studio
     * **glfw**: Project files for GLFW windows for any desktop OS.
     * **ios**: Project files for iOS devices built in Apple XCode.
