@@ -2,7 +2,7 @@ After cloning the GIT repository you will have the following folders in the root
 Only the main folders and files are shown here:
 
 * **.gitignore**: Important hidden file with all file and folder patterns that should be ignored by GIT.
-* **.clangformat**: Important hidden configuration file for the clangformat formatting system. See also
+* **.clangformat**: Important hidden configuration file for the clangformat formatting system. See also [Coding Style](https://github.com/cpvrlab/SLProject/wiki/SLProject-Coding-Style).
 * **apps**:
   * **app_demo_imgui**: Demo app from the imgui UI framework. 
   * **app_demo_node**: GLFW-app that demonstrates all node transform possibilities. 
