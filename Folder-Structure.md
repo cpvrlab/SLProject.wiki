@@ -30,7 +30,7 @@ After cloning the GIT repository you will have the following folders in the root
   * **sens**: A sensor library
   * **utils**: A utility library
   * **wai**: The Where Am I (SLAM) library
-  * **sl**: The SLProject library
+  * **sl**: The SLProject scenegraph library:
     * **includes**: Folder with all SLProject header files.
     * **source**: Folder with all SLProject source files.
       * **cv**: All classes that use OpenCV
