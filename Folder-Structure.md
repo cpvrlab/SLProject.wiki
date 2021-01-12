@@ -13,10 +13,7 @@ After cloning the GIT repository you will have the following folders in the root
 * **cmake**: Various cmake scripts included in the various CMakeLists files.
 * **data**: Folder with assets loaded at runtime
   * **calibrations**: Folder with video calibration and tracking marker files
-  * **images**: Folder with texture images
-    * **fonts**: Folder with font images
-    * **textures**: Folder with texture images
-    * **xcf**: Folder with GIMP files for SLProject artwork
+  * **images**: Folder with texture and font images
   * **models**: Folder with 3DS model files
   * **opencv**: Folder for OpenCV data
   * **shaders**: Folder with all GLSL shader files
