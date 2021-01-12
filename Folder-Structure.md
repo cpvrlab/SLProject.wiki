@@ -27,13 +27,13 @@ After cloning the GIT repository you will have the following folders in the root
   * **prebuild_scripts**: Script for building the prebuilt libraries.
   * **prebuilt**: Downloaded and prebuilt libraries such as OpenCV.
   * **lib-SLExternal**: External libraries such as assimp, GLEW, GLFW, imgui, etc.
-* **lib-SLProject**: The SLProject library used by all apps.
-  * **includes**: Folder with all SLProject header files.
-  * **source**: Folder with all SLProject source files.
-    * **Math**: All math classes for vectors and matrices
-    * **GL**: All classes that use OpenGL
-    * **CV**: All classes that use OpenCV
-    * **SL**: Core classes of the SLProject
+* **modules**
+  * **sl**: The SLProject library_
+    * **includes**: Folder with all SLProject header files.
+    * **source**: Folder with all SLProject source files.
+      * **cv**: All classes that use OpenCV
+      * **gl**: All classes that use OpenGL
+      * **sl**: Core classes of the SLProject
   * CMakeLists.txt: CMake project definition file
 * CMakeLists.txt: Top-level CMake project definition file
 * readme.md: Top-level readme in markup language
