@@ -1,7 +1,8 @@
 After cloning the GIT repository you will have the following folders in the root folder.
 Only the main folders and files are shown here:
 
-* **.gitignore**: Important hidden file with all file and folder patterns that should be ignored by the GIT version control system.
+* **.gitignore**: Important hidden file with all file and folder patterns that should be ignored by GIT.
+* **.clangformat**: Important hidden configuration file for the clangformat formatting system. See also
 * **apps**:
   * **app_demo_imgui**: Demo app from the imgui UI framework. 
   * **app_demo_node**: GLFW-app that demonstrates all node transform possibilities. 
