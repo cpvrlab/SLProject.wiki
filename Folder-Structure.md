@@ -1,6 +1,7 @@
 After cloning the GIT repository you will have the following folders in the root folder.
 Only the main folders and files are shown here:
 
+* **.gitignore**: Important hidden gitignore file with all file and folder patterns that should be ignored by the GIT version control system.
 * **apps**:
   * **app_demo_imgui**: Demo app from the imgui UI framework. 
   * **app_demo_node**: GLFW-app that demonstrates all node transform possibilities. 
@@ -15,7 +16,7 @@ Only the main folders and files are shown here:
   * **images**: Folder with texture and font images
   * **models**: Folder with 3DS model files
   * **opencv**: Folder for OpenCV data
-  * **shaders**: Folder with all GLSL shader files
+  * **shaders**: Folder with the static GLSL shader files that are not generated.
   * **videos**: Folder with all videos from the video examples
 * **externals**:
   * **eigen**: A header only linear algebra library.
@@ -35,5 +36,6 @@ Only the main folders and files are shown here:
       * **cv**: All classes that use OpenCV
       * **gl**: All classes that use OpenGL
       * **sl**: Core classes of the SLProject
-* CMakeLists.txt: Top-level CMake project definition file
-* readme.md: Top-level readme in markup language
+* **scripts**: Some additional shell scripts.
+* **CMakeLists.txt**: Top-level CMake project definition file.
+* **readme.md**: Top-level readme in markup language.
