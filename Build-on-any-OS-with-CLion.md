@@ -7,7 +7,7 @@
   * Wait for the configuration to complete.
 * Press the _Hammer Button_ on the top toolbar to build all projects.
 * Press the _Run Button_ on the top toolbar to run the selected app|configuration.
-* The CLion defines by default only the _Debug_ configuration. To define also the Release configuration you have to add a line the hidden file .idea/workspace.xml_ as follows:
+* The CLion defines by default only the _Debug_ configuration. To define also the Release configuration you have to add a line the hidden file _.idea/workspace.xml_ as follows:
 ```xml
   <component name="CMakeSettings">
     <configurations>
