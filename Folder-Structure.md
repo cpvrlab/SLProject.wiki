@@ -27,7 +27,7 @@ After cloning the GIT repository you will have the following folders in the root
   * **prebuild_scripts**: Script for building the prebuilt libraries.
   * **prebuilt**: Downloaded and prebuilt libraries such as OpenCV.
   * **lib-SLExternal**: External libraries such as assimp, GLEW, GLFW, imgui, etc.
-* **modules**
+* **modules:** The library module, each with its own CMakeLists.txt file:
   * **math**: A math helper library
   * **sens**: A sensor library
   * **utils**: A utility library
