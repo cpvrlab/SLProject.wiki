@@ -12,7 +12,7 @@
   <component name="CMakeSettings">
     <configurations>
       <configuration PROFILE_NAME="Debug" CONFIG_NAME="Debug" ENABLED="true" />
-      **<configuration PROFILE_NAME="Release" CONFIG_NAME="Release" ENABLED="true" />**
+      <configuration PROFILE_NAME="Release" CONFIG_NAME="Release" ENABLED="true" />
     </configurations>
   </component>
 ```
