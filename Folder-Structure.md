@@ -1,14 +1,13 @@
-After cloning the GIT repository you will have the following folders in the root folder:
+After cloning the GIT repository you will have the following folders in the root folder.
+Only the main folders and files are shown here:
 
 * **apps**:
-  * **app-Demo-Node**: GLFW-app that demonstrates all node transform possibilities. 
-  * **app-Demo-SLProject**: SLProject demo app for GLFW desktop, iOS and Android OS.
-    * **android**: Project for Android Studio
-    * **GLFW**: Project with GLFW windows for any desktop OS.
-    * **include**: Include files
-    * **iOS**: Project for iOS devices built in Apple XCode IDE.
-    * **source**: Source files
-    * CMakeLists.txt: CMake project definition file 
+  * **app_demo_imgui**: Demo app from the imgui UI framework. 
+  * **app_demo_node**: GLFW-app that demonstrates all node transform possibilities. 
+  * **app_demo_slroject**: SLProject demo app for GLFW desktop, iOS and Android OS.
+    * **android**: Project files for Android Studio
+    * **glfw**: Project files for GLFW windows for any desktop OS.
+    * **ios**: Project files for iOS devices built in Apple XCode.
   * **exercises**: Folder with minimal OpenGL and OpenCV exercises.
 * **cmake**: Various cmake scripts included in the various CMakeLists files.
 * **data**: Folder with assets loaded at runtime
