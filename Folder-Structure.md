@@ -32,11 +32,14 @@ Only the main folders and files are shown here:
   * **utils**: A utility library
   * **wai**: The Where Am I (SLAM) library
   * **sl**: The SLProject scenegraph library:
-    * **includes**: Folder with all SLProject header files.
-    * **source**: Folder with all SLProject source files.
+    * **source**: Folder with all SLProject header and source files.
       * **cv**: All classes that use OpenCV
       * **gl**: All classes that use OpenGL
-      * **sl**: Core classes of the SLProject
+      * **input**: All input related classes
+      * **mesh**: All SLMesh inherited classes
+      * **node**: All SLNode inherited classes
+      * **optix**: All classes for realtime ray tracing with optix
+      * **ray**: All ray tracing classes
 * **scripts**: Some additional shell scripts.
 * **CMakeLists.txt**: Top-level CMake project definition file.
 * **readme.md**: Top-level readme in markup language.
