@@ -1,4 +1,4 @@
-**Version 3.100**, 12-DEC-2020 (development branch):
+**Version 3.100**, 01-Feb-2020:
   * **Realtime shadows with shadow mapping** for all light types: Directional, rectangular, spot and point lights:
 ![ShadowMappingLightTypes](http://cpvrlab.github.io/SLProject_doc/images/shadowMappingLightTypes.png)
   * **New node transform edit mode with gizmos** for translation, rotation and scale correction. See menu Edit.
