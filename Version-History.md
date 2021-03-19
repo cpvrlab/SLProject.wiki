@@ -1,5 +1,6 @@
-**Version 3.110**, 19-Feb-2021:
+**Version 3.110**, 19-Mar-2021:
   * **Native builds for Apple Silicon M1 processor**: All projects and dependent libraries are now built for the new Mac M1 processor in ARM64 architecture.
+
 **Version 3.100**, 01-Feb-2021:
   * **Realtime shadows with shadow mapping** for all light types: Directional, rectangular, spot and point lights:
 ![ShadowMappingLightTypes](http://cpvrlab.github.io/SLProject_doc/images/shadowMappingLightTypes.png)
