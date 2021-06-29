@@ -1,5 +1,6 @@
 **Version 3.120**, 29-Jun-2021:
-  * Bugfix in the image-based lighting test scene (see File > Load Test Scene > Shader > Image Based Lighting.
+  * Image-based lighting test scene (see File > Load Test Scene > Shader > Image Based Lighting.
+
 **Version 3.110**, 19-Mar-2021:
   * **Native builds for Apple Silicon M1 processor**: All projects and dependent libraries are now built for the new Mac M1 processor in ARM64 architecture.
 
