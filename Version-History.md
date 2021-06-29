@@ -1,5 +1,5 @@
 **Version 3.120**, 29-Jun-2021:
-  * Image-based lighting test scene (see File > Load Test Scene > Shader > Image Based Lighting.
+  * **New: Image-based lighting** test scene (see File > Load Test Scene > Shader > Image Based Lighting. Increasing roughness with environment reflection from left to right. Increasing metalness from bottom to top: 
 ![ImageBasedLighing](http://cpvrlab.github.io/SLProject_doc/images/ImageBasedLighting.jpg)
 
 **Version 3.110**, 19-Mar-2021:
