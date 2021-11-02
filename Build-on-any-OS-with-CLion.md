@@ -6,13 +6,12 @@
   * Choose _Open Existing Project_
   * Wait for the configuration to complete.
 * Press the _Hammer Button_ on the top toolbar to build all projects.
+  * **Note**: CLion on Windows uses NMake as the default build system. NMake doesn't support parallel builds, which makes the compilation process incredibly slow. It's highly recommended that you switch to a better build system such as [Ninja](https://ninja-build.org/).
+    * Go to _File > Settings... > Build, Execution, Deployment > CMake_
+    * Add _-G Ninja_ to the CMake options of the Debug configuration
 * Press the _Run Button_ on the top toolbar to run the selected app|configuration.
-* The CLion defines by default only the _Debug_ configuration. To define also the Release configuration you have to add a line the hidden file _.idea/workspace.xml_ as follows:
-```xml
-  <component name="CMakeSettings">
-    <configurations>
-      <configuration PROFILE_NAME="Debug" CONFIG_NAME="Debug" ENABLED="true" />
-      <configuration PROFILE_NAME="Release" CONFIG_NAME="Release" ENABLED="true" />
-    </configurations>
-  </component>
-```
+* The CLion defines by default only the _Debug_ configuration. The Release configuration has to be added manually:
+  * Go to _File > Settings... > Build, Execution, Deployment > CMake_
+  * Press the _+_ button to add a new configuration (CLion automatically chooses the Release configuration)
+  * Add the CMake option _-G Ninja_ if you use Windows and want to run parallel builds
+  * Press on _OK_
