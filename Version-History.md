@@ -4,7 +4,7 @@
 ![AppDemoGLTF](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-glTF.jpg)
   * **New: Cascaded Shadow Mapping** with automatic shader generation (see the app-Demo-SLProject under File > Load Test Scene > Benchmarks > Level of Detail): 
 ![AppDemoCSM1](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-CSM1.jpg)
- Colored shadow cascaldes:
+ Colored shadow cascades:
 ![AppDemoCSM2](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-CSM2.jpg)
   * **New: Level of Detail Node** that allows multiple child nodes of different levels. See [SLNodeLOD](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_node_lod.html) for more detail and the new benchmark scene in app-Demo-SLProject under File > Load Test Scene > Benchmarks.
   * **New: Minimal OpenCV demo for YOLO V3** object detection.
