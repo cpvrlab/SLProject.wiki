@@ -19,6 +19,7 @@
 * **Object Picking** with fast ray casting
 * **Ray Tracing** as an alternative renderer. It is highly optimized and runs 100% parallel on all available cores also on mobile devices.  
 * **Path Tracing** as an alternative renderer for fully global illumination simulation.
+* **Nvidia Optix Support** for real-time ray tracing and path tracing with denoising.
 * **Device Location (GPS) and Orientation (IMU)** from Android and iOS are provided in a uniform manner and can be used for augmented or virtual reality applications.
 * **Image Processing with OpenCV**.
   * **Live Video Capture** on all platforms.
