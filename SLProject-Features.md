@@ -8,8 +8,8 @@
   * **Sorted Alpha Blending** for transparencies.
 * **3D File Import** for many formats (e.g. OBJ, FBX, 3DS, DXF, BLEND)
 * **Realtime Shadows** for all light types (directional, rectangular, point and spotlight) with shadow mapping.
-* **Automatic GLSL Shader Generation** for per-pixel Blinn-Phong lighting with diffuse texture mapping, normal map bump mapping and ambient occlusion mapping. All these material properties can be combined with shadow mapping.
-* **Custom GLSL Shaders** for Cook-Torrance lighting, parallax mapping, water and glass shading.
+* **Automatic GLSL Shader Generation** for per-pixel Blinn-Phong or Cook Torrance (PBR) lighting with diffuse texture mapping, normal map bump mapping and ambient occlusion mapping. All these material properties can be combined with shadow mapping.
+* **Full glTF PBR Material Support**
 * **Node and skeleton animation**
 * **Camera Animations**: Turntable, trackball and first-person camera animation. Automatic camera animations for the use with the IMU rotation and GPS location sensors of mobile devices.
 * **Stereo Rendering** with anaglyphs, side-by-side or distorted side-by-side projections for virtual reality applications.
