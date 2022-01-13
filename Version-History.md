@@ -2,7 +2,9 @@
   * **New: Shader Generation for PBR Materials** with Cook Torrance lighting equation. PBR stands for Physically Based Rendering and is the state of the art material definition introduced by Unreal Engine 4. Materials have now either the _Blinn Phong_ or the _Cook Torrance_ light model and for both get the GLSL shader code generated automatically depending on the material parameters, the no. of lights and with or without shadow mapping. See [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html) for more details.
   * **New: glTF File format support** with PBR materials (see the app-Demo-SLProject under File > Load Test Scene > glTF Sample Models): 
 ![AppDemoGLTF](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-glTF.jpg)
-  * **New: Cascaded Shadow Mapping** with automatic shader generation (see the app-Demo-SLProject under File > Load Test Scene > Benchmarks > Level of Detail): ![AppDemoCSM1](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-CSM1.jpg)
+  * **New: Cascaded Shadow Mapping** with automatic shader generation (see the app-Demo-SLProject under File > Load Test Scene > Benchmarks > Level of Detail): 
+![AppDemoCSM1](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-CSM1.jpg)
+ Colored shadow cascaldes:
 ![AppDemoCSM2](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-CSM2.jpg)
   * **New: Level of Detail Node** that allows multiple child nodes of different levels. See [SLNodeLOD](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_node_lod.html) for more detail and the new benchmark scene in app-Demo-SLProject under File > Load Test Scene > Benchmarks.
   * **New: Minimal OpenCV demo for YOLO V3** object detection.
