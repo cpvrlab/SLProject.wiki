@@ -6,9 +6,9 @@
   * **View Frustum Culling** for optimal rendering of large scenes
   * **Sorted per Material Rendering** for optimal few OpenGL state changes.
   * **Sorted Alpha Blending** for transparencies.
+  * **Level of Detail** group nodes.
 * **3D File Import** for many formats (e.g. OBJ, FBX, 3DS, DXF, BLEND)
 * **Realtime Shadows** for all light types (directional, rectangular, point and spotlight) with shadow mapping.
-* **Level of Detail** group nodes.
 * **Automatic GLSL Shader Generation** for per-pixel Blinn-Phong or Cook Torrance (PBR) lighting with diffuse texture mapping, normal map bump mapping and ambient occlusion mapping. All these material properties can be combined with shadow mapping.
 * **Full glTF PBR Material Support**
 * **Node and skeleton animation**
