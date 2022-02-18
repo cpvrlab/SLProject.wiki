@@ -14,7 +14,7 @@
 * **Node and skeleton animation**
 * **Camera Animations**: Turntable, trackball and first-person camera animation. Automatic camera animations for the use with the IMU rotation and GPS location sensors of mobile devices.
 * **Stereo Rendering** with anaglyphs, side-by-side or distorted side-by-side projections for virtual reality applications.
-* **Extensive and easy to be implemented user interface using ImGui**
+* **Simple & powerful GUI**: Extensive and easy to be implemented user interface using ImGui. See the following [YouTube video] (https://www.youtube.com/watch?v=vWXrFetSH8w) on the advantages of ImGui.
 * **Space Partitioning** with axis-aligned bounding volume hierarchy combined with uniform grids
 * **Object Picking** with fast ray casting
 * **Ray Tracing** as an alternative renderer. It is highly optimized and runs 100% parallel on all available cores also on mobile devices.  
