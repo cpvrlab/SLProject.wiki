@@ -4,7 +4,7 @@ Only the main folders and files are shown here:
 * **.gitignore**: Important hidden file with all file and folder patterns that should be ignored by GIT.
 * **.clangformat**: Important hidden configuration file for the clangformat formatting system. See also [Coding Style](https://github.com/cpvrlab/SLProject/wiki/SLProject-Coding-Style).
 * **apps**:
-  * **app_demo_imgui**: Demo app from the imgui UI framework. 
+  * **app_demo_imgui**: Demo app from the ImGui UI framework. This is the original ImGui demo app that could be used as a simple starting point for any platform-independent GUI app. See the [YouTube video from the Cerno](https://www.youtube.com/watch?v=vWXrFetSH8w) why and how you can do that.
   * **app_demo_node**: GLFW-app that demonstrates all node transform possibilities. 
   * **app_demo_slproject**: SLProject demo app for GLFW desktop, iOS and Android OS.
     * **android**: Project files for Android Studio
