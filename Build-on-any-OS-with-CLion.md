@@ -14,4 +14,18 @@
   * Go to _File > Settings... > Build, Execution, Deployment > CMake_
   * Press the _+_ button to add a new configuration (CLion automatically chooses the Release configuration)
   * Add the CMake option _-G Ninja_ if you use Windows and want to run parallel builds
-  * Press on _OK_
+  * Press _OK_
+
+## Building with Clang on Windows
+* SLProject can also be built using [the Clang compiler](https://clang.llvm.org/)
+* Download and run the latest installer from [the LLVM project on GitHub](https://github.com/llvm/llvm-project/releases) (LLVM-x.x.x-win64.exe)
+    * It's recommended that you add Clang to the system path during installation
+* In CLion, go to _File > Settings... > Build Execution, Deployment > Toolchains_
+* Press the _+_ button
+* Select _Visual Studio_
+* Rename the toolchain to Clang
+* Change _C Compiler_ and _C++ Compiler_ to the location of clang-cl
+    * clang-cl is a drop-in replacement for the Visual Studio compiler, which means it has the same frontend and uses the same ABIs
+    * If CLion doesn't automatically find clang-cl, open a terminal, run `where clang-cl` and copy the resulting path (this only works if Clang was added to the system path during installation)
+* Move the toolchain to the top to make it the preferred one
+* Press _OK_
