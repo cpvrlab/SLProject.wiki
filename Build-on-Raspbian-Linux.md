@@ -31,7 +31,7 @@ WAI must be disabled as it uses x86 intrinsics, which are not supported on AAarc
 cd <SLProject root>
 mkdir build
 cd build
-cmake .. -DSL_BUILD_WAI=off
+cmake .. -DSL_BUILD_WAI=off -DCMAKE_BUILD_TYPE=Release
 cmake --build . --target app-Demo-SLProject
 ```
 6. Install the Weston Wayland server and XWayland:
