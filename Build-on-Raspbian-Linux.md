@@ -19,7 +19,6 @@ In ```build_openssl_for_linux.sh```, remove ```export CC=clang```
 4. Build the external libraries:
 ```
 ./build_assimp_for_linux.sh v5.0.0
-./build_g2o_for_linux.sh
 ./build_glfw_for_linux.sh 3.3.2
 ./build_ktx_for_linux.sh
 ./build_opencv_w_contrib_for_linux.sh 4.5.0
