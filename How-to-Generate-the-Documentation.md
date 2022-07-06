@@ -17,5 +17,6 @@
  * Under the tab Wizard > Project adapt the `Project version or id`
  * Under the tab Wizard > Project select the `SLProject.png` in the folder **_doc** as logo.
  * Under the tab Expert > Dot set the correct path to the dot tool (Graphviz) in `DOT_PATH`.
+ * Under the tab Run press `Run doxygen` to launch the generation process.
  * The documentation is generated into the folder **_doc**
  * After generation open the **index.html** page inside the **_doc** folder.
