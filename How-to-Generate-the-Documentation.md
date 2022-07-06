@@ -9,7 +9,7 @@
 * For the graphics inside the documentation Doxygen uses the Graphviz tool.
 * You can download it for free at: http://www.graphviz.org/
 * Install the Graphviz tool with default option.
-* On MacOS you can install both tools with brew.
+* On MacOS you can install both tools with brew install graphviz
 
 **Generate the HTML-Documentation**
 * Under Windows: Double-click the batch file **_doc/GenerateHTMLDoc.bat**.
