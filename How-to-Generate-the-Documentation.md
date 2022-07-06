@@ -4,7 +4,7 @@
  
 **Download Doxygen and the Graphviz tool**
 * Doxygen is a tool that can generate an HTML documentation from the source code.
-* You can download it for free at: http://www.stack.nl/~dimitri/doxygen/
+* You can download it for free at: https://doxygen.nl/
 * Install Doxygen with default options.
 * For the graphics inside the documentation Doxygen uses the Graphviz tool.
 * You can download it for free at: http://www.graphviz.org/
