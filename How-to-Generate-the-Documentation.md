@@ -12,11 +12,9 @@
 * On MacOS you can install both tools with `brew install graphviz`
 
 **Generate the HTML-Documentation**
-* Under Windows: Double-click the batch file **_doc/GenerateHTMLDoc.bat**.
- * It goes to the folder **lib-SLProject** and calls the **dogygen.exe** tool.
- * The documentation is generated into the folder **_doc**.
- * After generation it opens the default browser with the **index.html** page.
-* Under Linux or OSX: Open a terminal an navigate to the folder **_doc**
- * call the **doxygen** tool.
+* Open the Doxygen.exe (or .app on MacOS) 
+ * Over the menu File > Open ... open the file `Doxyfile` in the folder **_doc**.
+ * Under Project adapt the `Project version or id`
+ * Under Project select the SLProject.png in the folder **_doc** as logo.
  * The documentation is generated into the folder **_doc**
  * After generation open the **index.html** page inside the **_doc** folder.
