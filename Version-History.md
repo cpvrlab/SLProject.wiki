@@ -3,7 +3,7 @@
 ![AppDemoGLTF](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-Particles.png)
 
 **Version 3.200**, 11-Jan-2022:
-  * **New: Automatic Shader Generation for PBR Materials** with Cook Torrance lighting equation. PBR stands for Physically Based Rendering and is the state of the art material definition introduced by Unreal Engine 4. Materials have now either the _Blinn Phong_ or the _Cook Torrance_ light model and for both get the GLSL shader code generated automatically depending on the material parameters, the no. of lights and with or without shadow mapping. See [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html) for more details.
+  * **New: Automatic Shader Generation for PBR Materials** with Cook Torrance lighting equation. PBR stands for Physically Based Rendering and is the state-of-the-art material definition introduced by Unreal Engine 4. Materials have now either the _Blinn Phong_ or the _Cook Torrance_ light model and both get the GLSL shader code generated automatically depending on the material parameters, the no. of lights, and with or without shadow mapping. See [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html) for more details.
   * **New: glTF File format support** with PBR materials (see the app-Demo-SLProject under File > Load Test Scene > glTF Sample Models): 
 ![AppDemoGLTF](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-glTF.jpg)
   * **New: Cascaded Shadow Mapping** with automatic shader generation (see the app-Demo-SLProject under File > Load Test Scene > Benchmarks > Level of Detail): 
@@ -21,15 +21,15 @@
   * **Native builds for Apple Silicon M1 processor**: All projects and dependent libraries are now built for the new Mac M1 processor in ARM64 architecture.
 
 **Version 3.100**, 01-Feb-2021:
-  * **Realtime shadows with shadow mapping** for all light types: Directional, rectangular, spot and point lights:
+  * **Realtime shadows with shadow mapping** for all light types: Directional, rectangular, spot, and point lights:
 ![ShadowMappingLightTypes](http://cpvrlab.github.io/SLProject_doc/images/shadowMappingLightTypes.png)
-  * **New node transform edit mode with gizmos** for translation, rotation and scale correction. See menu Edit.
+  * **New node transform edit mode with gizmos** for translation, rotation, and scale correction. See menu Edit.
 ![TransformGizmos_TRS](http://cpvrlab.github.io/SLProject_doc/images/TransformGizmos_TRS.png)
   * **New cmake project for iOS builds**. All platforms use now cmake a build system.
   * **Performance improvement** with rendering by the material. See new Benchmark scenes.
-  * **New baked ambient occlusion** with secondary uv coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html). See next image to the left without ambient occlusion and to the right with ambient occlusion:
+  * **New baked ambient occlusion** with secondary UV coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html). See the next image to the left without ambient occlusion and to the right with ambient occlusion:
 ![Suzanne_withAndWithout_AO](http://cpvrlab.github.io/SLProject_doc/images/Suzanne_withAndWithout_AO.png)
-  * **New automatic shader generation** for materials with texture maps, normal maps, ambient occlusion (AO) maps with or without shadow-mapping. See Suzanne Lighting scenes and class [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html) for all combinations of texture-, normal-, AO- and shadow-mapping.
+  * **New automatic shader generation for Blinn-Phong materials** with texture maps, normal maps, ambient occlusion (AO) maps with or without shadow-mapping. See Suzanne Lighting scenes and class [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html) for all combinations of texture-, normal-, AO- and shadow-mapping.
   * **New utilities**: [ZipUtils](http://cpvrlab.github.io/SLProject_doc/html/namespace_zip_utils.html), [FtpUtils](http://cpvrlab.github.io/SLProject_doc/html/namespace_ftp_utils.html) and [HttpUtils](http://cpvrlab.github.io/SLProject_doc/html/namespace_http_utils.html) for file download.
   * **Video background shader** for augmented reality apps.
   * **New drawing flags: WITH_EDGES and ONLY_EDGES**
@@ -41,7 +41,7 @@
   * **New ImGui library version 1.76 with dock widgets**
 
 **Version 2.400**, 23-OCT-2019 (master branch):
-  * **New library _WAI_** that stands for _Where Am I_. It uses the [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for [Simultaneous Localisation and Mapping](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping). All dependencies are included and prebuilt for Windows, MacOS, Linux and Android. New _app-Demo-WAI_ for 3D point cloud creation with ORB-SLAM.
+  * **New library _WAI_** that stands for _Where Am I_. It uses the [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for [Simultaneous Localisation and Mapping](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping). All dependencies are included and prebuilt for Windows, macOS, Linux, and Android. New _app-Demo-WAI_ for 3D point cloud creation with ORB-SLAM.
   * **New Video Resolutions**: You can set now the video resolution on mobile devices over the menu _Video Sensor > Resolutions_.
   * **New Viewport Setting**: A scene view can now define a specific viewport that allows specific aspect ratios. You can test this in the app-Demo-SLProject over the menu _Preferences > Viewport Aspect_.
   * **Improved Camera Calibration**: If available, we use now the device information from Android about the focal length to improve the guessed calibration.
