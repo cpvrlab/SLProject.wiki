@@ -1,6 +1,7 @@
-* All C++ projects can also be built with the platform-independent IDE **CLion** from [JetBrains](https://www.jetbrains.com/clion/specials/clion/clion.html). The advantage is that CLion uses cmake directly and does not create an additional project definition. For Windows without Visual Studio download the MinGW version with the GNU toolchain. For Windows, we recommend to build and work with [Visual Studio](https://github.com/cpvrlab/SLProject/wiki/Build-on-Windows-with-VisualStudio).
+* All C++ projects can also be built with the platform-independent IDE **CLion** from [JetBrains](https://www.jetbrains.com/clion/specials/clion/clion.html). The advantage is that CLion uses cmake directly and does not create an additional project definition. For Windows, you must also install [Visual Studio](https://github.com/cpvrlab/SLProject/wiki/Build-on-Windows-with-VisualStudio).
 * [Clone the SLProject GIT repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice.
 * Open the CLion IDE.
+  * Open the Setting and check under "Build, Execution & Environment" > Toolchains what kind of toolchain is active.
   * Choose _Import Project from Sources_ on the Welcome screen.
   * Select the top-level CMakeLists.txt file in the SLProject root folder.
   * Choose _Open Existing Project_
