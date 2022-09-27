@@ -1,6 +1,8 @@
 * You must have installed a Visual Studio IDE with the "Desktop development with C++" option. The community version works fine.
 * [**Clone the SLProject GIT repository**](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
-* **Generate build folder with cmake in the console:**
+* **Generate build folder with cmake-gui app:**
+  * Install the latest [cmake](https://cmake.org/download/)
+* **or generate build folder with cmake in the console:**
   * Create a folder and name it e.g. _build-Win64-VS2019_ in the SLProject root folder.
   * Open a command prompt and go into the new build directory with cd.
   * Type _cmake -G "Visual Studio 16 2019 Win64" .._ to build the project files for Visual Studio 2019. With _cmake -G_ you get all possible build systems that you could generate the project files for.
