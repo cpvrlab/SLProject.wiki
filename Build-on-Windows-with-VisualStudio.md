@@ -4,6 +4,7 @@
   * Download and install the latest [cmake](https://cmake.org/download/).
   * Start the cmake-gui application.
   * Choose the SLProject folder in the field "Where is the source code".
+  * Copy the same path and add /build_win64_vs in the field "Where to build the binaries".
   * Click the button "Configure"
   * Click the button "Generate"
 * **or generate build folder with cmake in the console:**
