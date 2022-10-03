@@ -9,3 +9,4 @@
 ![QtCreatorParallelBuild](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator2.png)
 * **Start Application**: Click on the **green run button** to start the selected application. You can select there the application and configuration to start as well:
 ![QtCreatorStartApplication](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator3.png)
+  * After closing the welcome dialogue you can open with the menu _File > Load Demo Scenes_ many different scenes that demonstrate the features of SLProject.
