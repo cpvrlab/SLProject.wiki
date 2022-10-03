@@ -31,6 +31,7 @@
     ]
 }
 ```
+* After closing the welcome dialogue you can open with the menu _File > Load Demo Scenes_ many different scenes that demonstrate the features of SLProject.
 
 
 
