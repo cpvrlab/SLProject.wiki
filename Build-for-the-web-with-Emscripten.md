@@ -36,10 +36,6 @@ emcmake cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_KTX=OFF -DSL_BUILD_WITH_OPENSSL
 ```
 cmake --build . --target app-Demo-SLProject
 ```
-6. Copy the data directory into the build directory:
-```
-cp -r ../data .
-```
 
 ## CLion
 1. Go into the SLProject directory and check out the ```wasm``` branch:
@@ -59,7 +55,6 @@ git checkout wasm
     - Set the toolchain to ```Emscripten```
     - Set the following CMake options: ```-DCMAKE_TOOLCHAIN_FILE=<emsdk>/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_KTX=OFF -DSL_BUILD_WITH_OPENSSL=OFF``` (\<emsdk\> being the path to your Emscripten SDK)
 5. Build the project with the ```Debug-Emscripten``` profile
-6. Copy the ```data``` directory into the ```cmake-build-emscripten-debug``` directory
 
 # Running
 6. Run the server script:
