@@ -60,7 +60,7 @@ git checkout wasm
 6. Run the server script:
 ```
 cd <SLProject>/cmake-build-emscripten-debug
-python server.py
+python server.py (where python is mapped to your python 3 environment. Otherwise use python3 instead)
 ```
 
 7. Open your browser and enter [http://localhost:8080](http://localhost:8080)
