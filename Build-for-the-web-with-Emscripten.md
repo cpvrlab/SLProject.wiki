@@ -46,7 +46,7 @@ git checkout wasm
 2. Open the SLProject directory in CLion:
 3. Register the Emscripten toolchain:
     - Go to ```File > Settings > Build, Execution, Deployment > Toolchains```
-    - Add a new toolchain and name it ```Emscripten```
+    - Add a new system toolchain and name it ```Emscripten```
     - Set ```C compiler``` to ```<emsdk>/upstream/emscripten/emcc.sh``` (\<emsdk\> being the path to your Emscripten SDK)
     - Set ```C++ compiler``` to ```<emsdk>/upstream/emscripten/em++.sh``` (\<emsdk\> being the path to your Emscripten SDK)
 4. Register the Emscripten Debug profile:
