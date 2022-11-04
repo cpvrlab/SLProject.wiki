@@ -18,7 +18,7 @@ cd emsdk
 ```
 . <emsdk>/emsdk_env
 ```
-2. Go into the SLProject directory and checkout the ```wasm``` branch:
+2. Go into the SLProject directory and check out the ```wasm``` branch:
 ```
 cd <SLProject>
 git checkout wasm
@@ -30,7 +30,7 @@ mkdir cmake-build-emscripten-debug
 4. CMake by itself doesn't recognize the Emscripten toolchain. However, Emscripten provides a CMake wrapper (```emcmake```) which adds additional arguments to the CMake command to make it use the Emscripten toolchain. Run CMake with this wrapper:
 ```
 cd cmake-build-emscripten-debug
-emcmake cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_KTX=OFF -DSL_BUILD_WITH_OPENSSL=OFF ..
+emcmake cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_OPENSSL=OFF ..
 ```
 5. Build the demo:
 ```
@@ -53,7 +53,7 @@ git checkout wasm
     - Go to ```File > Settings > Build, Execution, Deployment > CMake```
     - Add a new profile and name it ```Debug-Emscripten```
     - Set the toolchain to ```Emscripten```
-    - Set the following CMake options: ```-DCMAKE_TOOLCHAIN_FILE=<emsdk>/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_KTX=OFF -DSL_BUILD_WITH_OPENSSL=OFF``` (\<emsdk\> being the path to your Emscripten SDK)
+    - Set the following CMake options: ```-DCMAKE_TOOLCHAIN_FILE=<emsdk>/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_OPENSSL=OFF``` (\<emsdk\> being the path to your Emscripten SDK)
 5. Build the project with the ```Debug-Emscripten``` profile
 
 # Running
