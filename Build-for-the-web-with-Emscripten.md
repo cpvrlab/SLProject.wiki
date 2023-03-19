@@ -22,7 +22,7 @@ cd emsdk
 2. Go into the SLProject directory and check out the ```develop``` branch:
 ```
 cd <SLProject>
-git checkout wasm
+git checkout develop
 ```
 3. Create the build directory:
 ```
@@ -42,7 +42,7 @@ cmake --build . --target app-Demo-SLProject
 1. Go into the SLProject directory and check out the ```develop``` branch:
 ```
 cd <SLProject>
-git checkout wasm
+git checkout develop
 ```
 2. Open the SLProject directory in CLion:
 3. Register the Emscripten toolchain:
