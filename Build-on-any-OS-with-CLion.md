@@ -19,6 +19,7 @@
 * **To run the demo application** set the _app_Demo_SLProject | Release_ as the _startup project_.
   * Press the _Run button_ to start the app.
   * After closing the welcome dialogue you can open with the menu _File > Load Demo Scenes_ many different scenes that demonstrate the features of SLProject.
+* **Problem on MacOS-Arm64**: If you get the error `Library not loaded: /opt/homebrew/opt/ffmpeg/lib/libavcodec.60.dylib` you have to additionally install FFMPEG. You best do this with [brew](https://brew.sh/). You then can install ffmpeg with: `brew install ffmpeg`.
 
 ## Building with Clang on Windows
 * SLProject can also be built using [the Clang compiler](https://clang.llvm.org/)
