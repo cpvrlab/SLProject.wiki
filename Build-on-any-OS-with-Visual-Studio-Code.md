@@ -1,5 +1,5 @@
 * All C++ projects can also be built with the platform independent IDE **[_Visual Studio Code_](https://code.visualstudio.com/)** from Microsoft. Anyway, for Windows, we recommend to build and work with the full [_Visual Studio_](https://github.com/cpvrlab/SLProject/wiki/Build-on-Windows-with-VisualStudio).
-* [Clone the SLProject GIT repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice.
+* [Clone the SLProject GIT repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice. **Warning for Windows**: Make sure that the path where you clone the project into is **NOT** longer than 256 characters.
 * Install the latest [_CMake_](https://cmake.org/). You need at least CMake Version 3.3.
 * Install [_Visual Studio Code_](https://code.visualstudio.com/)
 * Open _Visual Studio Code_ and install the extension for _C/C++_, _CMake_ and _CMake Tools_.
